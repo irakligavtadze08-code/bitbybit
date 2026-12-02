@@ -689,3 +689,6 @@ h1 b.qen, h2 b.qen { color: inherit; }
 .r-flow li:not(:last-child)::after { content: ""; position: absolute; left: 14px; top: 32px; bottom: 2px; width: 2px; background: var(--accent); opacity: .5; }
 .fl-step { text-align: left; width: 100%; }
 .fl-step small { display: block; }
+
+.hs[hidden] { display: none; }
+.offline-chip { color: var(--ok); }

@@ -22,7 +22,8 @@
   let idx = 0;
   let testCorrect = 0;
   let run = null;    // текущее занятие: точность, серия верных ответов, очки, ошибки на повтор
-  let sayTimer = 0;  // озвучка ответа после звука «верно / неверно»
+  let sayTimer = 0;
+  let offlineReady = !!(navigator.serviceWorker && navigator.serviceWorker.controller);  // озвучка ответа после звука «верно / неверно»
 
   /* ---------- хранилище (может быть недоступно — тогда просто не сохраняем) ---------- */
   const store = {
@@ -1210,6 +1211,7 @@
       <div class="home-stats">
         <span class="hs${st && !stats.today() ? ' warn' : ''}">🔥 ${st ? `<b>${st}</b> ${daysWord(st)} ${T.streakSuffix}` : T.streakNone}</span>
         <span class="hs">⚡ <b>${xp}</b> ${T.xpLabel}</span>
+        <span class="hs offline-chip"${offlineReady ? '' : ' hidden'}>📶 ${T.offlineReady}</span>
       </div>
       ${st && !stats.today() ? `<p class="hint">${T.streakKeep}</p>` : ''}
       <div class="home-cards">
@@ -1347,6 +1349,12 @@
     tts.load();
     await tts.loadClips(ORDER);
     initNotes(); // не ждём: урок открывается сразу, замечания подключатся следом
+    // офлайн-режим: на сайте (https) приложение сохраняет свои файлы на телефоне
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready)
+        .then(() => { offlineReady = true; const n = document.querySelector('.offline-chip'); if (n) n.hidden = false; })
+        .catch(() => { /* без офлайна приложение тоже работает */ });
+    }
     updateDictCount();
     document.querySelector('.brand').onclick = goHome;
     goHome();
