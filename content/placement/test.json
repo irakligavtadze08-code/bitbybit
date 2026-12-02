@@ -1,0 +1,373 @@
+{
+  "id": "placement",
+  "version": 1,
+  "title": "Тест на уровень",
+  "subtitle": "25 вопросов, около 10 минут. Покажет, с какого уровня начать: A0, A1, A2 или B1.",
+  "rules": [
+    "Вопросы идут от простого к сложному.",
+    "Если не знаете ответ — выберите наугад, это нормально.",
+    "Три ошибки подряд — тест закончится раньше. Это не провал: значит, нашли ваш уровень.",
+    "Переводы слов в тесте не показываются."
+  ],
+  "passRatio": 0.6,
+  "levels": {
+    "A0": {
+      "title": "A0 — с нуля",
+      "advice": "Начните с урока 1 уровня A1. Всё объясняем с самого начала, по-русски."
+    },
+    "A1": {
+      "title": "A1 — начальный",
+      "advice": "Основы есть. Пройдите уроки A1 — быстро повторите базу и закроете слабые места."
+    },
+    "A2": {
+      "title": "A2 — базовый",
+      "advice": "Хорошая база. Можно начинать с уровня A2; уроки A1 — для быстрого повторения."
+    },
+    "B1": {
+      "title": "B1 — средний",
+      "advice": "Уверенный уровень. Начинайте с B1 и трека «Нефтегаз»."
+    }
+  },
+  "questions": [
+    {
+      "level": "A1",
+      "skill": "grammar",
+      "topic": "to be (am / is / are)",
+      "type": "choice",
+      "q": "She ___ an engineer.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "is"
+    },
+    {
+      "level": "A1",
+      "skill": "grammar",
+      "topic": "вопросы с to be",
+      "type": "choice",
+      "q": "___ you a geologist?",
+      "options": [
+        "Is",
+        "Am",
+        "Are"
+      ],
+      "answer": "Are"
+    },
+    {
+      "level": "A1",
+      "skill": "vocab",
+      "topic": "слова: работа",
+      "type": "picture",
+      "pic": "img:office",
+      "q": "Что на картинке?",
+      "options": [
+        "office",
+        "shop",
+        "school"
+      ],
+      "answer": "office"
+    },
+    {
+      "level": "A1",
+      "skill": "vocab",
+      "topic": "слова: буровая",
+      "type": "picture",
+      "pic": "img:rig",
+      "q": "Что на картинке?",
+      "options": [
+        "bridge",
+        "rig",
+        "crane"
+      ],
+      "answer": "rig"
+    },
+    {
+      "level": "A1",
+      "skill": "grammar",
+      "topic": "Present Simple (he goes)",
+      "type": "choice",
+      "q": "He ___ to work by car every day.",
+      "options": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": "goes"
+    },
+    {
+      "level": "A1",
+      "skill": "vocab",
+      "topic": "слова: буровая",
+      "type": "picture",
+      "pic": "img:bit",
+      "q": "Что на картинке?",
+      "options": [
+        "bit",
+        "pipe",
+        "valve"
+      ],
+      "answer": "bit"
+    },
+    {
+      "level": "A1",
+      "skill": "reading",
+      "topic": "чтение",
+      "type": "choice",
+      "text": "Tom is a driller. He is on the rig today. The rig is new.",
+      "q": "Where is Tom today?",
+      "options": [
+        "In the office.",
+        "On the rig.",
+        "At home."
+      ],
+      "answer": "On the rig."
+    },
+    {
+      "level": "A1",
+      "skill": "listening",
+      "topic": "аудирование",
+      "type": "choice",
+      "listen": "The office is closed today.",
+      "q": "Что вы услышали?",
+      "options": [
+        "Офис сегодня закрыт.",
+        "Офис сегодня открыт.",
+        "Буровая сегодня закрыта."
+      ],
+      "answer": "Офис сегодня закрыт."
+    },
+    {
+      "level": "A2",
+      "skill": "grammar",
+      "topic": "Past Simple",
+      "type": "choice",
+      "q": "We ___ a new well last year.",
+      "options": [
+        "drill",
+        "drilled",
+        "drills"
+      ],
+      "answer": "drilled"
+    },
+    {
+      "level": "A2",
+      "skill": "vocab",
+      "topic": "слова: профессии",
+      "type": "picture",
+      "pic": "img:geologist",
+      "q": "Кто на картинке?",
+      "options": [
+        "geologist",
+        "doctor",
+        "pilot"
+      ],
+      "answer": "geologist"
+    },
+    {
+      "level": "A2",
+      "skill": "grammar",
+      "topic": "Present Continuous",
+      "type": "choice",
+      "q": "Look! The crew ___ the pipe now.",
+      "options": [
+        "changes",
+        "is changing",
+        "changed"
+      ],
+      "answer": "is changing"
+    },
+    {
+      "level": "A2",
+      "skill": "vocab",
+      "topic": "слова: профессии",
+      "type": "picture",
+      "pic": "img:driller",
+      "q": "Кто на картинке?",
+      "options": [
+        "driller",
+        "cook",
+        "driver"
+      ],
+      "answer": "driller"
+    },
+    {
+      "level": "A2",
+      "skill": "grammar",
+      "topic": "сравнения (better)",
+      "type": "choice",
+      "q": "The new bit is ___ than the old one.",
+      "options": [
+        "good",
+        "better",
+        "best"
+      ],
+      "answer": "better"
+    },
+    {
+      "level": "A2",
+      "skill": "vocab",
+      "topic": "слова: скважина",
+      "type": "picture",
+      "pic": "img:well",
+      "q": "Что на картинке?",
+      "options": [
+        "river",
+        "road",
+        "well"
+      ],
+      "answer": "well"
+    },
+    {
+      "level": "A2",
+      "skill": "grammar",
+      "topic": "must / have to",
+      "type": "choice",
+      "q": "You ___ wear a hard hat on the rig. It is the rule.",
+      "options": [
+        "must",
+        "may",
+        "would"
+      ],
+      "answer": "must"
+    },
+    {
+      "level": "A2",
+      "skill": "vocab",
+      "topic": "слова: работа",
+      "type": "picture",
+      "pic": "img:shift",
+      "q": "На картинке график дневных и ночных…",
+      "options": [
+        "shifts",
+        "holidays",
+        "lessons"
+      ],
+      "answer": "shifts"
+    },
+    {
+      "level": "A2",
+      "skill": "reading",
+      "topic": "чтение",
+      "type": "choice",
+      "text": "Yesterday the team drilled 300 meters. In the evening the bit broke, so they pulled the drill string out of the hole.",
+      "q": "How many meters did the team drill yesterday?",
+      "options": [
+        "30",
+        "300",
+        "3,000"
+      ],
+      "answer": "300"
+    },
+    {
+      "level": "A2",
+      "skill": "reading",
+      "topic": "чтение",
+      "type": "choice",
+      "text": "Yesterday the team drilled 300 meters. In the evening the bit broke, so they pulled the drill string out of the hole.",
+      "q": "Why did they pull the drill string out?",
+      "options": [
+        "The shift ended.",
+        "The bit broke.",
+        "The well was finished."
+      ],
+      "answer": "The bit broke."
+    },
+    {
+      "level": "A2",
+      "skill": "listening",
+      "topic": "аудирование",
+      "type": "choice",
+      "listen": "We changed the bit at night.",
+      "q": "Когда поменяли долото?",
+      "options": [
+        "Утром",
+        "Днём",
+        "Ночью"
+      ],
+      "answer": "Ночью"
+    },
+    {
+      "level": "B1",
+      "skill": "grammar",
+      "topic": "Present Perfect",
+      "type": "choice",
+      "q": "I ___ in this company since 2019.",
+      "options": [
+        "work",
+        "have worked",
+        "am working"
+      ],
+      "answer": "have worked"
+    },
+    {
+      "level": "B1",
+      "skill": "grammar",
+      "topic": "условные предложения (if)",
+      "type": "choice",
+      "q": "If the pressure rises, we ___ drilling.",
+      "options": [
+        "will stop",
+        "would stopped",
+        "stopped"
+      ],
+      "answer": "will stop"
+    },
+    {
+      "level": "B1",
+      "skill": "grammar",
+      "topic": "пассив (were sent)",
+      "type": "choice",
+      "q": "The core samples ___ to the lab yesterday.",
+      "options": [
+        "sent",
+        "were sent",
+        "are send"
+      ],
+      "answer": "were sent"
+    },
+    {
+      "level": "B1",
+      "skill": "vocab",
+      "topic": "слова: безопасность (HSE)",
+      "type": "picture",
+      "pic": "img:extinguisher",
+      "q": "Что на картинке?",
+      "options": [
+        "fire extinguisher",
+        "gas cylinder",
+        "water pump"
+      ],
+      "answer": "fire extinguisher"
+    },
+    {
+      "level": "B1",
+      "skill": "reading",
+      "topic": "чтение",
+      "type": "choice",
+      "text": "The well has reached the target layer. If the gamma ray stays low, the geologist will keep the trajectory. If it rises, the bit is probably close to the shale.",
+      "q": "What will the geologist do if the gamma ray stays low?",
+      "options": [
+        "Stop drilling.",
+        "Keep the trajectory.",
+        "Change the bit."
+      ],
+      "answer": "Keep the trajectory."
+    },
+    {
+      "level": "B1",
+      "skill": "listening",
+      "topic": "аудирование",
+      "type": "choice",
+      "listen": "The samples have already been sent to the laboratory.",
+      "q": "Что вы услышали?",
+      "options": [
+        "Образцы уже отправили в лабораторию.",
+        "Образцы ещё не отправили.",
+        "Лаборатория прислала образцы."
+      ],
+      "answer": "Образцы уже отправили в лабораторию."
+    }
+  ]
+}

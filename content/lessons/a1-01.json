@@ -1,0 +1,1428 @@
+{
+ "id": "a1-01",
+ "version": 4,
+ "level": "A1",
+ "track": "oilgas",
+ "explainLang": "ru",
+ "title": "Урок 1. Глагол to be",
+ "subtitle": "am, is, are — как сказать, кто ты, какой предмет и где он находится.",
+ "minutes": 10,
+ "rule": [
+  {
+   "title": "Главное правило английского",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В английском предложении **всегда есть глагол** — даже там, где в русском его нет."
+    },
+    {
+     "type": "compare",
+     "ru": "Я ▢ геолог.",
+     "ruNote": "По-русски глагол не нужен — и так понятно.",
+     "en": "I **am** a geologist.",
+     "enNote": "По-английски без глагола нельзя."
+    },
+    {
+     "type": "p",
+     "text": "Если в русском предложении глагола нет («Я геолог», «Он на буровой», «Долото новое»), в английском ставим глагол **to be**."
+    },
+    {
+     "type": "meanings",
+     "title": "to be = быть, являться, находиться",
+     "items": [
+      {
+       "ru": "являться (кто?)",
+       "en": "I **am** a geologist.",
+       "tr": "Я геолог (= я являюсь геологом)"
+      },
+      {
+       "ru": "находиться (где?)",
+       "en": "He **is** on the rig.",
+       "tr": "Он на буровой (= он находится на буровой)"
+      },
+      {
+       "ru": "быть (какой?)",
+       "en": "The bit **is** new.",
+       "tr": "Долото новое (дословно: «долото есть новое»)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Три формы to be: am, is, are",
+   "blocks": [
+    {
+     "type": "tree",
+     "root": "to be",
+     "rootRu": "быть, являться, находиться",
+     "rootNote": "В предложении **to be** не пишут — вместо него одна из трёх форм. Какая — зависит от того, **кто** («я», «он», «мы»…). В русском глагол тоже меняется: я работа**ю**, он работа**ет**, мы работа**ем**.",
+     "groups": [
+      {
+       "form": "am",
+       "who": [
+        [
+         "I",
+         "я"
+        ]
+       ],
+       "ex": "I am a geologist.",
+       "exRu": "Я геолог.",
+       "hint": "только с I",
+       "ruParallel": [
+        "я работа",
+        "ю"
+       ]
+      },
+      {
+       "form": "is",
+       "who": [
+        [
+         "he",
+         "он"
+        ],
+        [
+         "she",
+         "она"
+        ],
+        [
+         "it",
+         "о предмете (он, она, оно)"
+        ]
+       ],
+       "ex": "He is a driller.",
+       "exRu": "Он бурильщик.",
+       "hint": "он, она или один предмет",
+       "ruParallel": [
+        "он работа",
+        "ет"
+       ]
+      },
+      {
+       "form": "are",
+       "who": [
+        [
+         "you",
+         "ты, вы"
+        ],
+        [
+         "we",
+         "мы"
+        ],
+        [
+         "they",
+         "они"
+        ]
+       ],
+       "ex": "We are a team.",
+       "exRu": "Мы — команда.",
+       "hint": "ты/вы, мы, они — и когда их несколько",
+       "ruParallel": [
+        "мы работа",
+        "ем"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Кто? Что?",
+      "am / is / are",
+      "Кто? Какой? Где?"
+     ],
+     "rows": [
+      [
+       "I",
+       "am",
+       "a geologist."
+      ],
+      [
+       "The rig",
+       "is",
+       "ready."
+      ],
+      [
+       "We",
+       "are",
+       "on the rig."
+      ]
+     ],
+     "rowsRu": [
+      "Я геолог.",
+      "Буровая готова.",
+      "Мы на буровой."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Вместо he, she, it, they — имя или предмет",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Часто в предложении стоит не местоимение, а имя человека или название предмета. Форму глагола выбираем так же: **один** — is, **несколько** — are."
+    },
+    {
+     "type": "swap",
+     "title": "Один или несколько?",
+     "rows": [
+      {
+       "pron": "he / she / it",
+       "ru": "единственное число",
+       "subs": [
+        "Tom",
+        "Anna",
+        "the rig"
+       ],
+       "verb": "is",
+       "ex": "The rig is ready.",
+       "exRu": "Буровая готова.",
+       "tag": "ед. ч. — один"
+      },
+      {
+       "pron": "they",
+       "ru": "множественное число",
+       "subs": [
+        "Tom and Anna",
+        "the bits"
+       ],
+       "verb": "are",
+       "ex": "Tom and Anna are on the rig.",
+       "exRu": "Том и Анна на буровой.",
+       "tag": "мн. ч. — несколько",
+       "note": "Множественное число обычно = слово + **s**: bit → bit**s**, rig → rig**s**, driller → driller**s**."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "А что за **a** во фразе **I am a geologist**? Это артикль — о нём на следующем экране."
+    }
+   ]
+  },
+  {
+   "title": "Артикли: a, an, the",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В английском перед существительным (человек, предмет) обычно стоит маленькое слово — **артикль**. В русском таких слов нет, на русский артикль **не переводится**."
+    },
+    {
+     "type": "articles",
+     "items": [
+      {
+       "art": "a",
+       "when": "Один, какой-то, любой. Говорим впервые или называем профессию.",
+       "rule": "перед согласным звуком",
+       "ex": [
+        "a geologist",
+        "a driller",
+        "a rig"
+       ],
+       "exRu": [
+        "геолог",
+        "бурильщик",
+        "буровая"
+       ]
+      },
+      {
+       "art": "an",
+       "when": "То же, что a, но слово начинается с гласного звука — так легче произносить.",
+       "rule": "перед гласным звуком (обычно это буквы a, e, i, o, u)",
+       "ex": [
+        "an engineer",
+        "an office"
+       ],
+       "exRu": [
+        "инженер",
+        "офис"
+       ]
+      },
+      {
+       "art": "the",
+       "when": "Тот самый, конкретный. Уже понятно, о чём речь: о нём говорили или он один.",
+       "rule": "перед любым звуком",
+       "ex": [
+        "the rig",
+        "the bit",
+        "the office"
+       ],
+       "exRu": [
+        "(эта) буровая",
+        "(это) долото",
+        "(этот) офис"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Как это работает в рассказе: сначала **a** (впервые), потом **the** (уже знаем, о ком речь)."
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "en": "Tom is a driller.",
+       "ru": "Том — бурильщик (говорим о нём впервые)"
+      },
+      {
+       "en": "The driller is on the rig.",
+       "ru": "Этот бурильщик (Том) на буровой"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Артикль **не нужен** перед именами (Tom, Anna) и перед I, you, he, she, it, we, they: **Tom is a driller**, а не The Tom."
+    }
+   ]
+  },
+  {
+   "title": "Отрицание: «не»",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Чтобы сказать «не», ставим **not** сразу после am / is / are."
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Кто? Что?",
+      "am / is / are",
+      "not",
+      "…"
+     ],
+     "rows": [
+      [
+       "I",
+       "am",
+       "not",
+       "a driller."
+      ],
+      [
+       "He",
+       "is",
+       "not",
+       "on the rig."
+      ],
+      [
+       "They",
+       "are",
+       "not",
+       "ready."
+      ]
+     ],
+     "rowsRu": [
+      "Я не бурильщик.",
+      "Его нет на буровой.",
+      "Они не готовы."
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "en": "The rig is not ready.",
+       "ru": "Буровая не готова.",
+       "short": "The rig isn't ready."
+      },
+      {
+       "en": "We are not on the rig.",
+       "ru": "Мы не на буровой.",
+       "short": "We aren't on the rig."
+      },
+      {
+       "en": "I am not a geologist.",
+       "ru": "Я не геолог.",
+       "short": "I'm not a geologist."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "В разговоре часто сокращают: is not → **isn't**, are not → **aren't**, I am not → **I'm not**."
+    }
+   ]
+  },
+  {
+   "title": "Вопрос и короткий ответ",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Чтобы задать вопрос, **ставим am / is / are в начало** предложения. Слова те же — меняется только порядок."
+    },
+    {
+     "type": "transform",
+     "from": "He **is** a driller.",
+     "fromRu": "Он бурильщик.",
+     "to": "**Is** he a driller?",
+     "toRu": "Он бурильщик?"
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Am / Is / Are",
+      "кто? что?",
+      "…?"
+     ],
+     "rows": [
+      [
+       "Are",
+       "you",
+       "a geologist?"
+      ],
+      [
+       "Is",
+       "the rig",
+       "ready?"
+      ],
+      [
+       "Is",
+       "Tom",
+       "on the rig?"
+      ]
+     ],
+     "rowsRu": [
+      "Ты геолог?",
+      "Буровая готова?",
+      "Том на буровой?"
+     ],
+     "verbCol": 0
+    },
+    {
+     "type": "p",
+     "text": "На такой вопрос коротко отвечают **Yes** или **No** + кто + am / is / are:"
+    },
+    {
+     "type": "answers",
+     "rows": [
+      [
+       "Are you a geologist?",
+       "Yes, I am.",
+       "No, I am not.",
+       "No, I'm not."
+      ],
+      [
+       "Is he a driller?",
+       "Yes, he is.",
+       "No, he is not.",
+       "No, he isn't."
+      ],
+      [
+       "Is the rig ready?",
+       "Yes, it is.",
+       "No, it is not.",
+       "No, it isn't."
+      ],
+      [
+       "Are they on the rig?",
+       "Yes, they are.",
+       "No, they are not.",
+       "No, they aren't."
+      ]
+     ],
+     "cols": [
+      "Вопрос",
+      "Да",
+      "Нет",
+      "Нет — сокращённо"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Отвечаем тем же глаголом, но по смыслу: на **Are you…?** отвечаем **Yes, I am**. Ответ без глагола (Yes, I) — ошибка."
+    }
+   ]
+  },
+  {
+   "title": "Сокращения: I'm, isn't, aren't",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В разговоре и в переписке **am / is / are** почти всегда сокращают: пропущенную букву заменяет апостроф (')."
+    },
+    {
+     "type": "contractions",
+     "title": "Полная форма → короткая",
+     "rows": [
+      {
+       "full": "I am",
+       "short": "I'm",
+       "ex": "I'm a geologist.",
+       "ru": "Я геолог"
+      },
+      {
+       "full": "he is",
+       "short": "he's",
+       "ex": "He's a driller.",
+       "ru": "Он бурильщик"
+      },
+      {
+       "full": "we are",
+       "short": "we're",
+       "ex": "We're a team.",
+       "ru": "Мы — команда"
+      },
+      {
+       "full": "is not",
+       "short": "isn't",
+       "ex": "The rig isn't ready.",
+       "ru": "Буровая не готова"
+      },
+      {
+       "full": "are not",
+       "short": "aren't",
+       "ex": "They aren't on the rig.",
+       "ru": "Их нет на буровой"
+      },
+      {
+       "full": "I am not",
+       "short": "I'm not",
+       "ex": "I'm not a driller.",
+       "ru": "Я не бурильщик"
+      }
+     ],
+     "warn": "В ответе «да» сокращать нельзя: правильно **Yes, I am**, а не Yes, I'm. В «нет» — можно: **No, I'm not**. Формы amn't нет — только **I'm not**."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "en": "I am a geologist.",
+   "ru": "Я геолог."
+  },
+  {
+   "en": "You are an engineer.",
+   "ru": "Ты инженер. / Вы инженер."
+  },
+  {
+   "en": "He is a driller.",
+   "ru": "Он бурильщик."
+  },
+  {
+   "en": "She is in the office.",
+   "ru": "Она в офисе."
+  },
+  {
+   "en": "The bit is new.",
+   "ru": "Долото новое."
+  },
+  {
+   "en": "We are not in the office.",
+   "ru": "Мы не в офисе."
+  },
+  {
+   "en": "Is the rig ready?",
+   "ru": "Буровая готова?"
+  },
+  {
+   "en": "Yes, it is.",
+   "ru": "Да, готова."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "q": "I ___ a geologist.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "am",
+   "why": "С **I** всегда **am**."
+  },
+  {
+   "type": "choice",
+   "q": "She ___ an engineer.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "is",
+   "why": "С **she** — **is**."
+  },
+  {
+   "type": "choice",
+   "q": "They ___ on the rig.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "are",
+   "why": "С **they** — **are**."
+  },
+  {
+   "type": "choice",
+   "q": "Tom and Anna ___ on the rig.",
+   "ru": "Том и Анна на буровой.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "are",
+   "why": "**Tom and Anna** — их двое, это they → **are**."
+  },
+  {
+   "type": "choice",
+   "q": "The bits ___ new.",
+   "ru": "Долота новые.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "are",
+   "why": "**bits** — несколько долот (слово + s) → **are**."
+  },
+  {
+   "type": "choice",
+   "q": "He is ___ engineer.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "an",
+   "why": "**engineer** начинается с гласного звука → **an**."
+  },
+  {
+   "type": "choice",
+   "q": "She is ___ driller.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "a",
+   "why": "Профессия, слово начинается с согласного звука → **a**."
+  },
+  {
+   "type": "choice",
+   "q": "Is ___ rig ready?",
+   "ru": "Наша (та самая) буровая готова?",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "the",
+   "why": "Речь о конкретной, нашей буровой → **the**."
+  },
+  {
+   "type": "build",
+   "ru": "Долото новое.",
+   "words": [
+    "is",
+    "The",
+    "new",
+    "bit"
+   ],
+   "answer": "The bit is new",
+   "why": "Порядок: что? (**The bit**) → **is** → какое? (**new**)."
+  },
+  {
+   "type": "input",
+   "q": "We ___ a team.",
+   "ru": "Мы — команда.",
+   "answer": "are",
+   "why": "С **we** — **are**."
+  },
+  {
+   "type": "choice",
+   "q": "He ___ not a driller.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "is",
+   "why": "Отрицание: **he** + **is** + **not**."
+  },
+  {
+   "type": "build",
+   "ru": "Буровая не готова.",
+   "words": [
+    "isn't",
+    "The",
+    "ready",
+    "rig"
+   ],
+   "answer": "The rig isn't ready",
+   "why": "**isn't** = is not. Порядок: что? (**The rig**) → **isn't** → какая? (**ready**)."
+  },
+  {
+   "type": "choice",
+   "q": "___ the rig ready?",
+   "ru": "Буровая готова?",
+   "options": [
+    "Is",
+    "Are",
+    "Am"
+   ],
+   "answer": "Is",
+   "why": "В вопросе глагол идёт первым. **The rig** — это it → **Is**."
+  },
+  {
+   "type": "build",
+   "ru": "Вы инженер?",
+   "words": [
+    "engineer",
+    "Are",
+    "an",
+    "you"
+   ],
+   "answer": "Are you an engineer",
+   "why": "В вопросе **Are** идёт первым, потом **you**."
+  },
+  {
+   "type": "choice",
+   "q": "Are you ready? — Yes, I ___.",
+   "ru": "Ты готов? — Да.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "am",
+   "why": "Короткий ответ: **Yes, I am**. Сокращать в «да» нельзя (Yes, I'm — ошибка)."
+  },
+  {
+   "type": "picture",
+   "pic": "img:bit",
+   "q": "Что на картинке?",
+   "options": [
+    "rig",
+    "well",
+    "bit"
+   ],
+   "answer": "bit",
+   "why": "**bit** — долото."
+  }
+ ],
+ "words": [
+  {
+   "en": "geologist",
+   "ipa": "dʒiˈɒlədʒɪst",
+   "ru": "геолог",
+   "pic": "img:geologist",
+   "ex": "I am a geologist."
+  },
+  {
+   "en": "engineer",
+   "ipa": "ˌendʒɪˈnɪə",
+   "ru": "инженер",
+   "pic": "img:engineer",
+   "ex": "She is an engineer."
+  },
+  {
+   "en": "driller",
+   "ipa": "ˈdrɪlə",
+   "ru": "бурильщик",
+   "pic": "img:driller",
+   "ex": "Tom is a driller."
+  },
+  {
+   "en": "rig",
+   "ipa": "rɪɡ",
+   "ru": "буровая (установка)",
+   "pic": "img:rig",
+   "ex": "The rig is ready."
+  },
+  {
+   "en": "bit",
+   "ipa": "bɪt",
+   "ru": "долото",
+   "pic": "img:bit",
+   "ex": "The bit is new."
+  },
+  {
+   "en": "well",
+   "ipa": "wel",
+   "ru": "скважина",
+   "pic": "img:well",
+   "ex": "The well is deep."
+  },
+  {
+   "en": "team",
+   "ipa": "tiːm",
+   "ru": "команда, бригада",
+   "pic": "img:team",
+   "ex": "We are a good team."
+  },
+  {
+   "en": "office",
+   "ipa": "ˈɒfɪs",
+   "ru": "офис",
+   "pic": "img:office",
+   "ex": "He is in the office."
+  },
+  {
+   "en": "shift",
+   "ipa": "ʃɪft",
+   "ru": "смена",
+   "pic": "img:shift",
+   "ex": "I am on the night shift."
+  },
+  {
+   "en": "ready",
+   "ipa": "ˈredi",
+   "ru": "готовый",
+   "pic": "img:ready",
+   "ex": "Are you ready?"
+  }
+ ],
+ "dialog": {
+  "title": "Первый день на буровой",
+  "speakers": {
+   "A": "Anna",
+   "T": "Tom"
+  },
+  "lines": [
+   {
+    "s": "A",
+    "en": "Hi! I am Anna. I am the new geologist.",
+    "ru": "Привет! Я Анна. Я новый геолог."
+   },
+   {
+    "s": "T",
+    "en": "Hello, Anna! I am Tom. I am a driller.",
+    "ru": "Здравствуй, Анна! Я Том. Я бурильщик."
+   },
+   {
+    "s": "A",
+    "en": "Nice to meet you, Tom. Are you on the day shift?",
+    "ru": "Приятно познакомиться, Том. Ты в дневную смену?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, I am. We are a good team.",
+    "ru": "Да. У нас хорошая команда."
+   },
+   {
+    "s": "A",
+    "en": "Is the rig ready?",
+    "ru": "Буровая готова?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, it is. The bit is new.",
+    "ru": "Да. Долото новое."
+   },
+   {
+    "s": "A",
+    "en": "Great! Is the engineer here?",
+    "ru": "Отлично! Инженер здесь?"
+   },
+   {
+    "s": "T",
+    "en": "No, he is not. He is in the office.",
+    "ru": "Нет. Он в офисе."
+   }
+  ]
+ },
+ "dialogTasks": [
+  {
+   "type": "truefalse",
+   "q": "Anna is a driller.",
+   "answer": false,
+   "why": "Anna **is** a geologist."
+  },
+  {
+   "type": "truefalse",
+   "q": "Tom is on the day shift.",
+   "answer": true,
+   "why": "**Yes, I am** — да, Том в дневную смену."
+  },
+  {
+   "type": "truefalse",
+   "q": "The engineer is on the rig.",
+   "answer": false,
+   "why": "He **is** in the office."
+  },
+  {
+   "type": "input",
+   "q": "The ___ is new.",
+   "ru": "Долото новое.",
+   "answer": "bit",
+   "why": "**bit** — долото."
+  }
+ ],
+ "test": [
+  {
+   "type": "choice",
+   "q": "I ___ on the day shift.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "am",
+   "why": "С **I** — **am**."
+  },
+  {
+   "type": "choice",
+   "q": "The rig ___ ready.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "is",
+   "why": "**The rig** = it → **is**."
+  },
+  {
+   "type": "choice",
+   "q": "«Мы в офисе.»",
+   "options": [
+    "We is in the office.",
+    "We are in the office.",
+    "We in the office."
+   ],
+   "answer": "We are in the office.",
+   "why": "С **we** — **are**. Без глагола нельзя."
+  },
+  {
+   "type": "choice",
+   "q": "Is Tom a driller?",
+   "options": [
+    "Yes, he is.",
+    "Yes, he are.",
+    "Yes, I am."
+   ],
+   "answer": "Yes, he is.",
+   "why": "Tom = **he** → **Yes, he is.**"
+  },
+  {
+   "type": "choice",
+   "q": "«Их нет на буровой.»",
+   "options": [
+    "They not on the rig.",
+    "They isn't on the rig.",
+    "They aren't on the rig."
+   ],
+   "answer": "They aren't on the rig.",
+   "why": "**They** → **are not** = **aren't**. Без глагола нельзя."
+  },
+  {
+   "type": "picture",
+   "pic": "img:well",
+   "q": "Что на картинке?",
+   "options": [
+    "well",
+    "bit",
+    "rig"
+   ],
+   "answer": "well",
+   "why": "**well** — скважина."
+  }
+ ],
+ "passPercent": 80,
+ "glossary": {
+  "i": {
+   "ru": "я",
+   "ipa": "aɪ"
+  },
+  "am": {
+   "ru": "есть, являюсь (to be для I)",
+   "ipa": "æm"
+  },
+  "a": {
+   "ru": "артикль: «один, какой-то». Не переводится",
+   "ipa": "ə"
+  },
+  "an": {
+   "ru": "то же, что a, — перед гласным звуком",
+   "ipa": "ən"
+  },
+  "the": {
+   "ru": "артикль: «тот самый». Не переводится",
+   "ipa": "ðə"
+  },
+  "you": {
+   "ru": "ты, вы",
+   "ipa": "juː"
+  },
+  "are": {
+   "ru": "есть (to be для you, we, they)",
+   "ipa": "ɑː"
+  },
+  "he": {
+   "ru": "он",
+   "ipa": "hiː"
+  },
+  "she": {
+   "ru": "она",
+   "ipa": "ʃiː"
+  },
+  "it": {
+   "ru": "он / она / оно (о предмете)",
+   "ipa": "ɪt"
+  },
+  "we": {
+   "ru": "мы",
+   "ipa": "wiː"
+  },
+  "they": {
+   "ru": "они",
+   "ipa": "ðeɪ"
+  },
+  "is": {
+   "ru": "есть (to be для he, she, it)",
+   "ipa": "ɪz"
+  },
+  "not": {
+   "ru": "не",
+   "ipa": "nɒt"
+  },
+  "geologist": {
+   "ru": "геолог",
+   "ipa": "dʒiˈɒlədʒɪst"
+  },
+  "engineer": {
+   "ru": "инженер",
+   "ipa": "ˌendʒɪˈnɪə"
+  },
+  "driller": {
+   "ru": "бурильщик",
+   "ipa": "ˈdrɪlə"
+  },
+  "rig": {
+   "ru": "буровая (установка)",
+   "ipa": "rɪɡ"
+  },
+  "bit": {
+   "ru": "долото",
+   "ipa": "bɪt"
+  },
+  "well": {
+   "ru": "скважина",
+   "ipa": "wel"
+  },
+  "team": {
+   "ru": "команда, бригада",
+   "ipa": "tiːm"
+  },
+  "office": {
+   "ru": "офис",
+   "ipa": "ˈɒfɪs"
+  },
+  "shift": {
+   "ru": "смена (рабочая)",
+   "ipa": "ʃɪft"
+  },
+  "ready": {
+   "ru": "готовый",
+   "ipa": "ˈredi"
+  },
+  "new": {
+   "ru": "новый",
+   "ipa": "njuː"
+  },
+  "good": {
+   "ru": "хороший",
+   "ipa": "ɡʊd"
+  },
+  "day": {
+   "ru": "день; day shift — дневная смена",
+   "ipa": "deɪ"
+  },
+  "night": {
+   "ru": "ночь; night shift — ночная смена",
+   "ipa": "naɪt"
+  },
+  "in": {
+   "ru": "в (внутри)",
+   "ipa": "ɪn"
+  },
+  "on": {
+   "ru": "на; о технике — включён (The pump is on — насос включён)",
+   "ipa": "ɒn"
+  },
+  "hi": {
+   "ru": "привет",
+   "ipa": "haɪ"
+  },
+  "hello": {
+   "ru": "здравствуйте, привет",
+   "ipa": "həˈləʊ"
+  },
+  "nice": {
+   "ru": "приятный; Nice to meet you — приятно познакомиться",
+   "ipa": "naɪs"
+  },
+  "to": {
+   "ru": "частица перед глаголом (Nice to meet you)",
+   "ipa": "tə"
+  },
+  "meet": {
+   "ru": "встречать, знакомиться",
+   "ipa": "miːt"
+  },
+  "yes": {
+   "ru": "да",
+   "ipa": "jes"
+  },
+  "no": {
+   "ru": "нет",
+   "ipa": "nəʊ"
+  },
+  "great": {
+   "ru": "отлично, здорово",
+   "ipa": "ɡreɪt"
+  },
+  "here": {
+   "ru": "здесь",
+   "ipa": "hɪə"
+  },
+  "deep": {
+   "ru": "глубокий",
+   "ipa": "diːp"
+  },
+  "anna": {
+   "ru": "Анна (имя)",
+   "ipa": "ˈænə"
+  },
+  "tom": {
+   "ru": "Том (имя)",
+   "ipa": "tɒm"
+  },
+  "isn't": {
+   "ru": "не (= is not)",
+   "ipa": "ˈɪznt"
+  },
+  "aren't": {
+   "ru": "не (= are not)",
+   "ipa": "ɑːnt"
+  },
+  "i'm": {
+   "ru": "я (= I am)",
+   "ipa": "aɪm"
+  },
+  "and": {
+   "ru": "и",
+   "ipa": "ænd"
+  },
+  "be": {
+   "ru": "быть; to be — быть, являться, находиться",
+   "ipa": "biː"
+  },
+  "bits": {
+   "ru": "долота (мн. ч. от bit)",
+   "ipa": "bɪts"
+  },
+  "derrick": {
+   "ru": "буровая вышка",
+   "ipa": "ˈderɪk"
+  },
+  "drill": {
+   "ru": "бурить; drill pipe — бурильная труба",
+   "ipa": "drɪl"
+  },
+  "drilling": {
+   "ru": "бурение; drilling mud — буровой раствор",
+   "ipa": "ˈdrɪlɪŋ"
+  },
+  "floor": {
+   "ru": "пол; drill floor — буровая площадка",
+   "ipa": "flɔː"
+  },
+  "pipe": {
+   "ru": "труба",
+   "ipa": "paɪp"
+  },
+  "string": {
+   "ru": "колонна (труб); drill string — бурильная колонна",
+   "ipa": "strɪŋ"
+  },
+  "bha": {
+   "ru": "КНБК — компоновка низа бурильной колонны",
+   "ipa": "ˌbiː eɪtʃ ˈeɪ"
+  },
+  "mud": {
+   "ru": "буровой раствор (дословно «грязь»)",
+   "ipa": "mʌd"
+  },
+  "pump": {
+   "ru": "насос",
+   "ipa": "pʌmp"
+  },
+  "casing": {
+   "ru": "обсадная колонна",
+   "ipa": "ˈkeɪsɪŋ"
+  },
+  "wellhead": {
+   "ru": "устье скважины",
+   "ipa": "ˈwelhed"
+  },
+  "depth": {
+   "ru": "глубина",
+   "ipa": "depθ"
+  },
+  "core": {
+   "ru": "керн",
+   "ipa": "kɔː"
+  },
+  "crew": {
+   "ru": "буровая бригада",
+   "ipa": "kruː"
+  },
+  "toolpusher": {
+   "ru": "буровой мастер",
+   "ipa": "ˈtuːlpʊʃə"
+  },
+  "logger": {
+   "ru": "mud logger — оператор станции ГТИ",
+   "ipa": "ˈlɒɡə"
+  },
+  "hard": {
+   "ru": "твёрдый; hard hat — каска",
+   "ipa": "hɑːd"
+  },
+  "hat": {
+   "ru": "шляпа; hard hat — каска",
+   "ipa": "hæt"
+  },
+  "tall": {
+   "ru": "высокий",
+   "ipa": "tɔːl"
+  },
+  "heavy": {
+   "ru": "тяжёлый",
+   "ipa": "ˈhevi"
+  },
+  "box": {
+   "ru": "ящик",
+   "ipa": "bɒks"
+  },
+  "cabin": {
+   "ru": "вагончик, кабина",
+   "ipa": "ˈkæbɪn"
+  },
+  "my": {
+   "ru": "мой",
+   "ipa": "maɪ"
+  },
+  "white": {
+   "ru": "белый",
+   "ipa": "waɪt"
+  },
+  "meters": {
+   "ru": "метры",
+   "ipa": "ˈmiːtəz"
+  },
+  "drillpipe": {
+   "ru": "бурильная труба",
+   "ipa": "ˈdrɪlpaɪp"
+  },
+  "drillstring": {
+   "ru": "бурильная колонна",
+   "ipa": "ˈdrɪlstrɪŋ"
+  },
+  "logging": {
+   "ru": "каротаж, запись данных; logging unit — станция ГТИ / каротажная станция",
+   "ipa": "ˈlɒɡɪŋ"
+  },
+  "unit": {
+   "ru": "установка, станция",
+   "ipa": "ˈjuːnɪt"
+  },
+  "he's": {
+   "ru": "он (= he is)",
+   "ipa": "hiːz"
+  },
+  "we're": {
+   "ru": "мы (= we are)",
+   "ipa": "wɪə"
+  },
+  "they're": {
+   "ru": "они (= they are)",
+   "ipa": "ðeə"
+  },
+  "it's": {
+   "ru": "это, он, она — о предмете (= it is)",
+   "ipa": "ɪts"
+  },
+  "she's": {
+   "ru": "она (= she is)",
+   "ipa": "ʃiːz"
+  },
+  "you're": {
+   "ru": "ты, вы (= you are)",
+   "ipa": "jɔː"
+  }
+ },
+ "techWords": [
+  {
+   "en": "derrick",
+   "ipa": "ˈderɪk",
+   "ru": "буровая вышка",
+   "ex": "The derrick is tall.",
+   "exRu": "Вышка высокая.",
+   "group": "rig",
+   "src": "SLB · Multitran",
+   "pic": "img:t-derrick"
+  },
+  {
+   "en": "drill floor",
+   "ipa": "drɪl flɔː",
+   "ru": "буровая площадка (пол буровой)",
+   "ex": "The crew is on the drill floor.",
+   "exRu": "Бригада на буровой площадке.",
+   "group": "rig",
+   "src": "Multitran",
+   "pic": "img:t-drill-floor"
+  },
+  {
+   "en": "drillpipe",
+   "ipa": "ˈdrɪlpaɪp",
+   "ru": "бурильная труба",
+   "ex": "The drillpipe is new.",
+   "exRu": "Бурильная труба новая.",
+   "group": "drilling",
+   "alt": "также пишут drill pipe",
+   "src": "SLB · Multitran",
+   "pic": "img:t-drillpipe"
+  },
+  {
+   "en": "drillstring",
+   "ipa": "ˈdrɪlstrɪŋ",
+   "ru": "бурильная колонна",
+   "ex": "The drillstring is in the well.",
+   "exRu": "Бурильная колонна в скважине.",
+   "group": "drilling",
+   "alt": "также пишут drill string",
+   "src": "SLB · Multitran",
+   "pic": "img:t-drillstring"
+  },
+  {
+   "en": "BHA",
+   "ipa": "ˌbiː eɪtʃ ˈeɪ",
+   "ru": "КНБК — компоновка низа бурильной колонны",
+   "ex": "The BHA is ready.",
+   "exRu": "КНБК готова.",
+   "group": "drilling",
+   "alt": "bottomhole assembly",
+   "src": "SLB · Multitran",
+   "pic": "img:t-bha"
+  },
+  {
+   "en": "drilling mud",
+   "ipa": "ˈdrɪlɪŋ mʌd",
+   "ru": "буровой раствор",
+   "ex": "The drilling mud is heavy.",
+   "exRu": "Буровой раствор тяжёлый.",
+   "group": "drilling",
+   "alt": "то же: drilling fluid, mud",
+   "src": "SLB · Multitran",
+   "pic": "img:t-drilling-mud"
+  },
+  {
+   "en": "mud pump",
+   "ipa": "mʌd pʌmp",
+   "ru": "буровой насос",
+   "ex": "The mud pump is on.",
+   "exRu": "Буровой насос включён.",
+   "group": "rig",
+   "src": "Multitran",
+   "pic": "img:t-mud-pump"
+  },
+  {
+   "en": "casing",
+   "ipa": "ˈkeɪsɪŋ",
+   "ru": "обсадная колонна (колонна обсадных труб)",
+   "ex": "The casing is in the well.",
+   "exRu": "Обсадная колонна в скважине.",
+   "group": "well",
+   "src": "SLB · Multitran",
+   "pic": "img:t-casing"
+  },
+  {
+   "en": "wellhead",
+   "ipa": "ˈwelhed",
+   "ru": "устье скважины (устьевое оборудование)",
+   "ex": "The wellhead is new.",
+   "exRu": "Устьевое оборудование новое.",
+   "group": "well",
+   "src": "SLB · Multitran",
+   "pic": "img:t-wellhead"
+  },
+  {
+   "en": "depth",
+   "ipa": "depθ",
+   "ru": "глубина",
+   "ex": "The depth is 2,500 meters.",
+   "exRu": "Глубина — 2 500 метров.",
+   "group": "well",
+   "src": "общий словарь",
+   "pic": "img:t-depth"
+  },
+  {
+   "en": "core",
+   "ipa": "kɔː",
+   "ru": "керн",
+   "ex": "The core is in the core box.",
+   "exRu": "Керн в керновом ящике.",
+   "group": "geology",
+   "src": "SLB · Multitran",
+   "pic": "img:t-core"
+  },
+  {
+   "en": "crew",
+   "ipa": "kruː",
+   "ru": "буровая бригада",
+   "ex": "The crew is ready.",
+   "exRu": "Бригада готова.",
+   "group": "people",
+   "alt": "полностью: drilling crew",
+   "src": "SLB · Multitran",
+   "pic": "img:t-crew"
+  },
+  {
+   "en": "toolpusher",
+   "ipa": "ˈtuːlpʊʃə",
+   "ru": "буровой мастер",
+   "ex": "The toolpusher is on the drill floor.",
+   "exRu": "Буровой мастер на буровой площадке.",
+   "group": "people",
+   "alt": "то же: drilling foreman",
+   "src": "SLB · Multitran",
+   "pic": "img:t-toolpusher"
+  },
+  {
+   "en": "mud logger",
+   "ipa": "mʌd ˈlɒɡə",
+   "ru": "оператор станции ГТИ",
+   "ex": "The mud logger is in the logging unit.",
+   "exRu": "Оператор ГТИ на станции ГТИ.",
+   "group": "people",
+   "src": "Иракли · РД 153-39.0-069-01 (ГТИ)",
+   "alt": "устар.: газокаротажник",
+   "pic": "img:t-mud-logger"
+  },
+  {
+   "en": "hard hat",
+   "ipa": "hɑːd hæt",
+   "ru": "каска (защитный шлем)",
+   "ex": "My hard hat is white.",
+   "exRu": "Моя каска белая.",
+   "group": "safety",
+   "src": "Multitran",
+   "pic": "img:t-hard-hat"
+  }
+ ],
+ "techGroups": {
+  "rig": "Буровая",
+  "drilling": "Бурение",
+  "well": "Скважина",
+  "geology": "Геология",
+  "people": "Люди на буровой",
+  "safety": "Безопасность"
+ }
+}

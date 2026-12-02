@@ -1,0 +1,9 @@
+{
+  "name": "BitByBit — английский для нефтегаза",
+  "short_name": "BitByBit",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#0f5c4d",
+  "lang": "ru"
+}
