@@ -378,7 +378,7 @@
     $bar.style.width = `${Math.round((idx / (steps.length - 1)) * 100)}%`;
     $app.innerHTML = '';
     const s = steps[idx];
-    ({ home, intro, rule, examples, task, words, tech, dialog, result, pIntro, pResult, reviewDone })[s.kind](s);
+    ({ home, intro, rule, examples, task, words, tech, dialog, result, pIntro, pResult, reviewDone, oilDict })[s.kind](s);
     if (DEV) $app.append(devBar());
     window.scrollTo(0, 0);
   }
@@ -758,15 +758,62 @@
     return c;
   }
 
-  // Слова урока: не больше 10 новых, и каждое уже встречалось в правиле, упражнениях и диалоге
+  // Строка словаря без картинки: 🔊, слово, перевод
+  const vocabRow = (v) => `<div class="vrow"><button type="button" class="say-chip vr-say" data-say="${esc(v.en)}" aria-label="Слушать ${esc(v.en)}">🔊</button><b>${esc(v.en)}</b><span>${esc(v.ru)}</span></div>`;
+
+  // Слова урока: все английские слова и фразы урока в одном месте, по группам.
+  // Новых слов профессии — не больше 10; они же после урока попадают в словарь нефтяника.
   function words() {
-    $app.append(el(`<div><p class="label">${T.words}</p><h2>${T.words} · ${plural(L.words.length, 'слово', 'слова', 'слов')}</h2>
-      <p class="hint">${T.wordsHint}</p></div>`));
-    const grid = el('<div class="tw-grid"></div>');
-    L.words.forEach((w) => grid.append(termCard(w)));
-    $app.append(grid);
+    $app.append(el(`<div><p class="label">${T.words}</p><h2>${T.words}</h2><p class="hint">${T.wordsHint}</p></div>`));
+    (L.vocab || [{ id: 'oil', title: '', cards: true, items: [] }]).forEach((grp) => {
+      const cards = grp.cards ? L.words.filter((w) => (grp.id === 'oil') === !!w.oil) : [];
+      const n = cards.length + grp.items.length;
+      const sec = el(`<section class="tw-group v-${esc(grp.id)}"><h3>${esc(grp.title)} <small>${n}</small></h3>
+        ${grp.id === 'oil' ? `<p class="hint">🛢 ${T.oilHint}</p>` : ''}</section>`);
+      if (cards.length) { const grid = el('<div class="tw-grid"></div>'); cards.forEach((w) => grid.append(termCard(w))); sec.append(grid); }
+      if (grp.items.length) sec.append(el(`<div class="vlist${grp.id === 'grammar' ? ' compact' : ''}">${grp.items.map(vocabRow).join('')}</div>`));
+      $app.append(sec);
+    });
     $app.append(reportButton('words'));
     $app.append(actions([btn(T.back, () => go(idx - 1), 'btn ghost'), btn(T.next, next)]));
+  }
+
+  /* ---------- Словарь нефтяника: пополняется терминами пройденных уроков ---------- */
+  // Пока урок один; когда уроков станет больше — сюда же добавятся их файлы (этап 1).
+  function oilTerms() {
+    const prog = store.get('progress', {});
+    return [L].filter((l) => prog[l.id]).map((l) => ({
+      lesson: l,
+      terms: [...l.words.filter((w) => w.oil), ...(l.vocab || []).flatMap((g) => g.items.filter((v) => v.oil))]
+    }));
+  }
+  const oilCount = () => oilTerms().reduce((n, x) => n + x.terms.length, 0);
+  function oilDict() {
+    const groups = oilTerms(), n = oilCount();
+    $app.append(el(`<div><p class="label">${T.oilTitle}</p><h2>${T.oilTitle} · ${plural(n, 'термин', 'термина', 'терминов')}</h2>
+      <p class="hint">${n ? T.oilAbout : T.oilEmpty}</p></div>`));
+    if (n) {
+      const search = el(`<input class="answer oil-search" type="search" placeholder="${T.oilSearch}" autocomplete="off" spellcheck="false" aria-label="${T.oilSearch}">`);
+      $app.append(search);
+      const nothing = el(`<p class="hint" hidden>${T.oilNothing}</p>`);
+      groups.forEach(({ lesson, terms }) => {
+        const sec = el(`<section class="tw-group"><h3 class="lesson-h">${rich(lesson.title)}</h3><div class="tw-grid"></div></section>`);
+        terms.forEach((w) => {
+          const node = w.pic ? termCard(w) : el(`<div class="vlist">${vocabRow(w)}</div>`);
+          node.dataset.find = `${w.en} ${w.ru}`.toLowerCase();
+          sec.querySelector('.tw-grid').append(node);
+        });
+        $app.append(sec);
+      });
+      $app.append(nothing);
+      search.oninput = () => {
+        const q = search.value.trim().toLowerCase();
+        let shown = 0;
+        $app.querySelectorAll('[data-find]').forEach((nd2) => { const on = !q || nd2.dataset.find.includes(q); nd2.hidden = !on; if (on) shown++; });
+        nothing.hidden = shown > 0;
+      };
+    }
+    $app.append(actions([btn(T.toHome, goHome)]));
   }
 
   /* Технические слова урока: по группам (буровая, бурение, скважина…), с озвучкой и «В мой словарь» */
@@ -1161,6 +1208,11 @@
       </div>
       ${st && !stats.today() ? `<p class="hint">${T.streakKeep}</p>` : ''}
       <div class="home-cards">
+        <button type="button" class="home-card" data-h="oil">
+          <span class="hc-ico">🛢️</span>
+          <span class="hc-title">${T.oilTitle}</span>
+          <span class="hc-sub">${oilCount() ? plural(oilCount(), 'термин', 'термина', 'терминов') + ' · ' + T.oilGrows : T.oilEmptyShort}</span>
+        </button>
         ${rv.length ? `<button type="button" class="home-card${rvDue ? ' due' : ''}" data-h="review">
           <span class="hc-ico">🔁</span>
           <span class="hc-title">${T.reviewTitle}</span>
@@ -1185,6 +1237,7 @@
     }
     $app.querySelector('[data-h=placement]').onclick = startPlacement;
     $app.querySelector('[data-h=lesson]').onclick = startLesson;
+    $app.querySelector('[data-h=oil]').onclick = () => { steps = [{ kind: 'oilDict' }]; go(0); };
     const rb = $app.querySelector('[data-h=review]');
     if (rb) rb.onclick = startReview;
   }

@@ -1,6 +1,6 @@
 {
  "id": "a1-01",
- "version": 5,
+ "version": 6,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -713,7 +713,8 @@
    "ru": "геолог",
    "pic": "img:geologist",
    "ex": "I am a geologist.",
-   "exRu": "Я геолог"
+   "exRu": "Я геолог",
+   "oil": true
   },
   {
    "en": "engineer",
@@ -721,7 +722,8 @@
    "ru": "инженер",
    "pic": "img:engineer",
    "ex": "She is an engineer.",
-   "exRu": "Она инженер"
+   "exRu": "Она инженер",
+   "oil": true
   },
   {
    "en": "driller",
@@ -729,7 +731,8 @@
    "ru": "бурильщик",
    "pic": "img:driller",
    "ex": "Tom is a driller.",
-   "exRu": "Том — бурильщик"
+   "exRu": "Том — бурильщик",
+   "oil": true
   },
   {
    "en": "rig",
@@ -737,7 +740,8 @@
    "ru": "буровая (установка)",
    "pic": "img:rig",
    "ex": "The rig is ready.",
-   "exRu": "Буровая готова"
+   "exRu": "Буровая готова",
+   "oil": true
   },
   {
    "en": "bit",
@@ -745,7 +749,8 @@
    "ru": "долото",
    "pic": "img:bit",
    "ex": "The bit is new.",
-   "exRu": "Долото новое"
+   "exRu": "Долото новое",
+   "oil": true
   },
   {
    "en": "well",
@@ -753,7 +758,8 @@
    "ru": "скважина",
    "pic": "img:well",
    "ex": "The well is deep.",
-   "exRu": "Скважина глубокая"
+   "exRu": "Скважина глубокая",
+   "oil": true
   },
   {
    "en": "team",
@@ -761,15 +767,8 @@
    "ru": "команда, бригада",
    "pic": "img:team",
    "ex": "We are a good team.",
-   "exRu": "Мы хорошая команда"
-  },
-  {
-   "en": "office",
-   "ipa": "ˈɒfɪs",
-   "ru": "офис",
-   "pic": "img:office",
-   "ex": "He is in the office.",
-   "exRu": "Он в офисе"
+   "exRu": "Мы хорошая команда",
+   "oil": true
   },
   {
    "en": "shift",
@@ -777,7 +776,17 @@
    "ru": "смена",
    "pic": "img:shift",
    "ex": "Tom is on the day shift.",
-   "exRu": "Том работает в дневную смену"
+   "exRu": "Том работает в дневную смену",
+   "oil": true
+  },
+  {
+   "en": "office",
+   "ipa": "ˈɒfɪs",
+   "ru": "офис",
+   "pic": "img:office",
+   "ex": "He is in the office.",
+   "exRu": "Он в офисе",
+   "oil": false
   },
   {
    "en": "ready",
@@ -785,7 +794,8 @@
    "ru": "готовый",
    "pic": "img:ready",
    "ex": "Are you ready?",
-   "exRu": "Ты готов?"
+   "exRu": "Ты готов?",
+   "oil": false
   }
  ],
  "dialog": {
@@ -1151,5 +1161,179 @@
    "ru": "ты, вы (= you are)",
    "ipa": "jɔː"
   }
- }
+ },
+ "vocab": [
+  {
+   "id": "oil",
+   "title": "Профессия и буровая",
+   "cards": true,
+   "items": [
+    {
+     "en": "day shift",
+     "ru": "дневная смена",
+     "oil": true
+    },
+    {
+     "en": "on the rig",
+     "ru": "на буровой",
+     "oil": true
+    }
+   ]
+  },
+  {
+   "id": "general",
+   "title": "Общие слова",
+   "cards": true,
+   "items": [
+    {
+     "en": "new",
+     "ru": "новый"
+    },
+    {
+     "en": "good",
+     "ru": "хороший"
+    },
+    {
+     "en": "deep",
+     "ru": "глубокий"
+    },
+    {
+     "en": "here",
+     "ru": "здесь"
+    },
+    {
+     "en": "great",
+     "ru": "отлично"
+    },
+    {
+     "en": "hi",
+     "ru": "привет"
+    },
+    {
+     "en": "hello",
+     "ru": "здравствуйте"
+    },
+    {
+     "en": "yes",
+     "ru": "да"
+    },
+    {
+     "en": "no",
+     "ru": "нет"
+    },
+    {
+     "en": "and",
+     "ru": "и"
+    },
+    {
+     "en": "in",
+     "ru": "в (внутри): in the office — в офисе"
+    },
+    {
+     "en": "on",
+     "ru": "на: on the rig — на буровой"
+    },
+    {
+     "en": "not",
+     "ru": "не"
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Фразы",
+   "items": [
+    {
+     "en": "Nice to meet you",
+     "ru": "Приятно познакомиться"
+    },
+    {
+     "en": "Are you ready?",
+     "ru": "Ты готов?"
+    },
+    {
+     "en": "Yes, I am",
+     "ru": "Да (ответ)"
+    },
+    {
+     "en": "No, I'm not",
+     "ru": "Нет (ответ)"
+    },
+    {
+     "en": "Yes, it is",
+     "ru": "Да (о предмете)"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Грамматика урока",
+   "items": [
+    {
+     "en": "I",
+     "ru": "я"
+    },
+    {
+     "en": "you",
+     "ru": "ты, вы"
+    },
+    {
+     "en": "he",
+     "ru": "он"
+    },
+    {
+     "en": "she",
+     "ru": "она"
+    },
+    {
+     "en": "it",
+     "ru": "о предмете"
+    },
+    {
+     "en": "we",
+     "ru": "мы"
+    },
+    {
+     "en": "they",
+     "ru": "они"
+    },
+    {
+     "en": "am",
+     "ru": "для I"
+    },
+    {
+     "en": "is",
+     "ru": "для he, she, it"
+    },
+    {
+     "en": "are",
+     "ru": "для you, we, they"
+    },
+    {
+     "en": "a",
+     "ru": "один, какой-то"
+    },
+    {
+     "en": "an",
+     "ru": "a перед гласным"
+    },
+    {
+     "en": "the",
+     "ru": "тот самый"
+    },
+    {
+     "en": "I'm",
+     "ru": "= I am"
+    },
+    {
+     "en": "isn't",
+     "ru": "= is not"
+    },
+    {
+     "en": "aren't",
+     "ru": "= are not"
+    }
+   ]
+  }
+ ]
 }

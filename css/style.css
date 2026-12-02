@@ -121,7 +121,6 @@ input.answer:focus { outline: none; border-color: var(--brand); }
 .feedback { border-radius: var(--radius); padding: 14px 16px; margin: 14px 0 0; font-size: 17px; }
 .feedback.ok { background: var(--ok-bg); color: var(--ok); }
 .feedback.bad { background: var(--bad-bg); color: var(--bad); }
-.feedback b { display: block; }
 
 .wordcard { display: grid; grid-template-columns: 64px 1fr 44px; gap: 12px; align-items: center; }
 .wordcard .pic { font-size: 44px; margin: 0; }
@@ -656,3 +655,15 @@ h1 b.qen, h2 b.qen { color: inherit; }
 
 .retry-banner { background: var(--chip); color: var(--ink); border-left: 4px solid var(--accent); border-radius: 12px; padding: 10px 14px; margin: 0 0 14px; font-size: 16px; }
 .retry-banner b { color: var(--accent); }
+
+/* ---------- строки словаря без картинки: 🔊 | слово | перевод ---------- */
+.vlist { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin-top: 10px; }
+.vrow { display: grid; grid-template-columns: 36px minmax(96px, 40%) 1fr; align-items: center; gap: 10px; padding: 8px 12px; border-top: 1px solid var(--line); }
+.vrow:first-child { border-top: 0; }
+.vrow b { font-size: 18px; font-weight: 700; }
+.vrow span { color: var(--muted); font-size: 16px; line-height: 1.35; }
+.vr-say { width: 36px; height: 36px; padding: 0; display: grid; place-items: center; }
+.vlist.compact .vrow { padding-block: 6px; }
+.tw-group h3 small { color: var(--muted); font-weight: 600; margin-left: 4px; }
+.tw-group h3.lesson-h { text-transform: none; letter-spacing: 0; }
+.tw-grid > .vlist { margin-top: 0; }
