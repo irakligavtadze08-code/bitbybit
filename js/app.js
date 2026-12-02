@@ -18,6 +18,8 @@
   let steps = [];
   let idx = 0;
   let testCorrect = 0;
+  let run = null;    // текущее занятие: точность, серия верных ответов, очки, ошибки на повтор
+  let sayTimer = 0;  // озвучка ответа после звука «верно / неверно»
 
   /* ---------- хранилище (может быть недоступно — тогда просто не сохраняем) ---------- */
   const store = {
@@ -257,6 +259,97 @@
     setTimeout(() => t.remove(), 3500);
   }
 
+  /* ---------- звук ответа и вибрация (свои короткие тоны, без чужих файлов) ---------- */
+  const buzz = (p) => { try { if (navigator.vibrate) navigator.vibrate(p); } catch { /* нет вибрации */ } };
+  const fx = {
+    ctx: null,
+    on: () => store.get('sound', true),
+    tone(notes) {
+      if (!fx.on()) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        fx.ctx = fx.ctx || new AC();
+        if (fx.ctx.state === 'suspended') fx.ctx.resume();
+        const t0 = fx.ctx.currentTime + 0.01;
+        notes.forEach(([f, at, dur, type = 'sine', vol = 0.16]) => {
+          const o = fx.ctx.createOscillator(), g = fx.ctx.createGain();
+          o.type = type; o.frequency.value = f;
+          g.gain.setValueAtTime(0.0001, t0 + at);
+          g.gain.linearRampToValueAtTime(vol, t0 + at + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + dur);
+          o.connect(g); g.connect(fx.ctx.destination);
+          o.start(t0 + at); o.stop(t0 + at + dur + 0.05);
+        });
+      } catch { /* звук недоступен — урок идёт без него */ }
+    },
+    ok() { fx.tone([[659, 0, 0.16], [880, 0.09, 0.3]]); buzz(12); },
+    bad() { fx.tone([[233, 0, 0.22, 'triangle', 0.14], [196, 0.13, 0.32, 'triangle', 0.12]]); buzz([30, 50, 30]); },
+    combo() { fx.tone([[659, 0, 0.12], [880, 0.08, 0.12], [1175, 0.16, 0.32]]); buzz([12, 40, 12]); },
+    done() { fx.tone([[523, 0, 0.2], [659, 0.12, 0.2], [784, 0.24, 0.2], [1047, 0.36, 0.5]]); }
+  };
+
+  /* ---------- очки опыта и серия дней (хранятся на устройстве) ---------- */
+  const DAY = 864e5;
+  const dayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const startOfDay = (plusDays = 0) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + plusDays); return d.getTime(); };
+  const stats = {
+    xp: () => store.get('xp', 0),
+    addXp(n) {
+      if (!n) return;
+      store.set('xp', stats.xp() + n);
+      const days = store.get('days', []), t = dayKey(new Date());
+      if (!days.includes(t)) { days.push(t); store.set('days', days.slice(-400)); }
+      if (run) run.xp += n;
+    },
+    // сколько дней подряд были занятия; если сегодня ещё не занимались — серия считается до вчера
+    streak() {
+      const days = new Set(store.get('days', []));
+      const d = new Date();
+      if (!days.has(dayKey(d))) d.setDate(d.getDate() - 1);
+      let n = 0;
+      while (days.has(dayKey(d))) { n++; d.setDate(d.getDate() - 1); }
+      return n;
+    },
+    today: () => store.get('days', []).includes(dayKey(new Date()))
+  };
+  const XP = { first: 10, retry: 5, review: 5, pass: 20 };
+  const newRun = (kind) => ({ kind, start: Date.now(), total: 0, right: 0, combo: 0, maxCombo: 0, xp: 0, retry: [], reps: new Map(), bonus: false });
+  const daysWord = (n) => plural(n, 'день', 'дня', 'дней').replace(/^\d+\s/, '');
+  const whenText = (ts) => {
+    const diff = Math.round((ts - startOfDay()) / DAY);
+    if (diff <= 0) return T.today;
+    if (diff === 1) return T.tomorrow;
+    return new Date(ts).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' });
+  };
+
+  /* ---------- повторение слов по интервалам: 1, 3, 7, 14, 30 дней ---------- */
+  const SRS_DAYS = [1, 3, 7, 14, 30];
+  const srs = {
+    all: () => store.get('review', {}),
+    list: () => Object.values(srs.all()),
+    // после урока все его слова и термины встают в очередь: первое повторение — завтра
+    addLesson() {
+      const r = srs.all();
+      [...L.words, ...(L.techWords || [])].forEach((w) => {
+        if (r[w.en]) return;
+        r[w.en] = { en: w.en, ru: w.ru, pic: w.pic || '', lesson: L.id, box: 0, due: startOfDay(SRS_DAYS[0]) };
+      });
+      store.set('review', r);
+      return Object.keys(r).length;
+    },
+    due: () => srs.list().filter((w) => w.due <= Date.now()).sort((a, b) => a.due - b.due),
+    nextDue: () => Math.min(...srs.list().map((w) => w.due)),
+    // верно — следующий интервал длиннее; ошибка — снова завтра. Досрочный повтор интервалы не двигает.
+    answer(en, correct) {
+      const r = srs.all(), w = r[en];
+      if (!w || w.due > Date.now()) return;
+      w.box = correct ? Math.min(w.box + 1, SRS_DAYS.length - 1) : 0;
+      w.due = startOfDay(correct ? SRS_DAYS[w.box] : 1);
+      store.set('review', r);
+    }
+  };
+
   /* ---------- нижняя панель кнопок ---------- */
   function actions(buttons) {
     const bar = el('<div class="actions"><div class="inner"></div></div>');
@@ -280,12 +373,12 @@
   }
 
   function go(i) {
-    tts.stop(); closeSheet();
+    tts.stop(); closeSheet(); clearTimeout(sayTimer); $app.style.paddingBottom = '';
     idx = Math.max(0, Math.min(i, steps.length - 1));
     $bar.style.width = `${Math.round((idx / (steps.length - 1)) * 100)}%`;
     $app.innerHTML = '';
     const s = steps[idx];
-    ({ home, intro, rule, examples, task, words, tech, dialog, result, pIntro, pResult })[s.kind](s);
+    ({ home, intro, rule, examples, task, words, tech, dialog, result, pIntro, pResult, reviewDone })[s.kind](s);
     if (DEV) $app.append(devBar());
     window.scrollTo(0, 0);
   }
@@ -506,6 +599,7 @@
 
   function intro() {
     testCorrect = 0;
+    run = newRun('lesson');
     const done = store.get('progress', {})[L.id];
     $app.append(el(`<div>
       <p class="label">${esc(L.level)} · ${L.minutes} ${T.minutes}</p>
@@ -744,11 +838,18 @@
   }
 
   /* ---------- задания: choice, picture, truefalse, input, build ---------- */
+  const REPEAT = new Set(['exercise', 'retry', 'review', 'reviewRetry']); // ошибки отсюда возвращаются в конце блока
+  const RETRY = new Set(['retry', 'reviewRetry']);
+  const COUNTED = new Set(['exercise', 'dialogTask', 'test', 'review']);   // точность — только первая попытка
+  const COMBO_AT = [3, 5, 10, 15, 20];
+
   function task(s) {
     const t = s.task;
-    const head = { exercise: T.exercise, dialogTask: T.dialogTask, test: T.test, placement: 'Тест на уровень' }[s.section];
+    const head = { exercise: T.exercise, dialogTask: T.dialogTask, test: T.test, placement: 'Тест на уровень', retry: T.retryLabel, review: T.reviewTitle, reviewRetry: T.retryLabel }[s.section];
+    if (!run) run = newRun('lesson');
     const exam = s.section === 'placement'; // в тесте на уровень — без подсказок и без показа ответа
     const box = el(`<div><p class="label">${head} · ${s.n} / ${s.total}</p></div>`);
+    if (RETRY.has(s.section) && s.n === 1) box.append(el(`<div class="retry-banner">↻ <b>${T.retryLabel}.</b> ${T.retryIntro}</div>`));
     if (t.pic) box.append(el(pic(t.pic, 'pic task-pic')));
     if (t.text) box.append(el(`<div class="card read-text"><div class="r-small">Прочитайте текст</div><p>${exam ? esc(t.text) : tappable(t.text)}</p></div>`));
     if (t.listen) {
@@ -756,7 +857,7 @@
       const slow = btn('🐢 Медленно', () => { tts.stop(); tts.say(t.listen, { slow: true }); }, 'btn ghost listen-btn');
       const row = el('<div class="listen-row"></div>'); row.append(play, slow); box.append(row);
     }
-    box.append(el(`<p class="q">${t.type === 'build' ? esc(t.ru) : exam ? esc(t.q) : tappable(t.q)}</p>`));
+    box.append(el(`<p class="q">${t.type === 'build' ? esc(t.ru) : t.qRu ? esc(t.qRu) : exam ? esc(t.q) : tappable(t.q)}</p>`));
     if (t.ru && t.type !== 'build') box.append(el(`<p class="q-ru">${esc(t.ru)}</p>`));
 
     let getAnswer = () => null;
@@ -768,7 +869,7 @@
     if (t.type === 'choice' || t.type === 'picture' || t.type === 'truefalse') {
       const opts = t.type === 'truefalse'
         ? [{ v: true, label: T.true }, { v: false, label: T.false }]
-        : t.options.map((o) => ({ v: o, label: o }));
+        : (RETRY.has(s.section) ? shuffle(t.options) : t.options).map((o) => ({ v: o, label: o }));
       const grid = el('<div class="options"></div>');
       let chosen = null;
       opts.forEach((o) => {
@@ -825,16 +926,46 @@
       if (s.section === 'test' && correct) testCorrect++;
       if (exam) { s.onResult(correct); return; }
       lock(correct);
+      // точность, серия верных ответов, очки, ошибки — на повтор в конце блока
+      if (correct) { run.combo++; run.maxCombo = Math.max(run.maxCombo, run.combo); } else run.combo = 0;
+      if (COUNTED.has(s.section)) { run.total++; if (correct) run.right++; }
+      // задание с ошибкой возвращается в конце блока, но не больше двух раз — чтобы не застрять
+      const reps = run.reps.get(t) || 0;
+      const willRepeat = !correct && REPEAT.has(s.section) && reps < 2;
+      if (willRepeat) { run.retry.push(t); run.reps.set(t, reps + 1); }
+      if (correct) stats.addXp(RETRY.has(s.section) ? XP.retry : s.section === 'review' ? XP.review : XP.first);
+      if (s.section === 'review') srs.answer(t.srs, correct);
+      const combo = correct && COMBO_AT.includes(run.combo);
+      if (!correct) fx.bad(); else if (combo) fx.combo(); else fx.ok();
+
+      // панель ответа выезжает снизу: зелёная или красная, с объяснением и кнопкой «Дальше»
       const shown = t.type === 'truefalse' ? (t.answer ? T.true : T.false) : t.answer;
-      box.append(el(`<div class="feedback ${correct ? 'ok' : 'bad'}">
-        <div class="fb-title">${correct ? T.correct : T.wrong}</div>
-        ${correct ? '' : `<div>${T.rightAnswer} <b class="k">${esc(shown)}</b></div>`}${t.why ? `<div>${fmt(t.why)}</div>` : ''}</div>`));
-      // озвучиваем правильный вариант, чтобы закрепить на слух
-      // та же фраза, что записана в tools/tts.py
-      const spoken = t.q && t.q.includes('___') ? t.q.replace('___', t.answer)
-        : t.type === 'build' ? t.answer + (/^(Is|Are|Am)\b/.test(t.answer) ? '?' : '.') : t.answer;
-      if (t.type !== 'truefalse') tts.say(spoken);
-      bar.firstChild.replaceChildren(btn(T.next, next));
+      const fb = el(`<div class="fb-body" role="status">
+        <div class="fb-title">${correct ? '✓' : '✗'} ${correct ? T.correct : T.wrong}${combo ? ` <span class="fb-combo">🔥 ${run.combo} ${T.inRow}</span>` : ''}</div>
+        ${correct ? '' : `<div>${T.rightAnswer} <b class="k">${esc(shown)}</b></div>`}
+        ${t.why ? `<div class="fb-why">${fmt(t.why)}</div>` : ''}
+        ${willRepeat ? `<div class="fb-later">↻ ${T.retryLater}</div>` : ''}</div>`);
+      bar.classList.add('fb', correct ? 'ok' : 'bad');
+      const nextBtn = btn(T.next, afterTask);
+      bar.firstChild.replaceChildren(fb, nextBtn);
+      requestAnimationFrame(() => { $app.style.paddingBottom = `${bar.offsetHeight + 24}px`; nextBtn.focus({ preventScroll: true }); });
+
+      // озвучиваем правильный вариант после звука ответа (та же фраза, что записана в tools/tts.py)
+      const spoken = t.say || (t.q && t.q.includes('___') ? t.q.replace('___', t.answer)
+        : t.type === 'build' ? t.answer + (/^(Is|Are|Am)\b/.test(t.answer) ? '?' : '.') : t.answer);
+      if (t.type !== 'truefalse') sayTimer = setTimeout(() => tts.say(spoken), 420);
+    }
+
+    // после последнего задания блока — повтор заданий с ошибками, пока не будут решены верно
+    function afterTask() {
+      const nx = steps[idx + 1];
+      const inBlock = nx && nx.kind === 'task' && (REPEAT.has(nx.section));
+      if (run.retry.length && !inBlock) {
+        const batch = run.retry.splice(0);
+        const sec = s.section === 'review' || s.section === 'reviewRetry' ? 'reviewRetry' : 'retry';
+        steps.splice(idx + 1, 0, ...batch.map((task, i) => ({ kind: 'task', section: sec, task, n: i + 1, total: batch.length })));
+      }
+      next();
     }
 
     $app.append(box);
@@ -849,19 +980,67 @@
     const progress = store.get('progress', {});
     progress[L.id] = { score, passed: passed || !!(progress[L.id] && progress[L.id].passed), version: L.version, at: new Date().toISOString() };
     store.set('progress', progress);
+    if (!run) run = newRun('lesson');
+    if (passed && !run.bonus) { run.bonus = true; stats.addXp(XP.pass); }
+    const inReview = srs.addLesson();
     $app.append(el(`<div class="result">
       <p class="label">${T.result}</p>
       <div class="big">${score}%</div>
       <h2>${passed ? T.passed : score >= 50 ? T.failed : T.failedLow}</h2>
       <p class="sub">${T.score} ${testCorrect} / ${L.test.length}</p>
     </div>`));
+    $app.append(statTiles([
+      [run.total ? `${Math.round((run.right / run.total) * 100)}%` : '—', T.statAccuracy],
+      [mmss(Date.now() - run.start), T.statTime],
+      [`+${run.xp}`, T.statXp],
+      [inReview, T.statWords]
+    ]));
+    $app.append(streakLine(`${T.reviewNext}: ${whenText(srs.nextDue())}`));
     $app.append(progressCard());
-    $app.append(actions([btn('На главную', goHome, 'btn ghost'), btn(T.retry, () => go(0), passed ? 'btn ghost' : 'btn')]));
+    $app.append(actions([btn(T.toHome, goHome, 'btn ghost'), btn(T.retry, startLesson, passed ? 'btn ghost' : 'btn')]));
+    if (passed) fx.done();
     if (passed) {
       const done = finishedLevel();
       if (done) setTimeout(() => celebrate({ big: true, title: done.last ? 'Курс пройден!' : `Уровень ${done.id} пройден!`, text: done.last ? 'Вы прошли весь курс BitByBit. Это большая работа — поздравляем!' : `Вы закрыли уровень ${done.id}. Дальше — ${done.next}.` }), 400);
       else setTimeout(() => celebrate({ big: false }), 300);
     }
+  }
+
+  const mmss = (ms) => { const sec = Math.max(0, Math.round(ms / 1000)); return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`; };
+  const statTiles = (items) => el(`<div class="stat-tiles">${items.map(([v, k]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('')}</div>`);
+  function streakLine(extra = '') {
+    const n = stats.streak();
+    return el(`<p class="streak-line">${n ? `🔥 <b>${n}</b> ${daysWord(n)} ${T.streakSuffix}` : `🔥 ${T.streakNone}`}${extra ? ` · ${esc(extra)}` : ''}</p>`);
+  }
+
+  /* ---------- Повторение слов ---------- */
+  function reviewTask(w, i, pool) {
+    const others = shuffle(pool.filter((x) => x.en !== w.en)).slice(0, 2);
+    const why = `**${w.en}** — ${w.ru}`;
+    return i % 2 === 0
+      ? { type: 'choice', srs: w.en, pic: w.pic || undefined, q: w.en, ru: T.reviewAsk, options: shuffle([w.ru, ...others.map((x) => x.ru)]), answer: w.ru, say: w.en, why }
+      : { type: 'choice', srs: w.en, qRu: w.ru, ru: T.reviewAskEn, options: shuffle([w.en, ...others.map((x) => x.en)]), answer: w.en, say: w.en, why };
+  }
+  function startReview() {
+    const pool = srs.list(), due = srs.due();
+    const list = (due.length ? due : pool.slice().sort((a, b) => a.due - b.due)).slice(0, 10);
+    run = newRun('review');
+    steps = list.map((w, i) => ({ kind: 'task', section: 'review', task: reviewTask(w, i, pool), n: i + 1, total: list.length }));
+    steps.push({ kind: 'reviewDone', early: !due.length });
+    go(0);
+  }
+  function reviewDone(s) {
+    const all = run.total && run.right === run.total;
+    if (run.total) fx.done();
+    $app.append(el(`<div class="result">
+      <p class="label">${T.reviewTitle}</p>
+      <div class="big">${run.right} / ${run.total}</div>
+      <h2>${all ? T.reviewDoneOk : T.reviewDoneSome}</h2>
+      <p class="sub">${s.early ? T.reviewEarly : `${T.reviewNext}: ${whenText(srs.nextDue())}`}</p>
+    </div>`));
+    $app.append(statTiles([[`+${run.xp}`, T.statXp], [mmss(Date.now() - run.start), T.statTime]]));
+    $app.append(streakLine());
+    $app.append(actions([btn(T.toHome, goHome)]));
   }
 
   /* ---------- Прогресс по уровням: сколько осталось до A2, B1, B2 ---------- */
@@ -975,10 +1154,21 @@
   function home() {
     const last = store.get('placement', null);
     const lp = store.get('progress', {})[L.id];
+    const rv = srs.list(), rvDue = srs.due().length, xp = stats.xp(), st = stats.streak();
     $app.append(el(`<div class="home">
       <h1>BitByBit</h1>
       <p class="sub">Английский с нуля до B1 — для нефтегаза и для жизни.</p>
+      <div class="home-stats">
+        <span class="hs${st && !stats.today() ? ' warn' : ''}">🔥 ${st ? `<b>${st}</b> ${daysWord(st)} ${T.streakSuffix}` : T.streakNone}</span>
+        <span class="hs">⚡ <b>${xp}</b> ${T.xpLabel}</span>
+      </div>
+      ${st && !stats.today() ? `<p class="hint">${T.streakKeep}</p>` : ''}
       <div class="home-cards">
+        ${rv.length ? `<button type="button" class="home-card${rvDue ? ' due' : ''}" data-h="review">
+          <span class="hc-ico">🔁</span>
+          <span class="hc-title">${T.reviewTitle}</span>
+          <span class="hc-sub">${rvDue ? `<b>${plural(rvDue, 'слово', 'слова', 'слов')}</b> ${T.reviewDue}` : `${plural(rv.length, 'слово', 'слова', 'слов')} · ${T.reviewNext.toLowerCase()}: ${whenText(srs.nextDue())}`}</span>
+        </button>` : ''}
         <button type="button" class="home-card" data-h="placement">
           <span class="hc-ico">🎯</span>
           <span class="hc-title">${esc(P.title)}</span>
@@ -998,6 +1188,8 @@
     }
     $app.querySelector('[data-h=placement]').onclick = startPlacement;
     $app.querySelector('[data-h=lesson]').onclick = startLesson;
+    const rb = $app.querySelector('[data-h=review]');
+    if (rb) rb.onclick = startReview;
   }
 
   /* ---------- Тест на уровень (ТЗ п. 5) ---------- */
