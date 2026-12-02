@@ -1,6 +1,6 @@
 {
  "id": "a1-01",
- "version": 6,
+ "version": 7,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -533,7 +533,8 @@
     "are"
    ],
    "answer": "am",
-   "why": "С **I** всегда **am**."
+   "why": "С **I** всегда **am**.",
+   "ru": "Я геолог."
   },
   {
    "type": "choice",
@@ -544,7 +545,8 @@
     "are"
    ],
    "answer": "is",
-   "why": "С **she** — **is**."
+   "why": "С **she** — **is**.",
+   "ru": "Она инженер."
   },
   {
    "type": "choice",
@@ -555,7 +557,8 @@
     "are"
    ],
    "answer": "are",
-   "why": "С **they** — **are**."
+   "why": "С **they** — **are**.",
+   "ru": "Они на буровой."
   },
   {
    "type": "choice",
@@ -590,7 +593,8 @@
     "the"
    ],
    "answer": "an",
-   "why": "**engineer** начинается с гласного звука → **an**."
+   "why": "**engineer** начинается с гласного звука → **an**.",
+   "ru": "Он инженер."
   },
   {
    "type": "choice",
@@ -601,7 +605,8 @@
     "the"
    ],
    "answer": "a",
-   "why": "Профессия, слово начинается с согласного звука → **a**."
+   "why": "Профессия, слово начинается с согласного звука → **a**.",
+   "ru": "Она бурильщик."
   },
   {
    "type": "choice",
@@ -643,7 +648,8 @@
     "are"
    ],
    "answer": "is",
-   "why": "Отрицание: **he** + **is** + **not**."
+   "why": "Отрицание: **he** + **is** + **not**.",
+   "ru": "Он не бурильщик."
   },
   {
    "type": "build",
@@ -852,19 +858,22 @@
    "type": "truefalse",
    "q": "Anna is a driller.",
    "answer": false,
-   "why": "Anna **is** a geologist."
+   "why": "Anna **is** a geologist.",
+   "ru": "Анна — бурильщик."
   },
   {
    "type": "truefalse",
    "q": "Tom is on the day shift.",
    "answer": true,
-   "why": "**Yes, I am** — да, Том в дневную смену."
+   "why": "**Yes, I am** — да, Том в дневную смену.",
+   "ru": "Том в дневную смену."
   },
   {
    "type": "truefalse",
    "q": "The engineer is on the rig.",
    "answer": false,
-   "why": "He **is** in the office."
+   "why": "He **is** in the office.",
+   "ru": "Инженер на буровой."
   },
   {
    "type": "input",
@@ -884,7 +893,8 @@
     "are"
    ],
    "answer": "am",
-   "why": "С **I** — **am**."
+   "why": "С **I** — **am**.",
+   "ru": "Я в дневную смену."
   },
   {
    "type": "choice",
@@ -895,7 +905,8 @@
     "are"
    ],
    "answer": "is",
-   "why": "**The rig** = it → **is**."
+   "why": "**The rig** = it → **is**.",
+   "ru": "Буровая готова."
   },
   {
    "type": "choice",
@@ -917,7 +928,8 @@
     "Yes, I am."
    ],
    "answer": "Yes, he is.",
-   "why": "Tom = **he** → **Yes, he is.**"
+   "why": "Tom = **he** → **Yes, he is.**",
+   "ru": "Том — бурильщик?"
   },
   {
    "type": "choice",

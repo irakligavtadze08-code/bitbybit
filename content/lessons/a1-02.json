@@ -1,6 +1,6 @@
 {
  "id": "a1-02",
- "version": 2,
+ "version": 3,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -320,7 +320,8 @@
     "am prepare"
    ],
    "answer": "prepare",
-   "why": "С **we** глагол просто: **prepare**. Без am / is / are."
+   "why": "С **we** глагол просто: **prepare**. Без am / is / are.",
+   "ru": "Мы готовим кустовую площадку."
   },
   {
    "type": "choice",
@@ -331,7 +332,8 @@
     "do"
    ],
    "answer": "am",
-   "why": "«Я бурильщик» — кто я → **am**."
+   "why": "«Я бурильщик» — кто я → **am**.",
+   "ru": "Я бурильщик."
   },
   {
    "type": "choice",
@@ -378,7 +380,8 @@
     "Is"
    ],
    "answer": "Do",
-   "why": "Вопрос с глаголом-действием начинаем с **Do**."
+   "why": "Вопрос с глаголом-действием начинаем с **Do**.",
+   "ru": "Вы сегодня спускаете обсадную колонну?"
   },
   {
    "type": "choice",
@@ -389,7 +392,8 @@
     "drill"
    ],
    "answer": "do",
-   "why": "На **Do you…?** отвечаем **Yes, I do**."
+   "why": "На **Do you…?** отвечаем **Yes, I do**.",
+   "ru": "Ты буришь ночью? — Да."
   },
   {
    "type": "picture",
@@ -751,19 +755,22 @@
    "type": "truefalse",
    "q": "They spud the well today.",
    "answer": false,
-   "why": "**No, we don't. We move the rig today.**"
+   "why": "**No, we don't. We move the rig today.**",
+   "ru": "Сегодня они забуривают скважину."
   },
   {
    "type": "truefalse",
    "q": "They rig down today.",
    "answer": false,
-   "why": "Они не демонтируют, а **move the rig on the well pad**."
+   "why": "Они не демонтируют, а **move the rig on the well pad**.",
+   "ru": "Сегодня они демонтируют буровую."
   },
   {
    "type": "truefalse",
    "q": "They spud the well at night.",
    "answer": true,
-   "why": "**We spud at night.**"
+   "why": "**We spud at night.**",
+   "ru": "Они забуривают скважину ночью."
   },
   {
    "type": "input",
@@ -783,7 +790,8 @@
     "is prepare"
    ],
    "answer": "prepare",
-   "why": "С **they** — просто **prepare**."
+   "why": "С **they** — просто **prepare**.",
+   "ru": "Они готовят кустовую площадку."
   },
   {
    "type": "choice",
@@ -794,7 +802,8 @@
     "Is"
    ],
    "answer": "Do",
-   "why": "Вопрос с глаголом-действием — **Do**."
+   "why": "Вопрос с глаголом-действием — **Do**.",
+   "ru": "Вы сегодня бурите?"
   },
   {
    "type": "choice",
@@ -816,7 +825,8 @@
     "not"
    ],
    "answer": "don't",
-   "why": "На **Do you…?** — **No, we don't**."
+   "why": "На **Do you…?** — **No, we don't**.",
+   "ru": "Вы спускаете обсадную колонну? — Нет."
   },
   {
    "type": "choice",
@@ -827,7 +837,8 @@
     "am move"
    ],
    "answer": "move",
-   "why": "**move the rig** — передвигать буровую."
+   "why": "**move the rig** — передвигать буровую.",
+   "ru": "Мы передвигаем буровую на следующую скважину."
   },
   {
    "type": "picture",

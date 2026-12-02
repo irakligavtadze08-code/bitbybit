@@ -1,6 +1,6 @@
 {
  "id": "a1-03",
- "version": 1,
+ "version": 2,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -342,7 +342,8 @@
     "is control"
    ],
    "answer": "controls",
-   "why": "С **he** — глагол **+ s**: **controls**."
+   "why": "С **he** — глагол **+ s**: **controls**.",
+   "ru": "Он управляет бурением."
   },
   {
    "type": "choice",
@@ -353,7 +354,8 @@
     "is check"
    ],
    "answer": "checks",
-   "why": "**The mud engineer** — один человек, he → **checks**."
+   "why": "**The mud engineer** — один человек, he → **checks**.",
+   "ru": "Инженер по растворам проверяет раствор."
   },
   {
    "type": "choice",
@@ -364,7 +366,8 @@
     "watches"
    ],
    "answer": "watches",
-   "why": "После **ch** — **+ es**: **watches**."
+   "why": "После **ch** — **+ es**: **watches**.",
+   "ru": "Оператор ГТИ следит за газом."
   },
   {
    "type": "choice",
@@ -375,7 +378,8 @@
     "is take"
    ],
    "answer": "takes",
-   "why": "С **she** — **takes**."
+   "why": "С **she** — **takes**.",
+   "ru": "Она отбирает пробы."
   },
   {
    "type": "choice",
@@ -386,7 +390,8 @@
     "is work"
    ],
    "answer": "work",
-   "why": "С **they** s нет: **work**."
+   "why": "С **they** s нет: **work**.",
+   "ru": "Они работают в ночную смену."
   },
   {
    "type": "choice",
@@ -397,7 +402,8 @@
     "isn't"
    ],
    "answer": "doesn't",
-   "why": "С **he** — **doesn't**."
+   "why": "С **he** — **doesn't**.",
+   "ru": "Он не бурит ночью."
   },
   {
    "type": "choice",
@@ -408,7 +414,8 @@
     "checking"
    ],
    "answer": "check",
-   "why": "После **doesn't** глагол без s: **check**."
+   "why": "После **doesn't** глагол без s: **check**.",
+   "ru": "Она не проверяет шлам."
   },
   {
    "type": "choice",
@@ -419,7 +426,8 @@
     "Is"
    ],
    "answer": "Does",
-   "why": "**The toolpusher** — he → **Does**."
+   "why": "**The toolpusher** — he → **Does**.",
+   "ru": "Буровой мастер планирует работу?"
   },
   {
    "type": "choice",
@@ -430,7 +438,8 @@
     "is"
    ],
    "answer": "does",
-   "why": "На **Does he…?** — **Yes, he does**."
+   "why": "На **Does he…?** — **Yes, he does**.",
+   "ru": "Том бурит? — Да."
   },
   {
    "type": "build",
@@ -783,19 +792,22 @@
    "type": "truefalse",
    "q": "The toolpusher works on the night shift.",
    "answer": false,
-   "why": "**He works on the day shift.**"
+   "why": "**He works on the day shift.**",
+   "ru": "Буровой мастер работает в ночную смену."
   },
   {
    "type": "truefalse",
    "q": "The derrickman helps Tom.",
    "answer": true,
-   "why": "**Does he help you? — Yes, he does.**"
+   "why": "**Does he help you? — Yes, he does.**",
+   "ru": "Верховой помогает Тому."
   },
   {
    "type": "truefalse",
    "q": "The mud logger watches the gas.",
    "answer": true,
-   "why": "**He watches the gas and the depth.**"
+   "why": "**He watches the gas and the depth.**",
+   "ru": "Оператор ГТИ следит за газом."
   },
   {
    "type": "input",
@@ -815,7 +827,8 @@
     "is control"
    ],
    "answer": "controls",
-   "why": "**The driller** — he → **controls**."
+   "why": "**The driller** — he → **controls**.",
+   "ru": "Бурильщик управляет бурением."
   },
   {
    "type": "choice",
@@ -826,7 +839,8 @@
     "isn't"
    ],
    "answer": "doesn't",
-   "why": "С **she** — **doesn't**."
+   "why": "С **she** — **doesn't**.",
+   "ru": "Она не проверяет раствор."
   },
   {
    "type": "choice",
@@ -837,7 +851,8 @@
     "Is"
    ],
    "answer": "Does",
-   "why": "С **he** — **Does**."
+   "why": "С **he** — **Does**.",
+   "ru": "Он работает в дневную смену?"
   },
   {
    "type": "choice",
@@ -859,7 +874,8 @@
     "is"
    ],
    "answer": "does",
-   "why": "**Yes, he does.**"
+   "why": "**Yes, he does.**",
+   "ru": "Буровой мастер планирует работу? — Да."
   },
   {
    "type": "picture",
