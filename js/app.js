@@ -739,22 +739,32 @@
     $app.append(actions([btn(T.back, () => go(idx - 1), 'btn ghost'), btn(T.next, next)]));
   }
 
+  /* Карточка слова: картинка-«чертёж», транскрипция, перевод, пример с переводом, озвучка, «В мой словарь» */
+  function termCard(w) {
+    const inDict = dict.has(w.en);
+    const c = el(`<div class="tw-card">
+      ${w.pic ? pic(w.pic, 'tw-pic') : ''}
+      <div class="tw-top"><b>${esc(w.en)}</b><span class="ipa">[${esc(w.ipa)}]</span>
+        <button type="button" class="speak" aria-label="Слушать">🔊</button></div>
+      <div class="tw-ru">${esc(w.ru)}</div>
+      ${w.alt ? `<div class="tw-alt">${esc(w.alt)}</div>` : ''}
+      <div class="tw-ex">${tappable(w.ex)}${w.exRu ? `<small>${esc(nd(w.exRu))}</small>` : ''}</div>
+      <div class="tw-foot"><button type="button" class="mini" ${inDict ? 'disabled' : ''}>${inDict ? T.inDict : T.addToDict}</button>
+        ${w.src ? `<span class="tw-src${w.check ? ' warn' : ''}">${w.check ? '⚠️ уточнить' : '✓'} ${esc(w.src)}</span>` : ''}</div>
+    </div>`);
+    c.querySelector('.speak').onclick = () => { tts.stop(); tts.say(w.en); tts.say(w.ex); };
+    const add = c.querySelector('.mini');
+    add.onclick = () => { dict.add(w); add.textContent = T.inDict; add.disabled = true; };
+    return c;
+  }
+
+  // Слова урока: не больше 10 новых, и каждое уже встречалось в правиле, упражнениях и диалоге
   function words() {
-    $app.append(el(`<div><p class="label">${T.words}</p><h2>${T.words}</h2><p class="temp">${T.tempPics}</p></div>`));
-    L.words.forEach((w) => {
-      const inDict = dict.has(w.en);
-      const c = el(`<div class="card wordcard">
-        ${pic(w.pic)}
-        <div><div class="en">${esc(w.en)}</div><div class="ipa">[${esc(w.ipa)}]</div>
-          <div>${esc(w.ru)}</div><div class="ex">${tappable(w.ex)}</div>
-          <button type="button" class="mini" data-k="add" ${inDict ? 'disabled' : ''}>${inDict ? T.inDict : T.addToDict}</button></div>
-        <button type="button" class="speak" aria-label="Слушать">🔊</button>
-      </div>`);
-      c.querySelector('.speak').onclick = () => { tts.stop(); tts.say(w.en); tts.say(w.ex); };
-      const add = c.querySelector('[data-k=add]');
-      add.onclick = () => { dict.add(w); add.textContent = T.inDict; add.disabled = true; };
-      $app.append(c);
-    });
+    $app.append(el(`<div><p class="label">${T.words}</p><h2>${T.words} · ${plural(L.words.length, 'слово', 'слова', 'слов')}</h2>
+      <p class="hint">${T.wordsHint}</p></div>`));
+    const grid = el('<div class="tw-grid"></div>');
+    L.words.forEach((w) => grid.append(termCard(w)));
+    $app.append(grid);
     $app.append(reportButton('words'));
     $app.append(actions([btn(T.back, () => go(idx - 1), 'btn ghost'), btn(T.next, next)]));
   }
@@ -768,20 +778,7 @@
     Object.entries(groups).forEach(([g, list]) => {
       const sec = el(`<section class="tw-group"><h3>${esc((L.techGroups || {})[g] || g)}</h3><div class="tw-grid"></div></section>`);
       list.forEach((w) => {
-        const inDict = dict.has(w.en);
-        const c = el(`<div class="tw-card">
-          ${w.pic ? pic(w.pic, 'tw-pic') : ''}
-          <div class="tw-top"><b>${esc(w.en)}</b><span class="ipa">[${esc(w.ipa)}]</span>
-            <button type="button" class="speak" aria-label="Слушать">🔊</button></div>
-          <div class="tw-ru">${esc(w.ru)}</div>
-          ${w.alt ? `<div class="tw-alt">${esc(w.alt)}</div>` : ''}
-          <div class="tw-ex">${tappable(w.ex)}<small>${esc(nd(w.exRu))}</small></div>
-          <div class="tw-foot"><button type="button" class="mini" ${inDict ? 'disabled' : ''}>${inDict ? T.inDict : T.addToDict}</button>
-            ${w.src ? `<span class="tw-src${w.check ? ' warn' : ''}">${w.check ? '⚠️ уточнить' : '✓'} ${esc(w.src)}</span>` : ''}</div>
-        </div>`);
-        c.querySelector('.speak').onclick = () => { tts.stop(); tts.say(w.en); tts.say(w.ex); };
-        const add = c.querySelector('.mini');
-        add.onclick = () => { dict.add(w); add.textContent = T.inDict; add.disabled = true; };
+        const c = termCard(w);
         sec.querySelector('.tw-grid').append(c);
       });
       $app.append(sec);

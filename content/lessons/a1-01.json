@@ -1,6 +1,6 @@
 {
  "id": "a1-01",
- "version": 4,
+ "version": 5,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -712,70 +712,80 @@
    "ipa": "dʒiˈɒlədʒɪst",
    "ru": "геолог",
    "pic": "img:geologist",
-   "ex": "I am a geologist."
+   "ex": "I am a geologist.",
+   "exRu": "Я геолог"
   },
   {
    "en": "engineer",
    "ipa": "ˌendʒɪˈnɪə",
    "ru": "инженер",
    "pic": "img:engineer",
-   "ex": "She is an engineer."
+   "ex": "She is an engineer.",
+   "exRu": "Она инженер"
   },
   {
    "en": "driller",
    "ipa": "ˈdrɪlə",
    "ru": "бурильщик",
    "pic": "img:driller",
-   "ex": "Tom is a driller."
+   "ex": "Tom is a driller.",
+   "exRu": "Том — бурильщик"
   },
   {
    "en": "rig",
    "ipa": "rɪɡ",
    "ru": "буровая (установка)",
    "pic": "img:rig",
-   "ex": "The rig is ready."
+   "ex": "The rig is ready.",
+   "exRu": "Буровая готова"
   },
   {
    "en": "bit",
    "ipa": "bɪt",
    "ru": "долото",
    "pic": "img:bit",
-   "ex": "The bit is new."
+   "ex": "The bit is new.",
+   "exRu": "Долото новое"
   },
   {
    "en": "well",
    "ipa": "wel",
    "ru": "скважина",
    "pic": "img:well",
-   "ex": "The well is deep."
+   "ex": "The well is deep.",
+   "exRu": "Скважина глубокая"
   },
   {
    "en": "team",
    "ipa": "tiːm",
    "ru": "команда, бригада",
    "pic": "img:team",
-   "ex": "We are a good team."
+   "ex": "We are a good team.",
+   "exRu": "Мы хорошая команда"
   },
   {
    "en": "office",
    "ipa": "ˈɒfɪs",
    "ru": "офис",
    "pic": "img:office",
-   "ex": "He is in the office."
+   "ex": "He is in the office.",
+   "exRu": "Он в офисе"
   },
   {
    "en": "shift",
    "ipa": "ʃɪft",
    "ru": "смена",
    "pic": "img:shift",
-   "ex": "I am on the night shift."
+   "ex": "Tom is on the day shift.",
+   "exRu": "Том работает в дневную смену"
   },
   {
    "en": "ready",
    "ipa": "ˈredi",
    "ru": "готовый",
    "pic": "img:ready",
-   "ex": "Are you ready?"
+   "ex": "Are you ready?",
+   "exRu": "Ты готов?"
   }
  ],
  "dialog": {
@@ -1117,122 +1127,6 @@
    "ru": "долота (мн. ч. от bit)",
    "ipa": "bɪts"
   },
-  "derrick": {
-   "ru": "буровая вышка",
-   "ipa": "ˈderɪk"
-  },
-  "drill": {
-   "ru": "бурить; drill pipe — бурильная труба",
-   "ipa": "drɪl"
-  },
-  "drilling": {
-   "ru": "бурение; drilling mud — буровой раствор",
-   "ipa": "ˈdrɪlɪŋ"
-  },
-  "floor": {
-   "ru": "пол; drill floor — буровая площадка",
-   "ipa": "flɔː"
-  },
-  "pipe": {
-   "ru": "труба",
-   "ipa": "paɪp"
-  },
-  "string": {
-   "ru": "колонна (труб); drill string — бурильная колонна",
-   "ipa": "strɪŋ"
-  },
-  "bha": {
-   "ru": "КНБК — компоновка низа бурильной колонны",
-   "ipa": "ˌbiː eɪtʃ ˈeɪ"
-  },
-  "mud": {
-   "ru": "буровой раствор (дословно «грязь»)",
-   "ipa": "mʌd"
-  },
-  "pump": {
-   "ru": "насос",
-   "ipa": "pʌmp"
-  },
-  "casing": {
-   "ru": "обсадная колонна",
-   "ipa": "ˈkeɪsɪŋ"
-  },
-  "wellhead": {
-   "ru": "устье скважины",
-   "ipa": "ˈwelhed"
-  },
-  "depth": {
-   "ru": "глубина",
-   "ipa": "depθ"
-  },
-  "core": {
-   "ru": "керн",
-   "ipa": "kɔː"
-  },
-  "crew": {
-   "ru": "буровая бригада",
-   "ipa": "kruː"
-  },
-  "toolpusher": {
-   "ru": "буровой мастер",
-   "ipa": "ˈtuːlpʊʃə"
-  },
-  "logger": {
-   "ru": "mud logger — оператор станции ГТИ",
-   "ipa": "ˈlɒɡə"
-  },
-  "hard": {
-   "ru": "твёрдый; hard hat — каска",
-   "ipa": "hɑːd"
-  },
-  "hat": {
-   "ru": "шляпа; hard hat — каска",
-   "ipa": "hæt"
-  },
-  "tall": {
-   "ru": "высокий",
-   "ipa": "tɔːl"
-  },
-  "heavy": {
-   "ru": "тяжёлый",
-   "ipa": "ˈhevi"
-  },
-  "box": {
-   "ru": "ящик",
-   "ipa": "bɒks"
-  },
-  "cabin": {
-   "ru": "вагончик, кабина",
-   "ipa": "ˈkæbɪn"
-  },
-  "my": {
-   "ru": "мой",
-   "ipa": "maɪ"
-  },
-  "white": {
-   "ru": "белый",
-   "ipa": "waɪt"
-  },
-  "meters": {
-   "ru": "метры",
-   "ipa": "ˈmiːtəz"
-  },
-  "drillpipe": {
-   "ru": "бурильная труба",
-   "ipa": "ˈdrɪlpaɪp"
-  },
-  "drillstring": {
-   "ru": "бурильная колонна",
-   "ipa": "ˈdrɪlstrɪŋ"
-  },
-  "logging": {
-   "ru": "каротаж, запись данных; logging unit — станция ГТИ / каротажная станция",
-   "ipa": "ˈlɒɡɪŋ"
-  },
-  "unit": {
-   "ru": "установка, станция",
-   "ipa": "ˈjuːnɪt"
-  },
   "he's": {
    "ru": "он (= he is)",
    "ipa": "hiːz"
@@ -1257,172 +1151,5 @@
    "ru": "ты, вы (= you are)",
    "ipa": "jɔː"
   }
- },
- "techWords": [
-  {
-   "en": "derrick",
-   "ipa": "ˈderɪk",
-   "ru": "буровая вышка",
-   "ex": "The derrick is tall.",
-   "exRu": "Вышка высокая.",
-   "group": "rig",
-   "src": "SLB · Multitran",
-   "pic": "img:t-derrick"
-  },
-  {
-   "en": "drill floor",
-   "ipa": "drɪl flɔː",
-   "ru": "буровая площадка (пол буровой)",
-   "ex": "The crew is on the drill floor.",
-   "exRu": "Бригада на буровой площадке.",
-   "group": "rig",
-   "src": "Multitran",
-   "pic": "img:t-drill-floor"
-  },
-  {
-   "en": "drillpipe",
-   "ipa": "ˈdrɪlpaɪp",
-   "ru": "бурильная труба",
-   "ex": "The drillpipe is new.",
-   "exRu": "Бурильная труба новая.",
-   "group": "drilling",
-   "alt": "также пишут drill pipe",
-   "src": "SLB · Multitran",
-   "pic": "img:t-drillpipe"
-  },
-  {
-   "en": "drillstring",
-   "ipa": "ˈdrɪlstrɪŋ",
-   "ru": "бурильная колонна",
-   "ex": "The drillstring is in the well.",
-   "exRu": "Бурильная колонна в скважине.",
-   "group": "drilling",
-   "alt": "также пишут drill string",
-   "src": "SLB · Multitran",
-   "pic": "img:t-drillstring"
-  },
-  {
-   "en": "BHA",
-   "ipa": "ˌbiː eɪtʃ ˈeɪ",
-   "ru": "КНБК — компоновка низа бурильной колонны",
-   "ex": "The BHA is ready.",
-   "exRu": "КНБК готова.",
-   "group": "drilling",
-   "alt": "bottomhole assembly",
-   "src": "SLB · Multitran",
-   "pic": "img:t-bha"
-  },
-  {
-   "en": "drilling mud",
-   "ipa": "ˈdrɪlɪŋ mʌd",
-   "ru": "буровой раствор",
-   "ex": "The drilling mud is heavy.",
-   "exRu": "Буровой раствор тяжёлый.",
-   "group": "drilling",
-   "alt": "то же: drilling fluid, mud",
-   "src": "SLB · Multitran",
-   "pic": "img:t-drilling-mud"
-  },
-  {
-   "en": "mud pump",
-   "ipa": "mʌd pʌmp",
-   "ru": "буровой насос",
-   "ex": "The mud pump is on.",
-   "exRu": "Буровой насос включён.",
-   "group": "rig",
-   "src": "Multitran",
-   "pic": "img:t-mud-pump"
-  },
-  {
-   "en": "casing",
-   "ipa": "ˈkeɪsɪŋ",
-   "ru": "обсадная колонна (колонна обсадных труб)",
-   "ex": "The casing is in the well.",
-   "exRu": "Обсадная колонна в скважине.",
-   "group": "well",
-   "src": "SLB · Multitran",
-   "pic": "img:t-casing"
-  },
-  {
-   "en": "wellhead",
-   "ipa": "ˈwelhed",
-   "ru": "устье скважины (устьевое оборудование)",
-   "ex": "The wellhead is new.",
-   "exRu": "Устьевое оборудование новое.",
-   "group": "well",
-   "src": "SLB · Multitran",
-   "pic": "img:t-wellhead"
-  },
-  {
-   "en": "depth",
-   "ipa": "depθ",
-   "ru": "глубина",
-   "ex": "The depth is 2,500 meters.",
-   "exRu": "Глубина — 2 500 метров.",
-   "group": "well",
-   "src": "общий словарь",
-   "pic": "img:t-depth"
-  },
-  {
-   "en": "core",
-   "ipa": "kɔː",
-   "ru": "керн",
-   "ex": "The core is in the core box.",
-   "exRu": "Керн в керновом ящике.",
-   "group": "geology",
-   "src": "SLB · Multitran",
-   "pic": "img:t-core"
-  },
-  {
-   "en": "crew",
-   "ipa": "kruː",
-   "ru": "буровая бригада",
-   "ex": "The crew is ready.",
-   "exRu": "Бригада готова.",
-   "group": "people",
-   "alt": "полностью: drilling crew",
-   "src": "SLB · Multitran",
-   "pic": "img:t-crew"
-  },
-  {
-   "en": "toolpusher",
-   "ipa": "ˈtuːlpʊʃə",
-   "ru": "буровой мастер",
-   "ex": "The toolpusher is on the drill floor.",
-   "exRu": "Буровой мастер на буровой площадке.",
-   "group": "people",
-   "alt": "то же: drilling foreman",
-   "src": "SLB · Multitran",
-   "pic": "img:t-toolpusher"
-  },
-  {
-   "en": "mud logger",
-   "ipa": "mʌd ˈlɒɡə",
-   "ru": "оператор станции ГТИ",
-   "ex": "The mud logger is in the logging unit.",
-   "exRu": "Оператор ГТИ на станции ГТИ.",
-   "group": "people",
-   "src": "Иракли · РД 153-39.0-069-01 (ГТИ)",
-   "alt": "устар.: газокаротажник",
-   "pic": "img:t-mud-logger"
-  },
-  {
-   "en": "hard hat",
-   "ipa": "hɑːd hæt",
-   "ru": "каска (защитный шлем)",
-   "ex": "My hard hat is white.",
-   "exRu": "Моя каска белая.",
-   "group": "safety",
-   "src": "Multitran",
-   "pic": "img:t-hard-hat"
-  }
- ],
- "techGroups": {
-  "rig": "Буровая",
-  "drilling": "Бурение",
-  "well": "Скважина",
-  "geology": "Геология",
-  "people": "Люди на буровой",
-  "safety": "Безопасность"
  }
 }
