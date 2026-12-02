@@ -676,9 +676,10 @@
     // Схема: каждая часть правила — своя колонка, слова предложения стоят точно под ней
     formula: (b) => {
       const plus = '<td class="plus" aria-hidden="true"></td>';
+      const sep = b.plus === false ? '<th class="plus" aria-hidden="true"></th>' : '<th class="plus" aria-hidden="true">+</th>';
       // колонка с глаголом (am / is / are) всегда оранжевая — в вопросе она первая
       const vc = b.verbCol ?? 1;
-      const head = b.parts.map((p, i) => `<th><span class="part ${i === vc ? 'pv' : i === b.parts.length - 1 ? 'pl' : 'pn'}">${esc(p)}</span></th>`).join('<th class="plus" aria-hidden="true">+</th>') +
+      const head = b.parts.map((p, i) => `<th><span class="part ${i === vc ? 'pv' : i === b.parts.length - 1 ? 'pl' : 'pn'}">${esc(p)}</span></th>`).join(sep) +
         (b.rowsRu ? '<th class="tr-col"><span class="part tr">Перевод</span></th>' : '');
       const rows = b.rows.map((r, k) => `<tr>${r.map((c, i) => `<td class="${i === vc ? 'cv' : 'c'}">${tappable(c)}</td>`).join(plus)}` +
         (b.rowsRu ? `<td class="tr-col">${esc(nd(b.rowsRu[k]))}</td>` : '') + '</tr>').join('');

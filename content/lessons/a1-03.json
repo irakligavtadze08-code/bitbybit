@@ -1,6 +1,6 @@
 {
  "id": "a1-03",
- "version": 2,
+ "version": 3,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "title": "Как пишется -s",
+   "title": "Как пишется окончание s",
    "blocks": [
     {
      "type": "p",
@@ -247,6 +247,99 @@
     {
      "type": "note",
      "text": "Сравните: **Do** you…? → Yes, I **do**. **Does** he…? → Yes, he **does**."
+    }
+   ]
+  },
+  {
+   "title": "Do или does?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Помощник выбираем по тому, **кто** делает. Это как am / is / are в уроке 1: смотрим на того, о ком говорим."
+    },
+    {
+     "type": "tree",
+     "root": "do / does",
+     "rootRu": "помощник для вопроса и «не»",
+     "rootNote": "Несколько людей (**Tom and Anna**, **the roughnecks**) — это they → **do**. Один человек или предмет (**Tom**, **the pump**) — he, she, it → **does**.",
+     "groups": [
+      {
+       "form": "do",
+       "who": [
+        [
+         "I",
+         "я"
+        ],
+        [
+         "you",
+         "ты, вы"
+        ],
+        [
+         "we",
+         "мы"
+        ],
+        [
+         "they",
+         "они"
+        ]
+       ],
+       "ex": "Do you drill?",
+       "exRu": "Ты буришь?",
+       "hint": "и несколько людей: Tom and Anna"
+      },
+      {
+       "form": "does",
+       "who": [
+        [
+         "he",
+         "он"
+        ],
+        [
+         "she",
+         "она"
+        ],
+        [
+         "it",
+         "оно, о предмете"
+        ]
+       ],
+       "ex": "Does he drill?",
+       "exRu": "Он бурит?",
+       "hint": "и один человек: Tom, the driller"
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "I, you, we, they",
+      "he, she, it"
+     ],
+     "verbCol": 9,
+     "rows": [
+      [
+       "Do you drill?",
+       "Does he drill?"
+      ],
+      [
+       "We don't drill.",
+       "He doesn't drill."
+      ],
+      [
+       "Yes, we do.",
+       "Yes, he does."
+      ]
+     ],
+     "rowsRu": [
+      "Вопрос",
+      "«Не»",
+      "Короткий ответ"
+     ],
+     "plus": false
+    },
+    {
+     "type": "note",
+     "text": "Буква **s** бывает в предложении **один раз**. Есть does или doesn't — у глагола s уже нет. Правильно: **Does he drill?** **He doesn't drill.** Ошибка: Does he drills? He doesn't drills."
     }
    ]
   },
@@ -440,6 +533,54 @@
    "answer": "does",
    "why": "На **Does he…?** — **Yes, he does**.",
    "ru": "Том бурит? — Да."
+  },
+  {
+   "type": "choice",
+   "q": "___ the mud logger watch the gas?",
+   "ru": "Оператор ГТИ следит за газом?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "Does",
+   "why": "**The mud logger** — один человек, he → **Does**."
+  },
+  {
+   "type": "choice",
+   "q": "___ Tom and Anna work on the night shift?",
+   "ru": "Том и Анна работают в ночную смену?",
+   "options": [
+    "Do",
+    "Does",
+    "Are"
+   ],
+   "answer": "Do",
+   "why": "**Tom and Anna** — их двое, they → **Do**."
+  },
+  {
+   "type": "choice",
+   "q": "The roughneck ___ drill.",
+   "ru": "Помощник бурильщика не бурит.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "doesn't",
+   "why": "**The roughneck** — he → **doesn't**. Глагол без s: **drill**."
+  },
+  {
+   "type": "choice",
+   "q": "We ___ check the mud.",
+   "ru": "Мы не проверяем раствор.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't"
+   ],
+   "answer": "don't",
+   "why": "**We** → **don't**."
   },
   {
    "type": "build",
@@ -1183,6 +1324,10 @@
   "anna": {
    "ru": "Анна (имя)",
    "ipa": "ˈænə"
+  },
+  "roughnecks": {
+   "ru": "помощники бурильщика",
+   "ipa": "ˈrʌfneks"
   }
  }
 }

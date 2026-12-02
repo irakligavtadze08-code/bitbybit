@@ -23,6 +23,11 @@
  "main|Does the pump work?": "bd52e5ba7a73.mp3",
  "main|Yes, it does.": "660ebca84550.mp3",
  "main|No, it doesn't.": "438b1406fc76.mp3",
+ "main|Do you drill?": "99e21a7c8143.mp3",
+ "main|Does he drill?": "322b40fc5cbf.mp3",
+ "main|Do you drill? Does he drill?": "90036616ebaf.mp3",
+ "main|We don't drill. He doesn't drill.": "f2fbda1a3bad.mp3",
+ "main|Yes, we do. Yes, he does.": "29ecb0419fc4.mp3",
  "main|The toolpusher plans the work.": "57c9b817da82.mp3",
  "main|The derrickman works high on the rig.": "64941dee76da.mp3",
  "main|The roughneck helps the driller.": "93e2f7c16281.mp3",
@@ -82,8 +87,11 @@
  "main|She doesn't check the cuttings.": "485ad83abc48.mp3",
  "main|Does the toolpusher plan the work?": "9f98a73d5418.mp3",
  "main|Does Tom drill? — Yes, he does.": "3f54de25032c.mp3",
- "main|He doesn't change the bit.": "87bc8ba365fb.mp3",
  "main|Does the mud logger watch the gas?": "c6c901793b3b.mp3",
+ "main|Do Tom and Anna work on the night shift?": "93544ca9c5a7.mp3",
+ "main|The roughneck doesn't drill.": "20e17c1eeca8.mp3",
+ "main|We don't check the mud.": "f1e9f1d2592a.mp3",
+ "main|He doesn't change the bit.": "87bc8ba365fb.mp3",
  "main|The toolpusher works on the night shift.": "eb99a0edb1e2.mp3",
  "main|The derrickman helps Tom.": "a47a15b3265a.mp3",
  "main|Does he work on the day shift?": "241f64ecfe79.mp3",
@@ -142,5 +150,6 @@
  "main|right": "0f80b3828156.mp3",
  "main|what": "e5015bb73834.mp3",
  "main|tom": "200e34398d7a.mp3",
- "main|anna": "23fd2efb216b.mp3"
+ "main|anna": "23fd2efb216b.mp3",
+ "main|roughnecks": "914ce10e64f1.mp3"
 }

@@ -1,6 +1,6 @@
 {
  "id": "a1-02",
- "version": 3,
+ "version": 4,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -478,12 +478,12 @@
   {
    "en": "well pad",
    "ipa": "ˈwel pæd",
-   "ru": "кустовая площадка",
+   "ru": "кустовая площадка (площадка скважин)",
    "pic": "img:t-well-pad",
    "ex": "We prepare the well pad.",
    "exRu": "Мы готовим кустовую площадку",
    "src": "SLB · Multitran",
-   "alt": "также: pad, multiwell pad",
+   "alt": "точнее: multiwell pad, cluster pad; если скважина одна — площадка скважины",
    "oil": true
   },
   {
@@ -928,7 +928,7 @@
    "ipa": "wel"
   },
   "pad": {
-   "ru": "площадка; well pad — кустовая площадка",
+   "ru": "площадка; well pad — кустовая площадка (площадка скважин)",
    "ipa": "pæd"
   },
   "rig": {
