@@ -1,0 +1,1172 @@
+{
+ "id": "a1-03",
+ "version": 1,
+ "level": "A1",
+ "track": "oilgas",
+ "explainLang": "ru",
+ "title": "Урок 3. Кто что делает: he drills",
+ "subtitle": "he, she, it + s — как рассказать, кто что делает на буровой: мастер планирует, бурильщик бурит, оператор ГТИ следит за газом.",
+ "minutes": 12,
+ "rule": [
+  {
+   "title": "He, she, it: глагол + s",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В уроке 2: I drill, we drill, they drill — глагол не меняется. Но с **he, she, it** к глаголу добавляем окончание **s**."
+    },
+    {
+     "type": "tree",
+     "root": "drill",
+     "rootRu": "бурить",
+     "rootNote": "Одно правило: **он, она, оно** (или один человек: the driller, Anna) → глагол **+ s**. В русском окончание тоже меняется: мы бур**им**, он бур**ит**.",
+     "groups": [
+      {
+       "form": "drill",
+       "who": [
+        [
+         "I",
+         "я"
+        ],
+        [
+         "you",
+         "ты, вы"
+        ],
+        [
+         "we",
+         "мы"
+        ],
+        [
+         "they",
+         "они"
+        ]
+       ],
+       "ex": "We drill.",
+       "exRu": "Мы бурим.",
+       "hint": "без окончания",
+       "ruParallel": [
+        "мы бур",
+        "им"
+       ]
+      },
+      {
+       "form": "drills",
+       "who": [
+        [
+         "he",
+         "он"
+        ],
+        [
+         "she",
+         "она"
+        ],
+        [
+         "it",
+         "оно, о предмете"
+        ]
+       ],
+       "ex": "He drills.",
+       "exRu": "Он бурит.",
+       "hint": "+ s",
+       "ruParallel": [
+        "он бур",
+        "ит"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Кто?",
+      "делает + s",
+      "что?"
+     ],
+     "rows": [
+      [
+       "The driller",
+       "controls",
+       "the drilling."
+      ],
+      [
+       "Anna",
+       "takes",
+       "samples."
+      ],
+      [
+       "The pump",
+       "works.",
+       ""
+      ]
+     ],
+     "rowsRu": [
+      "Бурильщик управляет бурением.",
+      "Анна отбирает пробы.",
+      "Насос работает."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Как пишется -s",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Почти всегда просто **+ s**. После ch, sh, s, x и у do, go — **+ es**."
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "глагол",
+      "he / she / it"
+     ],
+     "verbCol": 1,
+     "rows": [
+      [
+       "drill",
+       "drills"
+      ],
+      [
+       "check",
+       "checks"
+      ],
+      [
+       "plan",
+       "plans"
+      ],
+      [
+       "watch",
+       "watches"
+      ],
+      [
+       "do",
+       "does"
+      ]
+     ],
+     "rowsRu": [
+      "бурить → бурит",
+      "проверять → проверяет",
+      "планировать → планирует",
+      "следить → следит",
+      "делать → делает"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Произношение: drills [z], checks [s], watches [ɪz]. Буква s есть всегда — её нельзя пропускать."
+    }
+   ]
+  },
+  {
+   "title": "Отрицание: doesn't",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "С **he, she, it** вместо don't ставим **doesn't**. А окончание **s** у глагола убираем: она уже есть в doesn't."
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Кто?",
+      "doesn't",
+      "что делает",
+      "…"
+     ],
+     "verbCol": 1,
+     "rows": [
+      [
+       "He",
+       "doesn't",
+       "drill",
+       "at night."
+      ],
+      [
+       "She",
+       "doesn't",
+       "check",
+       "the mud."
+      ],
+      [
+       "The pump",
+       "doesn't",
+       "work.",
+       ""
+      ]
+     ],
+     "rowsRu": [
+      "Он не бурит ночью.",
+      "Она не проверяет раствор.",
+      "Насос не работает."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Ошибка: **He doesn't drills**. Правильно: **He doesn't drill**. Одна буква s на всё предложение."
+    }
+   ]
+  },
+  {
+   "title": "Вопрос: Does he…?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Вопрос с he, she, it начинаем с **Does**. Глагол — снова без s."
+    },
+    {
+     "type": "transform",
+     "from": "He **checks** the mud.",
+     "fromRu": "Он проверяет раствор.",
+     "to": "**Does** he check the mud?",
+     "toRu": "Он проверяет раствор?"
+    },
+    {
+     "type": "answers",
+     "cols": [
+      "Вопрос",
+      "Да",
+      "Нет"
+     ],
+     "rows": [
+      [
+       "Does the driller control the drilling?",
+       "Yes, he does.",
+       "No, he doesn't."
+      ],
+      [
+       "Does Anna take samples?",
+       "Yes, she does.",
+       "No, she doesn't."
+      ],
+      [
+       "Does the pump work?",
+       "Yes, it does.",
+       "No, it doesn't."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Сравните: **Do** you…? → Yes, I **do**. **Does** he…? → Yes, he **does**."
+    }
+   ]
+  },
+  {
+   "title": "Кто что делает на буровой",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Буровая бригада и те, кто работает рядом. Каждая фраза — he + глагол с -s. Нажмите, чтобы услышать."
+    },
+    {
+     "type": "flow",
+     "title": "От мастера до геолога",
+     "items": [
+      {
+       "en": "The toolpusher plans the work.",
+       "ru": "Буровой мастер планирует работу"
+      },
+      {
+       "en": "The driller controls the drilling.",
+       "ru": "Бурильщик управляет бурением"
+      },
+      {
+       "en": "The derrickman works high on the rig.",
+       "ru": "Верховой работает наверху, на вышке"
+      },
+      {
+       "en": "The roughneck helps the driller.",
+       "ru": "Помощник бурильщика помогает бурильщику"
+      },
+      {
+       "en": "The mud engineer checks the drilling mud.",
+       "ru": "Инженер по растворам проверяет буровой раствор"
+      },
+      {
+       "en": "The shale shaker cleans the mud.",
+       "ru": "Вибросито очищает раствор от шлама"
+      },
+      {
+       "en": "The mud logger watches the gas and the depth.",
+       "ru": "Оператор ГТИ следит за газом и глубиной"
+      },
+      {
+       "en": "The geologist takes samples of cuttings.",
+       "ru": "Геолог отбирает пробы шлама"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "en": "The toolpusher plans the work.",
+   "ru": "Буровой мастер планирует работу."
+  },
+  {
+   "en": "The driller controls the drilling.",
+   "ru": "Бурильщик управляет бурением."
+  },
+  {
+   "en": "The mud engineer checks the drilling mud.",
+   "ru": "Инженер по растворам проверяет буровой раствор."
+  },
+  {
+   "en": "The mud logger watches the gas.",
+   "ru": "Оператор ГТИ следит за газом."
+  },
+  {
+   "en": "Anna takes samples of cuttings.",
+   "ru": "Анна отбирает пробы шлама."
+  },
+  {
+   "en": "The ROP is good today.",
+   "ru": "Механическая скорость сегодня хорошая."
+  },
+  {
+   "en": "He doesn't drill at night.",
+   "ru": "Он не бурит ночью."
+  },
+  {
+   "en": "Does the shale shaker work? Yes, it does.",
+   "ru": "Вибросито работает? Да, работает."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "q": "He ___ the drilling.",
+   "options": [
+    "control",
+    "controls",
+    "is control"
+   ],
+   "answer": "controls",
+   "why": "С **he** — глагол **+ s**: **controls**."
+  },
+  {
+   "type": "choice",
+   "q": "The mud engineer ___ the mud.",
+   "options": [
+    "check",
+    "checks",
+    "is check"
+   ],
+   "answer": "checks",
+   "why": "**The mud engineer** — один человек, he → **checks**."
+  },
+  {
+   "type": "choice",
+   "q": "The mud logger ___ the gas.",
+   "options": [
+    "watch",
+    "watchs",
+    "watches"
+   ],
+   "answer": "watches",
+   "why": "После **ch** — **+ es**: **watches**."
+  },
+  {
+   "type": "choice",
+   "q": "She ___ samples.",
+   "options": [
+    "take",
+    "takes",
+    "is take"
+   ],
+   "answer": "takes",
+   "why": "С **she** — **takes**."
+  },
+  {
+   "type": "choice",
+   "q": "They ___ on the night shift.",
+   "options": [
+    "work",
+    "works",
+    "is work"
+   ],
+   "answer": "work",
+   "why": "С **they** s нет: **work**."
+  },
+  {
+   "type": "choice",
+   "q": "He ___ drill at night.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "doesn't",
+   "why": "С **he** — **doesn't**."
+  },
+  {
+   "type": "choice",
+   "q": "She doesn't ___ the cuttings.",
+   "options": [
+    "check",
+    "checks",
+    "checking"
+   ],
+   "answer": "check",
+   "why": "После **doesn't** глагол без s: **check**."
+  },
+  {
+   "type": "choice",
+   "q": "___ the toolpusher plan the work?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "Does",
+   "why": "**The toolpusher** — he → **Does**."
+  },
+  {
+   "type": "choice",
+   "q": "Does Tom drill? — Yes, he ___.",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "does",
+   "why": "На **Does he…?** — **Yes, he does**."
+  },
+  {
+   "type": "build",
+   "ru": "Буровой мастер планирует работу.",
+   "words": [
+    "plans",
+    "The",
+    "work",
+    "toolpusher",
+    "the"
+   ],
+   "answer": "The toolpusher plans the work",
+   "why": "Кто? (**The toolpusher**) → **plans** → что? (**the work**)."
+  },
+  {
+   "type": "build",
+   "ru": "Он не меняет долото.",
+   "words": [
+    "change",
+    "He",
+    "bit",
+    "doesn't",
+    "the"
+   ],
+   "answer": "He doesn't change the bit",
+   "why": "**He** → **doesn't** → **change** (без s) → **the bit**."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-shale-shaker",
+   "q": "Что на картинке?",
+   "options": [
+    "shale shaker",
+    "drilling mud",
+    "depth"
+   ],
+   "answer": "shale shaker",
+   "why": "**shale shaker** — вибросито: отделяет шлам от бурового раствора."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-derrickman",
+   "q": "Кто на картинке?",
+   "options": [
+    "derrickman",
+    "roughneck",
+    "toolpusher"
+   ],
+   "answer": "derrickman",
+   "why": "**derrickman** — верховой: работает на площадке высоко на вышке."
+  },
+  {
+   "type": "build",
+   "ru": "Оператор ГТИ следит за газом?",
+   "words": [
+    "watch",
+    "mud",
+    "the",
+    "Does",
+    "logger",
+    "gas",
+    "the"
+   ],
+   "answer": "Does the mud logger watch the gas",
+   "why": "**Does** → **the mud logger** → **watch** (без s) → **the gas**."
+  },
+  {
+   "type": "input",
+   "q": "The ROP ___ good today.",
+   "ru": "Механическая скорость сегодня хорошая.",
+   "answer": "is",
+   "why": "«Какая?» — это **to be** из урока 1: **The ROP is good**."
+  }
+ ],
+ "words": [
+  {
+   "en": "toolpusher",
+   "ipa": "ˈtuːlpʊʃə",
+   "ru": "буровой мастер",
+   "pic": "img:t-toolpusher",
+   "src": "SLB · Multitran",
+   "alt": "то же: drilling foreman",
+   "ex": "The toolpusher plans the work.",
+   "exRu": "Буровой мастер планирует работу",
+   "oil": true
+  },
+  {
+   "en": "derrickman",
+   "ipa": "ˈderɪkmən",
+   "ru": "верховой (рабочий)",
+   "pic": "img:t-derrickman",
+   "ex": "The derrickman works high on the rig.",
+   "exRu": "Верховой работает наверху, на вышке",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "roughneck",
+   "ipa": "ˈrʌfnek",
+   "ru": "помощник бурильщика",
+   "pic": "img:t-roughneck",
+   "ex": "The roughneck helps the driller.",
+   "exRu": "Помощник бурильщика помогает бурильщику",
+   "alt": "на буровой говорят: помбур",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "mud engineer",
+   "ipa": "ˈmʌd endʒɪˌnɪə",
+   "ru": "инженер по буровым растворам",
+   "pic": "img:t-mud-engineer",
+   "ex": "The mud engineer checks the drilling mud.",
+   "exRu": "Инженер по растворам проверяет буровой раствор",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "mud logger",
+   "ipa": "mʌd ˈlɒɡə",
+   "ru": "оператор станции ГТИ",
+   "pic": "img:t-mud-logger",
+   "src": "Иракли · РД 153-39.0-069-01 (ГТИ)",
+   "alt": "устар.: газокаротажник",
+   "ex": "The mud logger watches the gas.",
+   "exRu": "Оператор ГТИ следит за газом",
+   "oil": true
+  },
+  {
+   "en": "drilling mud",
+   "ipa": "ˈdrɪlɪŋ mʌd",
+   "ru": "буровой раствор",
+   "pic": "img:t-drilling-mud",
+   "src": "SLB · Multitran",
+   "alt": "то же: drilling fluid, mud",
+   "ex": "The mud engineer checks the drilling mud.",
+   "exRu": "Инженер по растворам проверяет буровой раствор",
+   "oil": true
+  },
+  {
+   "en": "shale shaker",
+   "ipa": "ˈʃeɪl ˌʃeɪkə",
+   "ru": "вибросито",
+   "pic": "img:t-shale-shaker",
+   "ex": "The shale shaker cleans the mud.",
+   "exRu": "Вибросито очищает раствор",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "ROP",
+   "ipa": "ˌɑːr əʊ ˈpiː",
+   "ru": "механическая скорость проходки",
+   "pic": "img:t-rop",
+   "ex": "The ROP is good today.",
+   "exRu": "Механическая скорость сегодня хорошая",
+   "alt": "rate of penetration, м/ч",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "depth",
+   "ipa": "depθ",
+   "ru": "глубина",
+   "pic": "img:t-depth",
+   "src": "общий словарь",
+   "ex": "The mud logger watches the depth.",
+   "exRu": "Оператор ГТИ следит за глубиной",
+   "oil": true
+  },
+  {
+   "en": "sample",
+   "ipa": "ˈsɑːmpl",
+   "ru": "проба, образец",
+   "pic": "img:t-sample",
+   "ex": "Anna takes samples of cuttings.",
+   "exRu": "Анна отбирает пробы шлама",
+   "oil": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "oil",
+   "title": "Профессия и буровая",
+   "cards": true,
+   "items": [
+    {
+     "en": "take samples",
+     "ru": "отбирать пробы",
+     "oil": true
+    },
+    {
+     "en": "control the drilling",
+     "ru": "управлять бурением",
+     "oil": true
+    }
+   ]
+  },
+  {
+   "id": "general",
+   "title": "Общие слова",
+   "cards": true,
+   "items": [
+    {
+     "en": "plan",
+     "ru": "планировать"
+    },
+    {
+     "en": "control",
+     "ru": "управлять"
+    },
+    {
+     "en": "work",
+     "ru": "работать; работа"
+    },
+    {
+     "en": "help",
+     "ru": "помогать"
+    },
+    {
+     "en": "watch",
+     "ru": "следить, смотреть"
+    },
+    {
+     "en": "take",
+     "ru": "брать; take samples — отбирать пробы"
+    },
+    {
+     "en": "clean",
+     "ru": "очищать"
+    },
+    {
+     "en": "high",
+     "ru": "высоко"
+    },
+    {
+     "en": "gas",
+     "ru": "газ"
+    },
+    {
+     "en": "pump",
+     "ru": "насос"
+    },
+    {
+     "en": "of",
+     "ru": "предлог: samples of cuttings — пробы шлама"
+    },
+    {
+     "en": "now",
+     "ru": "сейчас"
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Фразы",
+   "items": [
+    {
+     "en": "Does he work today?",
+     "ru": "Он сегодня работает?"
+    },
+    {
+     "en": "Yes, he does",
+     "ru": "Да (ответ)"
+    },
+    {
+     "en": "No, she doesn't",
+     "ru": "Нет (ответ)"
+    },
+    {
+     "en": "What does he do?",
+     "ru": "Чем он занимается?"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Грамматика урока",
+   "items": [
+    {
+     "en": "he / she / it + s",
+     "ru": "he drills, she checks"
+    },
+    {
+     "en": "+ es",
+     "ru": "watches, does"
+    },
+    {
+     "en": "does",
+     "ru": "помощник для he, she, it"
+    },
+    {
+     "en": "doesn't",
+     "ru": "= does not, «не»"
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Кто есть кто в бригаде",
+  "speakers": {
+   "A": "Anna",
+   "T": "Tom"
+  },
+  "lines": [
+   {
+    "s": "A",
+    "en": "Tom, does the toolpusher work on the night shift?",
+    "ru": "Том, буровой мастер работает в ночную смену?"
+   },
+   {
+    "s": "T",
+    "en": "No, he doesn't. He works on the day shift. He plans the work.",
+    "ru": "Нет. Он работает в дневную. Он планирует работу."
+   },
+   {
+    "s": "A",
+    "en": "And the derrickman? Does he help you?",
+    "ru": "А верховой? Он тебе помогает?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, he does. He works high on the rig.",
+    "ru": "Да. Он работает наверху, на вышке."
+   },
+   {
+    "s": "A",
+    "en": "What does the mud logger do?",
+    "ru": "А чем занимается оператор ГТИ?"
+   },
+   {
+    "s": "T",
+    "en": "He watches the gas and the depth. And you take samples.",
+    "ru": "Он следит за газом и глубиной. А ты отбираешь пробы."
+   },
+   {
+    "s": "A",
+    "en": "Right. What is the ROP now?",
+    "ru": "Верно. Какая сейчас механическая скорость?"
+   },
+   {
+    "s": "T",
+    "en": "The ROP is good. The shale shaker works, the mud is clean.",
+    "ru": "Скорость хорошая. Вибросито работает, раствор чистый."
+   }
+  ]
+ },
+ "dialogTasks": [
+  {
+   "type": "truefalse",
+   "q": "The toolpusher works on the night shift.",
+   "answer": false,
+   "why": "**He works on the day shift.**"
+  },
+  {
+   "type": "truefalse",
+   "q": "The derrickman helps Tom.",
+   "answer": true,
+   "why": "**Does he help you? — Yes, he does.**"
+  },
+  {
+   "type": "truefalse",
+   "q": "The mud logger watches the gas.",
+   "answer": true,
+   "why": "**He watches the gas and the depth.**"
+  },
+  {
+   "type": "input",
+   "q": "Anna ___ samples.",
+   "ru": "Анна отбирает пробы.",
+   "answer": "takes",
+   "why": "**Anna** — she → **takes**."
+  }
+ ],
+ "test": [
+  {
+   "type": "choice",
+   "q": "The driller ___ the drilling.",
+   "options": [
+    "controls",
+    "control",
+    "is control"
+   ],
+   "answer": "controls",
+   "why": "**The driller** — he → **controls**."
+  },
+  {
+   "type": "choice",
+   "q": "She ___ check the mud.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "doesn't",
+   "why": "С **she** — **doesn't**."
+  },
+  {
+   "type": "choice",
+   "q": "___ he work on the day shift?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": "Does",
+   "why": "С **he** — **Does**."
+  },
+  {
+   "type": "choice",
+   "q": "«Он следит за газом.»",
+   "options": [
+    "He watches the gas.",
+    "He watch the gas.",
+    "He is watch the gas."
+   ],
+   "answer": "He watches the gas.",
+   "why": "**He** → **watches** (+ es после ch)."
+  },
+  {
+   "type": "choice",
+   "q": "Does the toolpusher plan the work? — Yes, he ___.",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "does",
+   "why": "**Yes, he does.**"
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-rop",
+   "q": "Что на картинке?",
+   "options": [
+    "ROP",
+    "depth",
+    "drilling mud"
+   ],
+   "answer": "ROP",
+   "why": "**ROP** — механическая скорость проходки, метры в час."
+  }
+ ],
+ "passPercent": 80,
+ "glossary": {
+  "i": {
+   "ru": "я",
+   "ipa": "aɪ"
+  },
+  "you": {
+   "ru": "ты, вы",
+   "ipa": "juː"
+  },
+  "we": {
+   "ru": "мы",
+   "ipa": "wiː"
+  },
+  "they": {
+   "ru": "они",
+   "ipa": "ðeɪ"
+  },
+  "he": {
+   "ru": "он",
+   "ipa": "hiː"
+  },
+  "she": {
+   "ru": "она",
+   "ipa": "ʃiː"
+  },
+  "it": {
+   "ru": "оно, он, она — о предмете",
+   "ipa": "ɪt"
+  },
+  "is": {
+   "ru": "to be для he, she, it",
+   "ipa": "ɪz"
+  },
+  "are": {
+   "ru": "to be для you, we, they",
+   "ipa": "ɑː"
+  },
+  "the": {
+   "ru": "артикль: тот самый",
+   "ipa": "ðə"
+  },
+  "a": {
+   "ru": "артикль: один, какой-то",
+   "ipa": "ə"
+  },
+  "do": {
+   "ru": "делать; помощник для вопроса с I, you, we, they",
+   "ipa": "duː"
+  },
+  "does": {
+   "ru": "помощник для вопроса с he, she, it",
+   "ipa": "dʌz"
+  },
+  "doesn't": {
+   "ru": "= does not, «не» для he, she, it",
+   "ipa": "ˈdʌznt"
+  },
+  "don't": {
+   "ru": "= do not",
+   "ipa": "dəʊnt"
+  },
+  "not": {
+   "ru": "не",
+   "ipa": "nɒt"
+  },
+  "drill": {
+   "ru": "бурить",
+   "ipa": "drɪl"
+  },
+  "drills": {
+   "ru": "бурит (he, she, it)",
+   "ipa": "drɪlz"
+  },
+  "drilling": {
+   "ru": "бурение; drilling mud — буровой раствор",
+   "ipa": "ˈdrɪlɪŋ"
+  },
+  "driller": {
+   "ru": "бурильщик",
+   "ipa": "ˈdrɪlə"
+  },
+  "toolpusher": {
+   "ru": "буровой мастер",
+   "ipa": "ˈtuːlpʊʃə"
+  },
+  "derrickman": {
+   "ru": "верховой (рабочий)",
+   "ipa": "ˈderɪkmən"
+  },
+  "roughneck": {
+   "ru": "помощник бурильщика (помбур)",
+   "ipa": "ˈrʌfnek"
+  },
+  "mud": {
+   "ru": "буровой раствор",
+   "ipa": "mʌd"
+  },
+  "engineer": {
+   "ru": "инженер; mud engineer — инженер по буровым растворам",
+   "ipa": "ˌendʒɪˈnɪə"
+  },
+  "logger": {
+   "ru": "mud logger — оператор станции ГТИ",
+   "ipa": "ˈlɒɡə"
+  },
+  "shale": {
+   "ru": "глинистый сланец; shale shaker — вибросито",
+   "ipa": "ʃeɪl"
+  },
+  "shaker": {
+   "ru": "shale shaker — вибросито",
+   "ipa": "ˈʃeɪkə"
+  },
+  "rop": {
+   "ru": "механическая скорость проходки",
+   "ipa": "ˌɑːr əʊ ˈpiː"
+  },
+  "depth": {
+   "ru": "глубина",
+   "ipa": "depθ"
+  },
+  "sample": {
+   "ru": "проба, образец",
+   "ipa": "ˈsɑːmpl"
+  },
+  "samples": {
+   "ru": "пробы, образцы",
+   "ipa": "ˈsɑːmplz"
+  },
+  "cuttings": {
+   "ru": "шлам (выбуренная порода)",
+   "ipa": "ˈkʌtɪŋz"
+  },
+  "geologist": {
+   "ru": "геолог",
+   "ipa": "dʒiˈɒlədʒɪst"
+  },
+  "plan": {
+   "ru": "планировать",
+   "ipa": "plæn"
+  },
+  "plans": {
+   "ru": "планирует",
+   "ipa": "plænz"
+  },
+  "control": {
+   "ru": "управлять",
+   "ipa": "kənˈtrəʊl"
+  },
+  "controls": {
+   "ru": "управляет",
+   "ipa": "kənˈtrəʊlz"
+  },
+  "work": {
+   "ru": "работать; работа",
+   "ipa": "wɜːk"
+  },
+  "works": {
+   "ru": "работает",
+   "ipa": "wɜːks"
+  },
+  "help": {
+   "ru": "помогать",
+   "ipa": "help"
+  },
+  "helps": {
+   "ru": "помогает",
+   "ipa": "helps"
+  },
+  "watch": {
+   "ru": "следить, смотреть",
+   "ipa": "wɒtʃ"
+  },
+  "watches": {
+   "ru": "следит",
+   "ipa": "ˈwɒtʃɪz"
+  },
+  "take": {
+   "ru": "брать; take samples — отбирать пробы",
+   "ipa": "teɪk"
+  },
+  "takes": {
+   "ru": "берёт; отбирает",
+   "ipa": "teɪks"
+  },
+  "check": {
+   "ru": "проверять",
+   "ipa": "tʃek"
+  },
+  "checks": {
+   "ru": "проверяет",
+   "ipa": "tʃeks"
+  },
+  "clean": {
+   "ru": "очищать; чистый",
+   "ipa": "kliːn"
+  },
+  "cleans": {
+   "ru": "очищает",
+   "ipa": "kliːnz"
+  },
+  "change": {
+   "ru": "менять",
+   "ipa": "tʃeɪndʒ"
+  },
+  "bit": {
+   "ru": "долото",
+   "ipa": "bɪt"
+  },
+  "go": {
+   "ru": "идти",
+   "ipa": "ɡəʊ"
+  },
+  "high": {
+   "ru": "высоко",
+   "ipa": "haɪ"
+  },
+  "on": {
+   "ru": "на",
+   "ipa": "ɒn"
+  },
+  "rig": {
+   "ru": "буровая (установка)",
+   "ipa": "rɪɡ"
+  },
+  "gas": {
+   "ru": "газ",
+   "ipa": "ɡæs"
+  },
+  "pump": {
+   "ru": "насос",
+   "ipa": "pʌmp"
+  },
+  "of": {
+   "ru": "предлог: samples of cuttings — пробы шлама",
+   "ipa": "əv"
+  },
+  "and": {
+   "ru": "и, а",
+   "ipa": "ænd"
+  },
+  "now": {
+   "ru": "сейчас",
+   "ipa": "naʊ"
+  },
+  "today": {
+   "ru": "сегодня",
+   "ipa": "təˈdeɪ"
+  },
+  "at": {
+   "ru": "в (о времени)",
+   "ipa": "æt"
+  },
+  "night": {
+   "ru": "ночь; at night — ночью",
+   "ipa": "naɪt"
+  },
+  "day": {
+   "ru": "день; day shift — дневная смена",
+   "ipa": "deɪ"
+  },
+  "shift": {
+   "ru": "смена",
+   "ipa": "ʃɪft"
+  },
+  "good": {
+   "ru": "хороший",
+   "ipa": "ɡʊd"
+  },
+  "yes": {
+   "ru": "да",
+   "ipa": "jes"
+  },
+  "no": {
+   "ru": "нет",
+   "ipa": "nəʊ"
+  },
+  "right": {
+   "ru": "верно, правильно",
+   "ipa": "raɪt"
+  },
+  "what": {
+   "ru": "что, какой",
+   "ipa": "wɒt"
+  },
+  "tom": {
+   "ru": "Том (имя)",
+   "ipa": "tɒm"
+  },
+  "anna": {
+   "ru": "Анна (имя)",
+   "ipa": "ˈænə"
+  }
+ }
+}

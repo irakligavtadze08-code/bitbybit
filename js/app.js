@@ -5,7 +5,6 @@
 (() => {
   'use strict';
 
-  const LESSON_URL = 'content/lessons/a1-01.json';
   const LANG = 'ru';
 
   const $app = document.getElementById('app');
@@ -14,7 +13,11 @@
   const $dictCount = document.getElementById('dictCount');
 
   let T = {};        // тексты интерфейса
-  let L = null;      // урок
+  let L = null;      // текущий урок
+  let LESSONS = {};  // все готовые уроки курса: id → урок
+  let ORDER = [];    // порядок готовых уроков
+  let GLOSS = {};    // общий словарик всех уроков (для повторения и словаря нефтяника)
+  const gl = (key) => (L && L.glossary[key]) || GLOSS[key];
   let steps = [];
   let idx = 0;
   let testCorrect = 0;
@@ -96,10 +99,10 @@
     base: '',
     current: null,
     queue: [],
-    async loadClips(lessonId) {
+    async loadClips(lessonIds) {
       const inline = window.__BBB_DATA && window.__BBB_DATA.audio;
       if (inline) { tts.clips = inline; return; }
-      for (const dir of [lessonId, 'placement']) {
+      for (const dir of [...lessonIds, 'placement']) {
         try {
           const r = await fetch(`content/audio/${dir}/index.json`);
           if (r.ok) Object.entries(await r.json()).forEach(([k, f]) => { tts.clips[k] = `content/audio/${dir}/${f}`; });
@@ -168,13 +171,13 @@
     text = nd(text);
     return esc(text).replace(/[A-Za-z']+/g, (word) => {
       const key = word.toLowerCase();
-      const g = L.glossary[key];
+      const g = gl(key);
       return g ? `<span class="w" data-w="${esc(key)}" title="${esc(g.ru)}" role="button" tabindex="0">${word}</span>` : word;
     });
   }
 
   function openWord(key, anchor) {
-    const g = L.glossary[key];
+    const g = gl(key);
     if (!g) return;
     document.querySelectorAll('.w.on').forEach((n) => n.classList.remove('on'));
     if (anchor) anchor.classList.add('on');
@@ -383,7 +386,7 @@
     window.scrollTo(0, 0);
   }
   const next = () => go(idx + 1);
-  const startLesson = () => { buildSteps(); go(0); };
+  const startLesson = (id) => { if (typeof id === 'string') L = LESSONS[id]; buildSteps(); go(0); };
   const goHome = () => { steps = [{ kind: 'home' }]; go(0); };
 
   /* Режим разработчика: листать урок без ответов. Перед запуском для учеников — DEV = false. */
@@ -644,7 +647,7 @@
     // Схема-дерево: «to be» сверху, линия слева, от неё три широкие строки — am / is / are.
     // В каждой строке: форма → кто (англ. = рус.) → то же по-русски → пример со звуком.
     tree: (b) => `<div class="r-tree2">
-        <div class="t2-root"><div class="t2-root-word">to be</div><div class="t2-root-ru">${esc(b.rootRu)}</div></div>
+        <div class="t2-root"><div class="t2-root-word">${esc(b.root || 'to be')}</div><div class="t2-root-ru">${esc(b.rootRu)}</div></div>
         <div class="t2-rows">${b.groups.map((g) => `
           <div class="t2-row">
             <div class="t2-verb">${esc(g.form)}</div>
@@ -693,6 +696,9 @@
         <tr>${(b.cols || ['Вопрос', 'Да', 'Нет']).map((c) => `<th>${esc(c)}</th>`).join('')}</tr>
         ${b.rows.map((r) => `<tr><td>${enLine(r[0])}</td><td class="yes">${enLine(r[1])}</td><td class="no">${enLine(r[2])}</td>${r[3] ? `<td class="no short">${enLine(r[3])}</td>` : ''}</tr>`).join('')}
       </table></div>`,
+    // По шагам: порядок работ сверху вниз, каждый шаг — фраза со звуком и переводом
+    flow: (b) => `<div class="r-flow">${b.title ? `<div class="sw-title">${rich(b.title)}</div>` : ''}<ol>${b.items.map((x) => `
+        <li><button type="button" class="say-chip fl-step" data-say="${esc(x.en)}">🔊 ${esc(nd(x.en))}<small>${esc(nd(x.ru))}</small></button></li>`).join('')}</ol></div>`,
     // Сокращения: полная форма → короткая → пример со звуком
     contractions: (b) => `<div class="r-contr"><div class="sw-title">${rich(b.title)}</div>
         <div class="ct-grid">${b.rows.map((r) => `
@@ -779,10 +785,9 @@
   }
 
   /* ---------- Словарь нефтяника: пополняется терминами пройденных уроков ---------- */
-  // Пока урок один; когда уроков станет больше — сюда же добавятся их файлы (этап 1).
   function oilTerms() {
     const prog = store.get('progress', {});
-    return [L].filter((l) => prog[l.id]).map((l) => ({
+    return ORDER.map((id) => LESSONS[id]).filter((l) => prog[l.id]).map((l) => ({
       lesson: l,
       terms: [...l.words.filter((w) => w.oil), ...(l.vocab || []).flatMap((g) => g.items.filter((v) => v.oil))]
     }));
@@ -996,7 +1001,7 @@
 
       // озвучиваем правильный вариант после звука ответа (та же фраза, что записана в tools/tts.py)
       const spoken = t.say || (t.q && t.q.includes('___') ? t.q.replace('___', t.answer)
-        : t.type === 'build' ? t.answer + (/^(Is|Are|Am)\b/.test(t.answer) ? '?' : '.') : t.answer);
+        : t.type === 'build' ? t.answer + (/^(Is|Are|Am|Do|Does)\b/.test(t.answer) ? '?' : '.') : t.answer);
       if (t.type !== 'truefalse') sayTimer = setTimeout(() => tts.say(spoken), 420);
     }
 
@@ -1197,7 +1202,7 @@
   /* ---------- Главный экран ---------- */
   function home() {
     const last = store.get('placement', null);
-    const lp = store.get('progress', {})[L.id];
+    const prog = store.get('progress', {});
     const rv = srs.list(), rvDue = srs.due().length, xp = stats.xp(), st = stats.streak();
     $app.append(el(`<div class="home">
       <h1>BitByBit</h1>
@@ -1223,12 +1228,17 @@
           <span class="hc-title">${esc(P.title)}</span>
           <span class="hc-sub">${last ? `Ваш уровень: <b>${esc(last.level)}</b> · ${esc(new Date(last.at).toLocaleDateString('ru-RU'))}` : '25 вопросов · ~10 минут'}</span>
         </button>
-        <button type="button" class="home-card" data-h="lesson">
-          <span class="hc-ico">📘</span>
-          <span class="hc-title">${rich(L.title)}</span>
-          <span class="hc-sub">${L.level} · ${L.minutes} ${T.minutes}${lp ? ` · последний тест ${lp.score}%` : ''}</span>
-        </button>
       </div>
+      <h3 class="home-h">${T.lessonsTitle}</h3>
+      <div class="lesson-list">${ORDER.map((id, i) => {
+        const l = LESSONS[id], pr = prog[id], open = i === 0 || (prog[ORDER[i - 1]] && prog[ORDER[i - 1]].passed);
+        const state = pr && pr.passed ? 'done' : open ? 'open' : 'locked';
+        return `<button type="button" class="lesson-row ${state}" data-lesson="${esc(id)}"${state === 'locked' && !DEV ? ' disabled' : ''}>
+          <span class="lr-n">${state === 'done' ? '✓' : state === 'locked' ? '🔒' : i + 1}</span>
+          <span class="lr-body"><span class="lr-title">${rich(l.title)}</span>
+          <span class="lr-sub">${esc(l.level)} · ${l.minutes} ${T.minutes}${pr ? ` · ${T.lastTest} ${pr.score}%` : ''}${state === 'locked' ? ` · ${T.lockedHint}` : ''}</span></span>
+        </button>`;
+      }).join('')}</div>
     </div>`));
     $app.append(progressCard());
     if (DEV) {
@@ -1236,7 +1246,7 @@
       $app.append(demo);
     }
     $app.querySelector('[data-h=placement]').onclick = startPlacement;
-    $app.querySelector('[data-h=lesson]').onclick = startLesson;
+    $app.querySelectorAll('[data-lesson]').forEach((b) => { b.onclick = () => startLesson(b.dataset.lesson); });
     $app.querySelector('[data-h=oil]').onclick = () => { steps = [{ kind: 'oilDict' }]; go(0); };
     const rb = $app.querySelector('[data-h=review]');
     if (rb) rb.onclick = startReview;
@@ -1319,19 +1329,23 @@
     try {
       // сборка в один файл (tools/build.py) кладёт данные прямо в страницу
       const inline = window.__BBB_DATA;
-      const [t, l, p, c] = inline ? [inline.i18n, inline.lesson, inline.placement, inline.course] : await Promise.all([
+      const [t, p, c] = inline ? [inline.i18n, inline.placement, inline.course] : await Promise.all([
         fetch(`i18n/${LANG}.json`).then((r) => r.json()),
-        fetch(LESSON_URL).then((r) => r.json()),
         fetch('content/placement/test.json').then((r) => r.json()),
         fetch('content/course.json').then((r) => r.json())
       ]);
-      T = t; L = l; P = p; C = c;
+      T = t; P = p; C = c;
+      ORDER = C.levels.flatMap((lv) => lv.ready);
+      const ls = inline ? ORDER.map((id) => inline.lessons[id])
+        : await Promise.all(ORDER.map((id) => fetch(`content/lessons/${id}.json`).then((r) => r.json())));
+      ls.forEach((l) => { LESSONS[l.id] = l; Object.entries(l.glossary).forEach(([k, v]) => { if (!GLOSS[k]) GLOSS[k] = v; }); });
+      L = LESSONS[ORDER[0]];
     } catch (e) {
       $app.innerHTML = '<p>Не удалось загрузить урок. Откройте приложение через локальный сервер.</p>';
       return;
     }
     tts.load();
-    await tts.loadClips(L.id);
+    await tts.loadClips(ORDER);
     initNotes(); // не ждём: урок открывается сразу, замечания подключатся следом
     updateDictCount();
     document.querySelector('.brand').onclick = goHome;

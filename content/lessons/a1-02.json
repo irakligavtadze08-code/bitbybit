@@ -1,0 +1,1067 @@
+{
+ "id": "a1-02",
+ "version": 1,
+ "level": "A1",
+ "track": "oilgas",
+ "explainLang": "ru",
+ "title": "Урок 2. Что мы делаем: Present Simple",
+ "subtitle": "drill, prepare, change — как сказать, что вы делаете на работе: бурим, готовим площадку, меняем долото.",
+ "minutes": 12,
+ "rule": [
+  {
+   "title": "Глагол-действие",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В уроке 1 был **to be**: кто я, где я, какой предмет. Теперь — глаголы-действия: что я **делаю**."
+    },
+    {
+     "type": "compare",
+     "ru": "Мы бурим скважину.",
+     "ruNote": "По-русски глагол меняется: я бурю, мы бурим.",
+     "en": "We **drill** a well.",
+     "enNote": "По-английски — просто drill, без to и без изменений."
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Кто?",
+      "что делает",
+      "что?"
+     ],
+     "rows": [
+      [
+       "I",
+       "drill",
+       "a well."
+      ],
+      [
+       "We",
+       "prepare",
+       "the well pad."
+      ],
+      [
+       "They",
+       "change",
+       "the bit."
+      ]
+     ],
+     "rowsRu": [
+      "Я бурю скважину.",
+      "Мы готовим кустовую площадку.",
+      "Они меняют долото."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Это время **Present Simple** — то, что делаем обычно, по работе, каждый день. С I, you, we, they глагол **не меняется**: I drill, you drill, we drill, they drill."
+    }
+   ]
+  },
+  {
+   "title": "Не путаем с to be",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**am / is / are** отвечают на вопрос «кто? какой? где?». Глагол-действие отвечает на вопрос «что делает?». Вместе их **не ставим**."
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "en": "I am a driller.",
+       "ru": "Я бурильщик — кто я (to be)"
+      },
+      {
+       "en": "I drill a well.",
+       "ru": "Я бурю скважину — что делаю (глагол)"
+      },
+      {
+       "en": "We are on the well pad.",
+       "ru": "Мы на кустовой площадке — где мы (to be)"
+      },
+      {
+       "en": "We prepare the well pad.",
+       "ru": "Мы готовим кустовую площадку — что делаем (глагол)"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Частая ошибка: **I am drill**. Правильно: **I drill** — «я бурю». Или **I am a driller** — «я бурильщик»."
+    }
+   ]
+  },
+  {
+   "title": "Отрицание: don't",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Чтобы сказать «не», ставим **don't** перед глаголом. Сам глагол не меняется."
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Кто?",
+      "don't",
+      "что делает",
+      "…"
+     ],
+     "verbCol": 1,
+     "rows": [
+      [
+       "We",
+       "don't",
+       "drill",
+       "today."
+      ],
+      [
+       "I",
+       "don't",
+       "run",
+       "casing."
+      ],
+      [
+       "They",
+       "don't",
+       "rig",
+       "down."
+      ]
+     ],
+     "rowsRu": [
+      "Мы сегодня не бурим.",
+      "Я не спускаю обсадную колонну.",
+      "Они не демонтируют буровую."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**don't** = do not. Слово-помощник: само ничего не значит, только делает «не». Ошибка: **We not drill**. Правильно: **We don't drill**."
+    }
+   ]
+  },
+  {
+   "title": "Вопрос: Do you…?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Вопрос начинаем с **Do**. Дальше — те же слова, что в обычном предложении."
+    },
+    {
+     "type": "transform",
+     "from": "You **drill** today.",
+     "fromRu": "Вы сегодня бурите.",
+     "to": "**Do** you drill today?",
+     "toRu": "Вы сегодня бурите?"
+    },
+    {
+     "type": "formula",
+     "parts": [
+      "Do",
+      "кто?",
+      "что делает",
+      "…?"
+     ],
+     "verbCol": 0,
+     "rows": [
+      [
+       "Do",
+       "you",
+       "spud",
+       "the well?"
+      ],
+      [
+       "Do",
+       "they",
+       "rig",
+       "up today?"
+      ],
+      [
+       "Do",
+       "we",
+       "change",
+       "the bit?"
+      ]
+     ],
+     "rowsRu": [
+      "Вы забуриваете скважину?",
+      "Они сегодня монтируют буровую?",
+      "Мы меняем долото?"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Короткий ответ — с тем же **do**:"
+    },
+    {
+     "type": "answers",
+     "cols": [
+      "Вопрос",
+      "Да",
+      "Нет"
+     ],
+     "rows": [
+      [
+       "Do you drill today?",
+       "Yes, we do.",
+       "No, we don't."
+      ],
+      [
+       "Do they run casing?",
+       "Yes, they do.",
+       "No, they don't."
+      ],
+      [
+       "Do you check the cuttings?",
+       "Yes, I do.",
+       "No, I don't."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Как в уроке 1: на **Are you…?** отвечаем **Yes, I am**, а на **Do you…?** — **Yes, I do**. Ответ «Yes, I drill» — ошибка."
+    }
+   ]
+  },
+  {
+   "title": "Скважина по шагам",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Так идёт работа на кустовой площадке. Каждый шаг — фраза в Present Simple. Нажмите, чтобы услышать."
+    },
+    {
+     "type": "flow",
+     "title": "От площадки до обсадной колонны",
+     "items": [
+      {
+       "en": "We prepare the well pad.",
+       "ru": "Готовим кустовую площадку"
+      },
+      {
+       "en": "We rig up.",
+       "ru": "Монтируем буровую"
+      },
+      {
+       "en": "We spud the well.",
+       "ru": "Забуриваем скважину"
+      },
+      {
+       "en": "We drill.",
+       "ru": "Бурим"
+      },
+      {
+       "en": "We trip out and change the bit.",
+       "ru": "Поднимаем инструмент и меняем долото"
+      },
+      {
+       "en": "We trip in and drill.",
+       "ru": "Спускаем инструмент и бурим дальше"
+      },
+      {
+       "en": "We run casing.",
+       "ru": "Спускаем обсадную колонну"
+      },
+      {
+       "en": "We move the rig to the next well.",
+       "ru": "Передвигаем буровую на следующую скважину куста"
+      },
+      {
+       "en": "We rig down.",
+       "ru": "Демонтируем буровую — после последней скважины куста"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "en": "We prepare the well pad.",
+   "ru": "Мы готовим кустовую площадку."
+  },
+  {
+   "en": "They rig up today.",
+   "ru": "Сегодня они монтируют буровую."
+  },
+  {
+   "en": "We spud the well at night.",
+   "ru": "Мы забуриваем скважину ночью."
+  },
+  {
+   "en": "I drill on the day shift.",
+   "ru": "Я бурю в дневную смену."
+  },
+  {
+   "en": "We trip out and change the bit.",
+   "ru": "Мы поднимаем инструмент и меняем долото."
+  },
+  {
+   "en": "They don't run casing today.",
+   "ru": "Сегодня они не спускают обсадную колонну."
+  },
+  {
+   "en": "Do you check the cuttings?",
+   "ru": "Ты проверяешь шлам?"
+  },
+  {
+   "en": "Yes, I do.",
+   "ru": "Да, проверяю."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "q": "We ___ the well pad.",
+   "options": [
+    "prepare",
+    "are prepare",
+    "am prepare"
+   ],
+   "answer": "prepare",
+   "why": "С **we** глагол просто: **prepare**. Без am / is / are."
+  },
+  {
+   "type": "choice",
+   "q": "I ___ a driller.",
+   "options": [
+    "am",
+    "drill",
+    "do"
+   ],
+   "answer": "am",
+   "why": "«Я бурильщик» — кто я → **am**."
+  },
+  {
+   "type": "choice",
+   "q": "I ___ a well.",
+   "options": [
+    "am",
+    "drill",
+    "is"
+   ],
+   "answer": "drill",
+   "why": "«Я бурю скважину» — что делаю → **drill**."
+  },
+  {
+   "type": "choice",
+   "q": "They ___ change the bit today.",
+   "ru": "Сегодня они не меняют долото.",
+   "options": [
+    "don't",
+    "not",
+    "aren't"
+   ],
+   "answer": "don't",
+   "why": "Отрицание с глаголом-действием — **don't**."
+  },
+  {
+   "type": "build",
+   "ru": "Мы забуриваем скважину.",
+   "words": [
+    "spud",
+    "the",
+    "We",
+    "well"
+   ],
+   "answer": "We spud the well",
+   "why": "Кто? (**We**) → что делаем? (**spud**) → что? (**the well**)."
+  },
+  {
+   "type": "choice",
+   "q": "___ you run casing today?",
+   "options": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "answer": "Do",
+   "why": "Вопрос с глаголом-действием начинаем с **Do**."
+  },
+  {
+   "type": "choice",
+   "q": "Do you drill at night? — Yes, I ___.",
+   "options": [
+    "do",
+    "am",
+    "drill"
+   ],
+   "answer": "do",
+   "why": "На **Do you…?** отвечаем **Yes, I do**."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-well-pad",
+   "q": "Что на картинке?",
+   "options": [
+    "well pad",
+    "office",
+    "bit"
+   ],
+   "answer": "well pad",
+   "why": "**well pad** — кустовая площадка: несколько скважин рядом."
+  },
+  {
+   "type": "input",
+   "q": "We rig ___ today.",
+   "ru": "Сегодня мы демонтируем буровую.",
+   "answer": "down",
+   "why": "**rig up** — монтировать, **rig down** — демонтировать."
+  },
+  {
+   "type": "choice",
+   "q": "We trip out and ___ the bit.",
+   "ru": "Поднимаем инструмент и меняем долото.",
+   "options": [
+    "change",
+    "are change",
+    "changes"
+   ],
+   "answer": "change",
+   "why": "С **we** — **change**, без окончаний."
+  },
+  {
+   "type": "build",
+   "ru": "Мы сегодня не бурим.",
+   "words": [
+    "drill",
+    "don't",
+    "today",
+    "We"
+   ],
+   "answer": "We don't drill today",
+   "why": "**We** → **don't** → **drill** → **today**."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-cuttings",
+   "q": "Что на картинке?",
+   "options": [
+    "cuttings",
+    "casing",
+    "bit"
+   ],
+   "answer": "cuttings",
+   "why": "**cuttings** — шлам: кусочки породы, которые выносит буровой раствор."
+  },
+  {
+   "type": "choice",
+   "q": "Что делаем раньше?",
+   "options": [
+    "spud the well",
+    "run casing",
+    "rig down"
+   ],
+   "answer": "spud the well",
+   "why": "Сначала **spud** — забуриваем, потом бурим, потом **run casing**, в конце **rig down**."
+  },
+  {
+   "type": "build",
+   "ru": "Вы спускаете обсадную колонну?",
+   "words": [
+    "casing",
+    "you",
+    "Do",
+    "run"
+   ],
+   "answer": "Do you run casing",
+   "why": "Вопрос: **Do** → **you** → **run casing**."
+  }
+ ],
+ "words": [
+  {
+   "en": "well pad",
+   "ipa": "ˈwel pæd",
+   "ru": "кустовая площадка",
+   "pic": "img:t-well-pad",
+   "ex": "We prepare the well pad.",
+   "exRu": "Мы готовим кустовую площадку",
+   "src": "SLB · Multitran",
+   "alt": "также: pad, multiwell pad",
+   "oil": true
+  },
+  {
+   "en": "rig up",
+   "ipa": "ˌrɪɡ ˈʌp",
+   "ru": "монтировать буровую",
+   "pic": "img:t-rig-up",
+   "ex": "They rig up today.",
+   "exRu": "Сегодня они монтируют буровую",
+   "src": "SLB",
+   "check": true,
+   "oil": true
+  },
+  {
+   "en": "rig down",
+   "ipa": "ˌrɪɡ ˈdaʊn",
+   "ru": "демонтировать буровую",
+   "pic": "img:t-rig-down",
+   "ex": "We rig down after the last well.",
+   "exRu": "Мы демонтируем буровую после последней скважины",
+   "src": "SLB",
+   "check": true,
+   "oil": true
+  },
+  {
+   "en": "move the rig",
+   "ipa": "muːv ðə rɪɡ",
+   "ru": "передвигать буровую",
+   "pic": "img:t-move-rig",
+   "ex": "We move the rig to the next well.",
+   "exRu": "Мы передвигаем буровую на следующую скважину",
+   "oil": true
+  },
+  {
+   "en": "spud",
+   "ipa": "spʌd",
+   "ru": "забуривать (начинать бурение скважины)",
+   "pic": "img:t-spud",
+   "ex": "We spud the well at night.",
+   "exRu": "Мы забуриваем скважину ночью",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "drill",
+   "ipa": "drɪl",
+   "ru": "бурить",
+   "pic": "img:t-drill",
+   "ex": "I drill on the day shift.",
+   "exRu": "Я бурю в дневную смену",
+   "oil": true
+  },
+  {
+   "en": "trip",
+   "ipa": "trɪp",
+   "ru": "СПО — спуск и подъём инструмента",
+   "pic": "img:t-trip",
+   "ex": "We trip out and change the bit.",
+   "exRu": "Мы поднимаем инструмент и меняем долото",
+   "alt": "trip in — спуск, trip out — подъём",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "change the bit",
+   "ipa": "tʃeɪndʒ ðə bɪt",
+   "ru": "менять долото",
+   "pic": "img:t-change-bit",
+   "ex": "They change the bit.",
+   "exRu": "Они меняют долото",
+   "oil": true
+  },
+  {
+   "en": "run casing",
+   "ipa": "rʌn ˈkeɪsɪŋ",
+   "ru": "спускать обсадную колонну",
+   "pic": "img:t-run-casing",
+   "ex": "We run casing.",
+   "exRu": "Мы спускаем обсадную колонну",
+   "src": "SLB · Multitran",
+   "oil": true
+  },
+  {
+   "en": "cuttings",
+   "ipa": "ˈkʌtɪŋz",
+   "ru": "шлам (выбуренная порода)",
+   "pic": "img:t-cuttings",
+   "ex": "I check the cuttings.",
+   "exRu": "Я проверяю шлам",
+   "src": "SLB · Multitran",
+   "check": true,
+   "oil": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "oil",
+   "title": "Профессия и буровая",
+   "cards": true,
+   "items": [
+    {
+     "en": "prepare the well pad",
+     "ru": "готовить кустовую площадку",
+     "oil": true
+    },
+    {
+     "en": "trip in",
+     "ru": "спускать инструмент",
+     "oil": true
+    },
+    {
+     "en": "trip out",
+     "ru": "поднимать инструмент",
+     "oil": true
+    }
+   ]
+  },
+  {
+   "id": "general",
+   "title": "Общие слова",
+   "cards": true,
+   "items": [
+    {
+     "en": "prepare",
+     "ru": "готовить"
+    },
+    {
+     "en": "move",
+     "ru": "передвигать"
+    },
+    {
+     "en": "change",
+     "ru": "менять"
+    },
+    {
+     "en": "run",
+     "ru": "здесь: спускать (трубы)"
+    },
+    {
+     "en": "check",
+     "ru": "проверять"
+    },
+    {
+     "en": "today",
+     "ru": "сегодня"
+    },
+    {
+     "en": "tomorrow",
+     "ru": "завтра"
+    },
+    {
+     "en": "at night",
+     "ru": "ночью"
+    },
+    {
+     "en": "next",
+     "ru": "следующий"
+    },
+    {
+     "en": "last",
+     "ru": "последний"
+    },
+    {
+     "en": "after",
+     "ru": "после"
+    },
+    {
+     "en": "up / down",
+     "ru": "вверх / вниз"
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Фразы",
+   "items": [
+    {
+     "en": "Do you drill today?",
+     "ru": "Вы сегодня бурите?"
+    },
+    {
+     "en": "Yes, we do",
+     "ru": "Да (ответ)"
+    },
+    {
+     "en": "No, we don't",
+     "ru": "Нет (ответ)"
+    },
+    {
+     "en": "Good morning",
+     "ru": "Доброе утро"
+    },
+    {
+     "en": "See you",
+     "ru": "До встречи"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Грамматика урока",
+   "items": [
+    {
+     "en": "do",
+     "ru": "помощник: начинает вопрос"
+    },
+    {
+     "en": "don't",
+     "ru": "= do not, «не»"
+    },
+    {
+     "en": "I / you / we / they + глагол",
+     "ru": "без окончаний: we drill"
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Новая скважина на кусте",
+  "speakers": {
+   "A": "Anna",
+   "T": "Tom"
+  },
+  "lines": [
+   {
+    "s": "A",
+    "en": "Good morning, Tom! Do you spud the new well today?",
+    "ru": "Доброе утро, Том! Вы сегодня забуриваете новую скважину?"
+   },
+   {
+    "s": "T",
+    "en": "No, we don't. We move the rig today.",
+    "ru": "Нет. Сегодня передвигаем буровую."
+   },
+   {
+    "s": "A",
+    "en": "Do you rig down?",
+    "ru": "Вы демонтируете буровую?"
+   },
+   {
+    "s": "T",
+    "en": "No, we don't. We move the rig on the well pad.",
+    "ru": "Нет. Передвигаем буровую по кустовой площадке."
+   },
+   {
+    "s": "A",
+    "en": "Do you spud the well tomorrow?",
+    "ru": "Забуриваете скважину завтра?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, we do. We spud at night.",
+    "ru": "Да. Забуриваем ночью."
+   },
+   {
+    "s": "A",
+    "en": "Great! I check the cuttings on the night shift.",
+    "ru": "Отлично! Я проверяю шлам в ночную смену."
+   },
+   {
+    "s": "T",
+    "en": "Good. We drill and you check the cuttings. See you!",
+    "ru": "Хорошо. Мы бурим, а ты проверяешь шлам. До встречи!"
+   }
+  ]
+ },
+ "dialogTasks": [
+  {
+   "type": "truefalse",
+   "q": "They spud the well today.",
+   "answer": false,
+   "why": "**No, we don't. We move the rig today.**"
+  },
+  {
+   "type": "truefalse",
+   "q": "They rig down today.",
+   "answer": false,
+   "why": "Они не демонтируют, а **move the rig on the well pad**."
+  },
+  {
+   "type": "truefalse",
+   "q": "They spud the well at night.",
+   "answer": true,
+   "why": "**We spud at night.**"
+  },
+  {
+   "type": "input",
+   "q": "I check the ___ on the night shift.",
+   "ru": "Я проверяю шлам в ночную смену.",
+   "answer": "cuttings",
+   "why": "**cuttings** — шлам."
+  }
+ ],
+ "test": [
+  {
+   "type": "choice",
+   "q": "They ___ the well pad.",
+   "options": [
+    "prepare",
+    "are prepare",
+    "is prepare"
+   ],
+   "answer": "prepare",
+   "why": "С **they** — просто **prepare**."
+  },
+  {
+   "type": "choice",
+   "q": "___ you drill today?",
+   "options": [
+    "Do",
+    "Are",
+    "Is"
+   ],
+   "answer": "Do",
+   "why": "Вопрос с глаголом-действием — **Do**."
+  },
+  {
+   "type": "choice",
+   "q": "«Мы не меняем долото.»",
+   "options": [
+    "We don't change the bit.",
+    "We not change the bit.",
+    "We aren't change the bit."
+   ],
+   "answer": "We don't change the bit.",
+   "why": "Отрицание: **don't** + глагол."
+  },
+  {
+   "type": "choice",
+   "q": "Do you run casing? — No, we ___.",
+   "options": [
+    "don't",
+    "aren't",
+    "not"
+   ],
+   "answer": "don't",
+   "why": "На **Do you…?** — **No, we don't**."
+  },
+  {
+   "type": "choice",
+   "q": "We ___ the rig to the next well.",
+   "options": [
+    "move",
+    "are move",
+    "am move"
+   ],
+   "answer": "move",
+   "why": "**move the rig** — передвигать буровую."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-run-casing",
+   "q": "Что на картинке?",
+   "options": [
+    "run casing",
+    "change the bit",
+    "rig up"
+   ],
+   "answer": "run casing",
+   "why": "**run casing** — спускать обсадную колонну."
+  }
+ ],
+ "passPercent": 80,
+ "glossary": {
+  "i": {
+   "ru": "я",
+   "ipa": "aɪ"
+  },
+  "you": {
+   "ru": "ты, вы",
+   "ipa": "juː"
+  },
+  "we": {
+   "ru": "мы",
+   "ipa": "wiː"
+  },
+  "they": {
+   "ru": "они",
+   "ipa": "ðeɪ"
+  },
+  "he": {
+   "ru": "он",
+   "ipa": "hiː"
+  },
+  "am": {
+   "ru": "to be для I",
+   "ipa": "æm"
+  },
+  "is": {
+   "ru": "to be для he, she, it",
+   "ipa": "ɪz"
+  },
+  "are": {
+   "ru": "to be для you, we, they",
+   "ipa": "ɑː"
+  },
+  "a": {
+   "ru": "артикль: один, какой-то",
+   "ipa": "ə"
+  },
+  "an": {
+   "ru": "a перед гласным звуком",
+   "ipa": "ən"
+  },
+  "the": {
+   "ru": "артикль: тот самый",
+   "ipa": "ðə"
+  },
+  "do": {
+   "ru": "помощник: начинает вопрос (Do you…?)",
+   "ipa": "duː"
+  },
+  "don't": {
+   "ru": "= do not, «не»",
+   "ipa": "dəʊnt"
+  },
+  "not": {
+   "ru": "не",
+   "ipa": "nɒt"
+  },
+  "drill": {
+   "ru": "бурить",
+   "ipa": "drɪl"
+  },
+  "driller": {
+   "ru": "бурильщик",
+   "ipa": "ˈdrɪlə"
+  },
+  "prepare": {
+   "ru": "готовить, подготавливать",
+   "ipa": "prɪˈpeə"
+  },
+  "well": {
+   "ru": "скважина",
+   "ipa": "wel"
+  },
+  "pad": {
+   "ru": "площадка; well pad — кустовая площадка",
+   "ipa": "pæd"
+  },
+  "rig": {
+   "ru": "буровая (установка); rig up — монтировать, rig down — демонтировать",
+   "ipa": "rɪɡ"
+  },
+  "up": {
+   "ru": "вверх; rig up — монтировать буровую",
+   "ipa": "ʌp"
+  },
+  "down": {
+   "ru": "вниз; rig down — демонтировать буровую",
+   "ipa": "daʊn"
+  },
+  "move": {
+   "ru": "передвигать",
+   "ipa": "muːv"
+  },
+  "spud": {
+   "ru": "забуривать (начинать бурение скважины)",
+   "ipa": "spʌd"
+  },
+  "trip": {
+   "ru": "СПО; trip in — спускать, trip out — поднимать инструмент",
+   "ipa": "trɪp"
+  },
+  "out": {
+   "ru": "наружу; trip out — подъём инструмента",
+   "ipa": "aʊt"
+  },
+  "in": {
+   "ru": "в; trip in — спуск инструмента",
+   "ipa": "ɪn"
+  },
+  "change": {
+   "ru": "менять",
+   "ipa": "tʃeɪndʒ"
+  },
+  "bit": {
+   "ru": "долото",
+   "ipa": "bɪt"
+  },
+  "run": {
+   "ru": "здесь: спускать (трубы в скважину)",
+   "ipa": "rʌn"
+  },
+  "casing": {
+   "ru": "обсадная колонна",
+   "ipa": "ˈkeɪsɪŋ"
+  },
+  "cuttings": {
+   "ru": "шлам (выбуренная порода)",
+   "ipa": "ˈkʌtɪŋz"
+  },
+  "check": {
+   "ru": "проверять",
+   "ipa": "tʃek"
+  },
+  "today": {
+   "ru": "сегодня",
+   "ipa": "təˈdeɪ"
+  },
+  "tomorrow": {
+   "ru": "завтра",
+   "ipa": "təˈmɒrəʊ"
+  },
+  "at": {
+   "ru": "в (о времени, месте)",
+   "ipa": "æt"
+  },
+  "night": {
+   "ru": "ночь; at night — ночью",
+   "ipa": "naɪt"
+  },
+  "on": {
+   "ru": "на",
+   "ipa": "ɒn"
+  },
+  "day": {
+   "ru": "день; day shift — дневная смена",
+   "ipa": "deɪ"
+  },
+  "shift": {
+   "ru": "смена",
+   "ipa": "ʃɪft"
+  },
+  "next": {
+   "ru": "следующий",
+   "ipa": "nekst"
+  },
+  "last": {
+   "ru": "последний",
+   "ipa": "lɑːst"
+  },
+  "after": {
+   "ru": "после",
+   "ipa": "ˈɑːftə"
+  },
+  "to": {
+   "ru": "к, на (куда)",
+   "ipa": "tə"
+  },
+  "and": {
+   "ru": "и, а",
+   "ipa": "ænd"
+  },
+  "yes": {
+   "ru": "да",
+   "ipa": "jes"
+  },
+  "no": {
+   "ru": "нет",
+   "ipa": "nəʊ"
+  },
+  "good": {
+   "ru": "хороший; хорошо",
+   "ipa": "ɡʊd"
+  },
+  "morning": {
+   "ru": "утро; Good morning — доброе утро",
+   "ipa": "ˈmɔːnɪŋ"
+  },
+  "great": {
+   "ru": "отлично",
+   "ipa": "ɡreɪt"
+  },
+  "new": {
+   "ru": "новый",
+   "ipa": "njuː"
+  },
+  "see": {
+   "ru": "видеть; See you — до встречи",
+   "ipa": "siː"
+  },
+  "tom": {
+   "ru": "Том (имя)",
+   "ipa": "tɒm"
+  },
+  "anna": {
+   "ru": "Анна (имя)",
+   "ipa": "ˈænə"
+  },
+  "office": {
+   "ru": "офис",
+   "ipa": "ˈɒfɪs"
+  }
+ }
+}

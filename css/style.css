@@ -667,3 +667,25 @@ h1 b.qen, h2 b.qen { color: inherit; }
 .tw-group h3 small { color: var(--muted); font-weight: 600; margin-left: 4px; }
 .tw-group h3.lesson-h { text-transform: none; letter-spacing: 0; }
 .tw-grid > .vlist { margin-top: 0; }
+
+/* ---------- карта уроков на главном экране ---------- */
+.home-h { font-size: 15px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 22px 0 8px; }
+.lesson-list { display: grid; gap: 8px; }
+.lesson-row { display: flex; gap: 14px; align-items: center; text-align: left; width: 100%; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.lesson-row.open { border: 2px solid var(--brand); }
+.lesson-row.locked { opacity: .6; }
+.lr-n { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; background: var(--chip); color: var(--chip-ink); }
+.lesson-row.done .lr-n { background: var(--ok); color: #fff; }
+.lesson-row.open .lr-n { background: var(--brand); color: var(--brand-ink); }
+.lr-body { display: grid; gap: 2px; }
+.lr-title { font-weight: 700; font-size: 18px; }
+.lr-sub { color: var(--muted); font-size: 14px; }
+
+/* ---------- схема «по шагам» ---------- */
+.r-flow { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+.r-flow ol { list-style: none; margin: 10px 0 0; padding: 0; counter-reset: fl; display: grid; gap: 0; }
+.r-flow li { counter-increment: fl; display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; position: relative; padding-bottom: 14px; }
+.r-flow li::before { content: counter(fl); width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; display: grid; place-items: center; }
+.r-flow li:not(:last-child)::after { content: ""; position: absolute; left: 14px; top: 32px; bottom: 2px; width: 2px; background: var(--accent); opacity: .5; }
+.fl-step { text-align: left; width: 100%; }
+.fl-step small { display: block; }
