@@ -687,7 +687,7 @@
   },
   {
    "en": "ROP",
-   "ipa": "ˌɑːr əʊ ˈpiː",
+   "ipa": "reɪt əv ˌpenɪˈtreɪʃn",
    "ru": "механическая скорость проходки (МСП)",
    "pic": "img:t-rop",
    "ex": "The ROP is good today.",
@@ -1102,7 +1102,7 @@
   },
   "rop": {
    "ru": "механическая скорость проходки (МСП), м/ч; дословно «скорость проникновения»",
-   "ipa": "ˌɑːr əʊ ˈpiː",
+   "ipa": "reɪt əv ˌpenɪˈtreɪʃn",
    "full": "rate of penetration",
    "abbr": true
   },
