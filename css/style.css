@@ -692,3 +692,15 @@ h1 b.qen, h2 b.qen { color: inherit; }
 
 .hs[hidden] { display: none; }
 .offline-chip { color: var(--ok); }
+
+/* ---------- таблица «лицо × число» ---------- */
+.r-persons { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 12px; display: grid; gap: 8px; }
+.ps-row { display: grid; grid-template-columns: 64px 1fr 1fr; gap: 8px; align-items: stretch; }
+.ps-head span { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; text-align: center; }
+.ps-lbl { font-size: 14px; color: var(--muted); font-weight: 700; align-self: center; line-height: 1.2; }
+.ps-cell { text-align: left; border-radius: 12px; padding: 8px 10px; display: grid; gap: 2px; }
+.ps-cell b { font-size: 18px; color: var(--ink); }
+.ps-cell b .hl { color: var(--accent); font-weight: 800; }
+.ps-cell small { color: var(--muted); font-size: 14px; font-weight: 500; }
+.ps-cell.hl { background: color-mix(in srgb, var(--accent) 14%, var(--card)); border: 2px solid var(--accent); }
+@media (max-width: 420px) { .ps-row { grid-template-columns: 52px 1fr 1fr; gap: 6px; } .ps-cell b { font-size: 16px; } }
