@@ -340,7 +340,7 @@
       const r = srs.all();
       [...L.words, ...(L.techWords || [])].forEach((w) => {
         if (r[w.en]) return;
-        r[w.en] = { en: w.en, ru: w.ru, pic: w.pic || '', lesson: L.id, box: 0, due: startOfDay(SRS_DAYS[0]) };
+        r[w.en] = { en: w.en, ru: w.ru, full: w.full || '', pic: w.pic || '', lesson: L.id, box: 0, due: startOfDay(SRS_DAYS[0]) };
       });
       store.set('review', r);
       return Object.keys(r).length;
@@ -391,7 +391,8 @@
   }
   const next = () => go(idx + 1);
   const startLesson = (id) => { if (typeof id === 'string') L = LESSONS[id]; buildSteps(); go(0); };
-  const goHome = () => { steps = [{ kind: 'home' }]; go(0); };
+  let updateReady = false;
+  const goHome = () => { if (updateReady) { location.reload(); return; } steps = [{ kind: 'home' }]; go(0); };
 
   /* Режим разработчика: листать урок без ответов. Перед запуском для учеников — DEV = false. */
   const DEV = true;
@@ -758,8 +759,9 @@
     const inDict = dict.has(w.en);
     const c = el(`<div class="tw-card">
       ${w.pic ? pic(w.pic, 'tw-pic') : ''}
-      <div class="tw-top"><b>${esc(w.en)}</b><span class="ipa">[${esc(w.ipa)}]</span>
+      <div class="tw-top"><b>${esc(w.en)}</b>${w.full ? '' : `<span class="ipa">[${esc(w.ipa)}]</span>`}
         <button type="button" class="speak" aria-label="Слушать">🔊</button></div>
+      ${w.full ? `<div class="tw-full">${esc(w.full)} <span class="ipa">[${esc(w.ipa)}]</span></div>` : ''}
       <div class="tw-ru">${esc(w.ru)}</div>
       ${w.alt ? `<div class="tw-alt">${esc(w.alt)}</div>` : ''}
       <div class="tw-ex">${tappable(w.ex)}${w.exRu ? `<small>${esc(nd(w.exRu))}</small>` : ''}</div>
@@ -1075,7 +1077,7 @@
     const others = shuffle(pool.filter((x) => x.en !== w.en)).slice(0, 2);
     const why = `**${w.en}** — ${w.ru}`;
     return i % 2 === 0
-      ? { type: 'choice', srs: w.en, pic: w.pic || undefined, q: w.en, ru: T.reviewAsk, options: shuffle([w.ru, ...others.map((x) => x.ru)]), answer: w.ru, say: w.en, why }
+      ? { type: 'choice', srs: w.en, pic: w.pic || undefined, q: w.full ? `${w.en} (${w.full})` : w.en, ru: T.reviewAsk, options: shuffle([w.ru, ...others.map((x) => x.ru)]), answer: w.ru, say: w.en, why }
       : { type: 'choice', srs: w.en, qRu: w.ru, ru: T.reviewAskEn, options: shuffle([w.en, ...others.map((x) => x.en)]), answer: w.en, say: w.en, why };
   }
   function startReview() {
@@ -1358,6 +1360,12 @@
     initNotes(); // не ждём: урок открывается сразу, замечания подключатся следом
     // офлайн-режим: на сайте (https) приложение сохраняет свои файлы на телефоне
     if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      // скачана новая версия: перезагружаемся сразу на главном экране, а посреди урока — при выходе на главную
+      const hadController = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!hadController) return;
+        if (steps[idx] && steps[idx].kind === 'home') location.reload(); else { updateReady = true; toast(T.updateReady); }
+      });
       navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready)
         .then(() => { offlineReady = true; const n = document.querySelector('.offline-chip'); if (n) n.hidden = false; })
         .catch(() => { /* без офлайна приложение тоже работает */ });

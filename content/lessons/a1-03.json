@@ -1,6 +1,6 @@
 {
  "id": "a1-03",
- "version": 6,
+ "version": 7,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -692,9 +692,10 @@
    "pic": "img:t-rop",
    "ex": "The ROP is good today.",
    "exRu": "Механическая скорость сегодня хорошая",
-   "alt": "ROP = rate of penetration, в метрах в час",
+   "alt": "измеряется в метрах в час (м/ч)",
    "src": "SLB · Multitran",
-   "oil": true
+   "oil": true,
+   "full": "rate of penetration"
   },
   {
    "en": "depth",
