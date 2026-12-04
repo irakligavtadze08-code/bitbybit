@@ -173,7 +173,9 @@
     return esc(text).replace(/[A-Za-z']+/g, (word) => {
       const key = word.toLowerCase();
       const g = gl(key);
-      return g ? `<span class="w" data-w="${esc(key)}" title="${esc(g.ru)}" role="button" tabindex="0">${word}</span>` : word;
+      if (!g) return word;
+      const tip = g.full ? `${g.full} — ${g.ru}` : g.ru;
+      return `<span class="w${g.abbr ? ' abbr' : ''}" data-w="${esc(key)}" title="${esc(tip)}" role="button" tabindex="0">${word}</span>`;
     });
   }
 
@@ -184,7 +186,8 @@
     if (anchor) anchor.classList.add('on');
     const inDict = dict.has(key);
     openSheet(`
-      <div class="big">${esc(key)}</div>
+      <div class="big">${esc(g.abbr ? key.toUpperCase() : key)}</div>
+      ${g.full ? `<div class="abbr-full">${esc(key.toUpperCase())} = <b>${esc(g.full)}</b></div>` : ''}
       <div class="ipa">[${esc(g.ipa)}]</div>
       <p style="font-size:20px;margin:10px 0 0">${esc(g.ru)}</p>
       <div class="row">

@@ -1,6 +1,6 @@
 {
  "id": "a1-03",
- "version": 5,
+ "version": 6,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -672,11 +672,11 @@
   {
    "en": "ROP",
    "ipa": "ˌɑːr əʊ ˈpiː",
-   "ru": "механическая скорость проходки",
+   "ru": "механическая скорость проходки (МСП)",
    "pic": "img:t-rop",
    "ex": "The ROP is good today.",
    "exRu": "Механическая скорость сегодня хорошая",
-   "alt": "rate of penetration, м/ч",
+   "alt": "ROP = rate of penetration, в метрах в час",
    "src": "SLB · Multitran",
    "oil": true
   },
@@ -1085,8 +1085,10 @@
    "ipa": "ˈʃeɪkə"
   },
   "rop": {
-   "ru": "механическая скорость проходки",
-   "ipa": "ˌɑːr əʊ ˈpiː"
+   "ru": "механическая скорость проходки (МСП), м/ч; дословно «скорость проникновения»",
+   "ipa": "ˌɑːr əʊ ˈpiː",
+   "full": "rate of penetration",
+   "abbr": true
   },
   "depth": {
    "ru": "глубина",

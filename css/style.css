@@ -704,3 +704,8 @@ h1 b.qen, h2 b.qen { color: inherit; }
 .ps-cell small { color: var(--muted); font-size: 14px; font-weight: 500; }
 .ps-cell.hl { background: color-mix(in srgb, var(--accent) 14%, var(--card)); border: 2px solid var(--accent); }
 @media (max-width: 420px) { .ps-row { grid-template-columns: 52px 1fr 1fr; gap: 6px; } .ps-cell b { font-size: 16px; } }
+
+/* аббревиатуры: всегда с расшифровкой при нажатии и наведении */
+.w.abbr { text-decoration: underline dashed var(--accent); text-underline-offset: 4px; }
+.abbr-full { margin-top: 4px; font-size: 18px; color: var(--accent); }
+.abbr-full b { color: var(--ink); }
