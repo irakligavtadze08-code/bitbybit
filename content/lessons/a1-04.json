@@ -1,0 +1,1150 @@
+{
+ "id": "a1-04",
+ "version": 1,
+ "level": "A1",
+ "track": "oilgas",
+ "explainLang": "ru",
+ "title": "Урок 4. Have got: у меня есть",
+ "subtitle": "Как сказать, что у вас есть: каска, СИЗ, буровой насос. have got и has got, «нет» и вопрос.",
+ "minutes": 12,
+ "rule": [
+  {
+   "title": "«У меня есть» = I have got",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В русском говорим «**у меня есть** каска». В английском говорят иначе — «я имею»: **I have got** a hard hat. Слово **got** не переводится, это часть выражения."
+    },
+    {
+     "type": "compare",
+     "ru": "У меня есть каска.",
+     "ruNote": "По-русски: у кого? — у меня.",
+     "en": "I **have got** a hard hat.",
+     "enNote": "По-английски: кто? — я + have got."
+    },
+    {
+     "type": "note",
+     "text": "В разговоре сокращают: I have got → **I've got**. Американцы чаще говорят просто **I have** — смысл тот же."
+    }
+   ]
+  },
+  {
+   "title": "have или has",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Как в уроке 3: всё по лицам, и снова особая клетка — 3‑е лицо, единственное число. Там вместо have — **has**."
+    },
+    {
+     "type": "persons",
+     "cols": [
+      "один",
+      "несколько"
+     ],
+     "rows": [
+      {
+       "label": "1‑е лицо",
+       "cells": [
+        {
+         "en": "I have got",
+         "ru": "у меня есть"
+        },
+        {
+         "en": "we have got",
+         "ru": "у нас есть"
+        }
+       ]
+      },
+      {
+       "label": "2‑е лицо",
+       "cells": [
+        {
+         "en": "you have got",
+         "ru": "у тебя есть"
+        },
+        {
+         "en": "you have got",
+         "ru": "у вас есть"
+        }
+       ]
+      },
+      {
+       "label": "3‑е лицо",
+       "cells": [
+        {
+         "en": "he / she / it ha**s** got",
+         "ru": "у него, у неё есть",
+         "hl": true
+        },
+        {
+         "en": "they have got",
+         "ru": "у них есть"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Один человек или предмет — тоже has: **the rig has got a derrick**, **Tom has got a hard hat**. Сокращённо: **he's got**."
+    }
+   ]
+  },
+  {
+   "title": "«Нет»: haven't got / hasn't got",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Чтобы сказать «у меня нет», добавляем **not**: have not → **haven't**. В 3‑м лице — **hasn't**. do здесь не нужен."
+    },
+    {
+     "type": "persons",
+     "cols": [
+      "один",
+      "несколько"
+     ],
+     "rows": [
+      {
+       "label": "1‑е лицо",
+       "cells": [
+        {
+         "en": "I haven't got",
+         "ru": "у меня нет"
+        },
+        {
+         "en": "we haven't got",
+         "ru": "у нас нет"
+        }
+       ]
+      },
+      {
+       "label": "2‑е лицо",
+       "cells": [
+        {
+         "en": "you haven't got",
+         "ru": "у тебя нет"
+        },
+        {
+         "en": "you haven't got",
+         "ru": "у вас нет"
+        }
+       ]
+      },
+      {
+       "label": "3‑е лицо",
+       "cells": [
+        {
+         "en": "he ha**s**n't got",
+         "ru": "у него нет",
+         "hl": true
+        },
+        {
+         "en": "they haven't got",
+         "ru": "у них нет"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Пример: **He hasn't got a hard hat** — у него нет каски. Ошибка: He don't have got."
+    }
+   ]
+  },
+  {
+   "title": "Вопрос: Have you got…?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Вопрос — как с am / is / are в уроке 1: **have** или **has** встаёт в начало. do не нужен: **Have you got a hard hat?** — у тебя есть каска?"
+    },
+    {
+     "type": "persons",
+     "cols": [
+      "один",
+      "несколько"
+     ],
+     "rows": [
+      {
+       "label": "1‑е лицо",
+       "cells": [
+        {
+         "en": "Have I got…?",
+         "ru": "у меня есть…?"
+        },
+        {
+         "en": "Have we got…?",
+         "ru": "у нас есть…?"
+        }
+       ]
+      },
+      {
+       "label": "2‑е лицо",
+       "cells": [
+        {
+         "en": "Have you got…?",
+         "ru": "у тебя есть…?"
+        },
+        {
+         "en": "Have you got…?",
+         "ru": "у вас есть…?"
+        }
+       ]
+      },
+      {
+       "label": "3‑е лицо",
+       "cells": [
+        {
+         "en": "Ha**s** he got…?",
+         "ru": "у него есть…?",
+         "hl": true
+        },
+        {
+         "en": "Have they got…?",
+         "ru": "у них есть…?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Короткий ответ: Yes, I have",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Отвечаем тем же словом, что в вопросе: **Have** → have, **Has** → has. got в коротком ответе не повторяем."
+    },
+    {
+     "type": "answers",
+     "cols": [
+      "Вопрос",
+      "Да",
+      "Нет"
+     ],
+     "rows": [
+      [
+       "Have you got your PPE?",
+       "Yes, I have.",
+       "No, I haven't."
+      ],
+      [
+       "Has the rig got a mud pump?",
+       "Yes, it has.",
+       "No, it hasn't."
+      ],
+      [
+       "Have they got the core?",
+       "Yes, they have.",
+       "No, they haven't."
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Ошибка: Yes, I have got. Правильно коротко: **Yes, I have**."
+    }
+   ]
+  },
+  {
+   "title": "Что есть на буровой",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Буровая сверху вниз — каждая фраза с have got / has got. Нажмите, чтобы услышать."
+    },
+    {
+     "type": "flow",
+     "title": "Сверху вниз",
+     "items": [
+      {
+       "en": "The rig has got a derrick.",
+       "ru": "У буровой есть вышка"
+      },
+      {
+       "en": "The derrick has got a drill floor.",
+       "ru": "У вышки есть буровая площадка"
+      },
+      {
+       "en": "The rig has got two mud pumps.",
+       "ru": "У буровой два буровых насоса"
+      },
+      {
+       "en": "The well has got a wellhead.",
+       "ru": "У скважины есть устье"
+      },
+      {
+       "en": "The drillstring has got drillpipe and a BHA.",
+       "ru": "В бурильной колонне есть бурильные трубы и КНБК"
+      },
+      {
+       "en": "The crew has got PPE.",
+       "ru": "У бригады есть СИЗ"
+      },
+      {
+       "en": "The geologist has got the core.",
+       "ru": "Керн у геолога"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "en": "I have got a hard hat.",
+   "ru": "У меня есть каска."
+  },
+  {
+   "en": "The rig has got a derrick.",
+   "ru": "У буровой есть вышка."
+  },
+  {
+   "en": "We have got two mud pumps.",
+   "ru": "У нас два буровых насоса."
+  },
+  {
+   "en": "He hasn't got his PPE.",
+   "ru": "У него нет СИЗ."
+  },
+  {
+   "en": "Have you got the core?",
+   "ru": "Керн у тебя?"
+  },
+  {
+   "en": "Yes, I have.",
+   "ru": "Да, у меня."
+  },
+  {
+   "en": "Has the BHA got a new bit?",
+   "ru": "В КНБК новое долото?"
+  },
+  {
+   "en": "The crew has got a good toolpusher.",
+   "ru": "У бригады хороший буровой мастер."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "q": "I ___ got a hard hat.",
+   "ru": "У меня есть каска.",
+   "options": [
+    "have",
+    "has",
+    "am"
+   ],
+   "answer": "have",
+   "why": "С **I** — **have**. has только в 3‑м лице (он, она, оно)."
+  },
+  {
+   "type": "choice",
+   "q": "The rig ___ got a derrick.",
+   "ru": "У буровой есть вышка.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "has",
+   "why": "**The rig** — один предмет, это it. В 3‑м лице — **has**."
+  },
+  {
+   "type": "choice",
+   "q": "We ___ got two mud pumps.",
+   "ru": "У нас два буровых насоса.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "have",
+   "why": "**We** — «мы», их несколько. has только для одного, поэтому **have**."
+  },
+  {
+   "type": "choice",
+   "q": "Tom ___ got his PPE.",
+   "ru": "У Тома есть СИЗ.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "has",
+   "why": "**Tom** — один человек, это he → **has**."
+  },
+  {
+   "type": "choice",
+   "q": "He ___ got a hard hat.",
+   "ru": "У него нет каски.",
+   "options": [
+    "hasn't",
+    "haven't",
+    "doesn't"
+   ],
+   "answer": "hasn't",
+   "why": "«Нет» в 3‑м лице: has + not = **hasn't**. do здесь не нужен."
+  },
+  {
+   "type": "choice",
+   "q": "They ___ got the core.",
+   "ru": "Керна у них нет.",
+   "options": [
+    "haven't",
+    "hasn't",
+    "don't"
+   ],
+   "answer": "haven't",
+   "why": "**They** — несколько → have + not = **haven't**."
+  },
+  {
+   "type": "choice",
+   "q": "___ you got your PPE?",
+   "ru": "У тебя есть СИЗ?",
+   "options": [
+    "Have",
+    "Has",
+    "Do"
+   ],
+   "answer": "Have",
+   "why": "Вопрос: **have** встаёт в начало. С **you** — Have."
+  },
+  {
+   "type": "choice",
+   "q": "___ the well got a wellhead?",
+   "ru": "У скважины есть устье?",
+   "options": [
+    "Has",
+    "Have",
+    "Is"
+   ],
+   "answer": "Has",
+   "why": "**The well** — один предмет, it → **Has**."
+  },
+  {
+   "type": "choice",
+   "q": "Have you got the core? — Yes, I ___.",
+   "ru": "Керн у тебя? — Да.",
+   "options": [
+    "have",
+    "has",
+    "have got"
+   ],
+   "answer": "have",
+   "why": "Отвечаем тем же словом: **Have** you…? → **Yes, I have**. got не повторяем."
+  },
+  {
+   "type": "build",
+   "ru": "У буровой есть вышка.",
+   "words": [
+    "got",
+    "rig",
+    "The",
+    "derrick",
+    "a",
+    "has"
+   ],
+   "answer": "The rig has got a derrick",
+   "why": "**The rig** — один предмет, it → **has got**. Порядок: кто → has got → что."
+  },
+  {
+   "type": "build",
+   "ru": "У него нет каски.",
+   "words": [
+    "got",
+    "He",
+    "hat",
+    "hasn't",
+    "a",
+    "hard"
+   ],
+   "answer": "He hasn't got a hard hat",
+   "why": "**He** — 3‑е лицо → **hasn't got**."
+  },
+  {
+   "type": "build",
+   "ru": "У них есть СИЗ?",
+   "words": [
+    "they",
+    "PPE",
+    "Have",
+    "got"
+   ],
+   "answer": "Have they got PPE",
+   "why": "Вопрос: **Have** в начало. **They** — несколько, поэтому Have, а не Has."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-ppe",
+   "q": "Что на картинке?",
+   "options": [
+    "PPE (personal protective equipment)",
+    "mud pump",
+    "wellhead"
+   ],
+   "answer": "PPE (personal protective equipment)",
+   "say": "personal protective equipment",
+   "why": "**PPE** — personal protective equipment, СИЗ: каска, очки, перчатки, ботинки."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-bha",
+   "q": "Что на картинке?",
+   "options": [
+    "BHA (bottomhole assembly)",
+    "derrick",
+    "core"
+   ],
+   "answer": "BHA (bottomhole assembly)",
+   "say": "bottomhole assembly",
+   "why": "**BHA** — bottomhole assembly, КНБК: компоновка низа бурильной колонны."
+  },
+  {
+   "type": "input",
+   "q": "The derrick ___ got a drill floor.",
+   "ru": "У вышки есть буровая площадка.",
+   "answer": "has",
+   "why": "**The derrick** — один предмет, it → **has**."
+  }
+ ],
+ "words": [
+  {
+   "en": "derrick",
+   "ipa": "ˈderɪk",
+   "ru": "буровая вышка",
+   "pic": "img:t-derrick",
+   "src": "SLB · Multitran",
+   "ex": "The rig has got a derrick.",
+   "exRu": "У буровой есть вышка",
+   "oil": true
+  },
+  {
+   "en": "drill floor",
+   "ipa": "drɪl flɔː",
+   "ru": "буровая площадка (пол буровой)",
+   "pic": "img:t-drill-floor",
+   "src": "Multitran",
+   "ex": "The derrick has got a drill floor.",
+   "exRu": "У вышки есть буровая площадка",
+   "oil": true
+  },
+  {
+   "en": "mud pump",
+   "ipa": "mʌd pʌmp",
+   "ru": "буровой насос",
+   "pic": "img:t-mud-pump",
+   "src": "Multitran",
+   "ex": "We have got two mud pumps.",
+   "exRu": "У нас два буровых насоса",
+   "oil": true
+  },
+  {
+   "en": "drillpipe",
+   "ipa": "ˈdrɪlpaɪp",
+   "ru": "бурильная труба",
+   "pic": "img:t-drillpipe",
+   "src": "SLB · Multitran",
+   "alt": "также пишут drill pipe",
+   "ex": "The drillstring has got drillpipe.",
+   "exRu": "В бурильной колонне есть бурильные трубы",
+   "oil": true
+  },
+  {
+   "en": "BHA",
+   "ipa": "ˈbɒtəmhəʊl əˈsembli",
+   "ru": "КНБК — компоновка низа бурильной колонны",
+   "pic": "img:t-bha",
+   "src": "SLB · Multitran",
+   "alt": "bottomhole assembly",
+   "ex": "Has the BHA got a new bit?",
+   "exRu": "В КНБК новое долото?",
+   "oil": true,
+   "full": "bottomhole assembly"
+  },
+  {
+   "en": "wellhead",
+   "ipa": "ˈwelhed",
+   "ru": "устье скважины (устьевое оборудование)",
+   "pic": "img:t-wellhead",
+   "src": "SLB · Multitran",
+   "ex": "The well has got a wellhead.",
+   "exRu": "У скважины есть устье",
+   "oil": true
+  },
+  {
+   "en": "core",
+   "ipa": "kɔː",
+   "ru": "керн",
+   "pic": "img:t-core",
+   "src": "SLB · Multitran",
+   "ex": "The geologist has got the core.",
+   "exRu": "Керн у геолога",
+   "oil": true
+  },
+  {
+   "en": "hard hat",
+   "ipa": "hɑːd hæt",
+   "ru": "каска (защитный шлем)",
+   "pic": "img:t-hard-hat",
+   "src": "Multitran",
+   "ex": "I have got a hard hat.",
+   "exRu": "У меня есть каска",
+   "oil": true
+  },
+  {
+   "en": "PPE",
+   "full": "personal protective equipment",
+   "ipa": "ˌpɜːsənl prəˈtektɪv ɪˈkwɪpmənt",
+   "ru": "СИЗ — средства индивидуальной защиты",
+   "alt": "каска, очки, перчатки, ботинки",
+   "pic": "img:t-ppe",
+   "ex": "Have you got your PPE?",
+   "exRu": "У тебя есть СИЗ?",
+   "src": "Multitran",
+   "oil": true
+  },
+  {
+   "en": "crew",
+   "ipa": "kruː",
+   "ru": "буровая бригада",
+   "pic": "img:t-crew",
+   "src": "SLB · Multitran",
+   "alt": "полностью: drilling crew",
+   "ex": "The crew has got a good toolpusher.",
+   "exRu": "У бригады хороший буровой мастер",
+   "oil": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "oil",
+   "title": "Профессия и буровая",
+   "cards": true,
+   "items": []
+  },
+  {
+   "id": "general",
+   "title": "Общие слова",
+   "cards": true,
+   "items": [
+    {
+     "en": "gloves",
+     "ru": "перчатки"
+    },
+    {
+     "en": "safety glasses",
+     "ru": "защитные очки"
+    },
+    {
+     "en": "boots",
+     "ru": "ботинки"
+    },
+    {
+     "en": "two",
+     "ru": "два"
+    },
+    {
+     "en": "your",
+     "ru": "твой, ваш"
+    },
+    {
+     "en": "his",
+     "ru": "его"
+    },
+    {
+     "en": "for",
+     "ru": "для"
+    },
+    {
+     "en": "from",
+     "ru": "от, с"
+    },
+    {
+     "en": "in",
+     "ru": "в"
+    },
+    {
+     "en": "but",
+     "ru": "но"
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Фразы",
+   "items": [
+    {
+     "en": "Have you got your PPE?",
+     "ru": "У тебя есть СИЗ?"
+    },
+    {
+     "en": "Yes, I have",
+     "ru": "Да (ответ)"
+    },
+    {
+     "en": "No, he hasn't",
+     "ru": "Нет (ответ)"
+    },
+    {
+     "en": "It's in the office",
+     "ru": "Она в офисе"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Грамматика урока",
+   "items": [
+    {
+     "en": "have got",
+     "ru": "у меня (тебя, нас, них) есть"
+    },
+    {
+     "en": "has got",
+     "ru": "у него, у неё есть — 3‑е лицо"
+    },
+    {
+     "en": "haven't / hasn't",
+     "ru": "= have not / has not, «нет»"
+    },
+    {
+     "en": "I've got, he's got",
+     "ru": "сокращённо"
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Проверка перед сменой",
+  "speakers": {
+   "A": "Anna",
+   "T": "Tom"
+  },
+  "lines": [
+   {
+    "s": "A",
+    "en": "Tom, have you got your PPE?",
+    "ru": "Том, у тебя есть СИЗ?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, I have. I've got a hard hat, gloves and safety glasses.",
+    "ru": "Да. У меня каска, перчатки и защитные очки."
+   },
+   {
+    "s": "A",
+    "en": "Has the new roughneck got a hard hat?",
+    "ru": "А у нового помбура есть каска?"
+   },
+   {
+    "s": "T",
+    "en": "No, he hasn't. He has got gloves, but he hasn't got a hard hat.",
+    "ru": "Нет. Перчатки у него есть, а каски нет."
+   },
+   {
+    "s": "A",
+    "en": "Have we got a hard hat for him?",
+    "ru": "У нас есть каска для него?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, we have. It's in the office.",
+    "ru": "Да, есть. Она в офисе."
+   },
+   {
+    "s": "A",
+    "en": "Good. And have you got the core from the night shift?",
+    "ru": "Хорошо. А керн с ночной смены у тебя?"
+   },
+   {
+    "s": "T",
+    "en": "No, I haven't. The mud logger has got it.",
+    "ru": "Нет. Он у оператора ГТИ."
+   }
+  ]
+ },
+ "dialogTasks": [
+  {
+   "type": "truefalse",
+   "q": "Tom has got his PPE.",
+   "ru": "У Тома есть СИЗ.",
+   "answer": true,
+   "why": "**Yes, I have. I've got a hard hat, gloves and safety glasses.**"
+  },
+  {
+   "type": "truefalse",
+   "q": "The new roughneck has got a hard hat.",
+   "ru": "У нового помбура есть каска.",
+   "answer": false,
+   "why": "**No, he hasn't.** Каски у него нет."
+  },
+  {
+   "type": "truefalse",
+   "q": "The hard hat for him is in the office.",
+   "ru": "Каска для него в офисе.",
+   "answer": true,
+   "why": "**It's in the office.**"
+  },
+  {
+   "type": "input",
+   "q": "The mud logger ___ got the core.",
+   "ru": "Керн у оператора ГТИ.",
+   "answer": "has",
+   "why": "**The mud logger** — один человек, he → **has**."
+  }
+ ],
+ "test": [
+  {
+   "type": "choice",
+   "q": "She ___ got a hard hat.",
+   "ru": "У неё есть каска.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "has",
+   "why": "**She** — 3‑е лицо → **has**."
+  },
+  {
+   "type": "choice",
+   "q": "They ___ got two mud pumps.",
+   "ru": "У них два буровых насоса.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "have",
+   "why": "**They** — несколько → **have**."
+  },
+  {
+   "type": "choice",
+   "q": "He ___ got his PPE.",
+   "ru": "У него нет СИЗ.",
+   "options": [
+    "hasn't",
+    "haven't",
+    "doesn't"
+   ],
+   "answer": "hasn't",
+   "why": "3‑е лицо, «нет» → **hasn't**. do не нужен."
+  },
+  {
+   "type": "choice",
+   "q": "___ the rig got a derrick?",
+   "ru": "У буровой есть вышка?",
+   "options": [
+    "Has",
+    "Have",
+    "Does"
+   ],
+   "answer": "Has",
+   "why": "**The rig** — it → **Has** в начало."
+  },
+  {
+   "type": "choice",
+   "q": "«У меня есть керн.»",
+   "options": [
+    "I have got the core.",
+    "I has got the core.",
+    "I am got the core."
+   ],
+   "answer": "I have got the core.",
+   "why": "С **I** — **have got**."
+  },
+  {
+   "type": "choice",
+   "q": "Has the well got a wellhead? — Yes, it ___.",
+   "ru": "У скважины есть устье? — Да.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "has",
+   "why": "**Has** → отвечаем **has**: **Yes, it has**."
+  }
+ ],
+ "passPercent": 80,
+ "glossary": {
+  "i": {
+   "ru": "я",
+   "ipa": "aɪ"
+  },
+  "you": {
+   "ru": "ты, вы",
+   "ipa": "juː"
+  },
+  "he": {
+   "ru": "он",
+   "ipa": "hiː"
+  },
+  "she": {
+   "ru": "она",
+   "ipa": "ʃiː"
+  },
+  "it": {
+   "ru": "оно, о предмете",
+   "ipa": "ɪt"
+  },
+  "we": {
+   "ru": "мы",
+   "ipa": "wiː"
+  },
+  "they": {
+   "ru": "они",
+   "ipa": "ðeɪ"
+  },
+  "have": {
+   "ru": "иметь; have got — у меня есть",
+   "ipa": "hæv"
+  },
+  "has": {
+   "ru": "has got — у него, у неё есть (3‑е лицо)",
+   "ipa": "hæz"
+  },
+  "got": {
+   "ru": "часть выражения have got, не переводится",
+   "ipa": "ɡɒt"
+  },
+  "haven't": {
+   "ru": "= have not, «нет»",
+   "ipa": "ˈhævnt"
+  },
+  "hasn't": {
+   "ru": "= has not, «нет» (3‑е лицо)",
+   "ipa": "ˈhæznt"
+  },
+  "i've": {
+   "ru": "= I have",
+   "ipa": "aɪv"
+  },
+  "he's": {
+   "ru": "здесь = he has",
+   "ipa": "hiːz"
+  },
+  "it's": {
+   "ru": "= it is",
+   "ipa": "ɪts"
+  },
+  "not": {
+   "ru": "не",
+   "ipa": "nɒt"
+  },
+  "do": {
+   "ru": "do не нужен с have got",
+   "ipa": "duː"
+  },
+  "don't": {
+   "ru": "= do not",
+   "ipa": "dəʊnt"
+  },
+  "doesn't": {
+   "ru": "= does not",
+   "ipa": "ˈdʌznt"
+  },
+  "am": {
+   "ru": "to be для I",
+   "ipa": "æm"
+  },
+  "is": {
+   "ru": "to be для he, she, it",
+   "ipa": "ɪz"
+  },
+  "are": {
+   "ru": "to be для you, we, they",
+   "ipa": "ɑː"
+  },
+  "a": {
+   "ru": "артикль: один, какой-то",
+   "ipa": "ə"
+  },
+  "the": {
+   "ru": "артикль: тот самый",
+   "ipa": "ðə"
+  },
+  "rig": {
+   "ru": "буровая (установка)",
+   "ipa": "rɪɡ"
+  },
+  "derrick": {
+   "ru": "буровая вышка",
+   "ipa": "ˈderɪk"
+  },
+  "drill": {
+   "ru": "бурить; drill floor — буровая площадка",
+   "ipa": "drɪl"
+  },
+  "floor": {
+   "ru": "пол; drill floor — буровая площадка",
+   "ipa": "flɔː"
+  },
+  "mud": {
+   "ru": "буровой раствор; mud pump — буровой насос",
+   "ipa": "mʌd"
+  },
+  "pump": {
+   "ru": "насос",
+   "ipa": "pʌmp"
+  },
+  "pumps": {
+   "ru": "насосы",
+   "ipa": "pʌmps"
+  },
+  "drillpipe": {
+   "ru": "бурильная труба",
+   "ipa": "ˈdrɪlpaɪp"
+  },
+  "drillstring": {
+   "ru": "бурильная колонна",
+   "ipa": "ˈdrɪlstrɪŋ"
+  },
+  "bha": {
+   "ru": "КНБК — компоновка низа бурильной колонны",
+   "ipa": "ˈbɒtəmhəʊl əˈsembli",
+   "full": "bottomhole assembly",
+   "abbr": true
+  },
+  "ppe": {
+   "ru": "СИЗ — средства индивидуальной защиты",
+   "ipa": "ˌpɜːsənl prəˈtektɪv ɪˈkwɪpmənt",
+   "full": "personal protective equipment",
+   "abbr": true
+  },
+  "well": {
+   "ru": "скважина",
+   "ipa": "wel"
+  },
+  "wellhead": {
+   "ru": "устье скважины",
+   "ipa": "ˈwelhed"
+  },
+  "core": {
+   "ru": "керн",
+   "ipa": "kɔː"
+  },
+  "hard": {
+   "ru": "hard hat — каска",
+   "ipa": "hɑːd"
+  },
+  "hat": {
+   "ru": "hard hat — каска",
+   "ipa": "hæt"
+  },
+  "crew": {
+   "ru": "буровая бригада",
+   "ipa": "kruː"
+  },
+  "toolpusher": {
+   "ru": "буровой мастер",
+   "ipa": "ˈtuːlpʊʃə"
+  },
+  "roughneck": {
+   "ru": "помощник бурильщика (помбур)",
+   "ipa": "ˈrʌfnek"
+  },
+  "logger": {
+   "ru": "mud logger — оператор станции ГТИ",
+   "ipa": "ˈlɒɡə"
+  },
+  "geologist": {
+   "ru": "геолог",
+   "ipa": "dʒiˈɒlədʒɪst"
+  },
+  "bit": {
+   "ru": "долото",
+   "ipa": "bɪt"
+  },
+  "gloves": {
+   "ru": "перчатки",
+   "ipa": "ɡlʌvz"
+  },
+  "safety": {
+   "ru": "безопасность; safety glasses — защитные очки",
+   "ipa": "ˈseɪfti"
+  },
+  "glasses": {
+   "ru": "очки",
+   "ipa": "ˈɡlɑːsɪz"
+  },
+  "boots": {
+   "ru": "ботинки",
+   "ipa": "buːts"
+  },
+  "two": {
+   "ru": "два",
+   "ipa": "tuː"
+  },
+  "your": {
+   "ru": "твой, ваш",
+   "ipa": "jɔː"
+  },
+  "his": {
+   "ru": "его",
+   "ipa": "hɪz"
+  },
+  "him": {
+   "ru": "его, ему",
+   "ipa": "hɪm"
+  },
+  "for": {
+   "ru": "для",
+   "ipa": "fɔː"
+  },
+  "from": {
+   "ru": "с, от",
+   "ipa": "frɒm"
+  },
+  "in": {
+   "ru": "в",
+   "ipa": "ɪn"
+  },
+  "and": {
+   "ru": "и, а",
+   "ipa": "ænd"
+  },
+  "but": {
+   "ru": "но",
+   "ipa": "bʌt"
+  },
+  "new": {
+   "ru": "новый",
+   "ipa": "njuː"
+  },
+  "good": {
+   "ru": "хороший",
+   "ipa": "ɡʊd"
+  },
+  "office": {
+   "ru": "офис",
+   "ipa": "ˈɒfɪs"
+  },
+  "night": {
+   "ru": "ночь; night shift — ночная смена",
+   "ipa": "naɪt"
+  },
+  "shift": {
+   "ru": "смена",
+   "ipa": "ʃɪft"
+  },
+  "yes": {
+   "ru": "да",
+   "ipa": "jes"
+  },
+  "no": {
+   "ru": "нет",
+   "ipa": "nəʊ"
+  },
+  "tom": {
+   "ru": "Том (имя)",
+   "ipa": "tɒm"
+  },
+  "anna": {
+   "ru": "Анна (имя)",
+   "ipa": "ˈænə"
+  }
+ }
+}

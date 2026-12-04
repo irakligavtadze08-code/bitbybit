@@ -1,7 +1,7 @@
 {
   "minutesPerLesson": 10,
   "levels": [
-    { "id": "A1", "title": "A1 — начальный", "lessons": 20, "ready": ["a1-01", "a1-02", "a1-03"] },
+    { "id": "A1", "title": "A1 — начальный", "lessons": 20, "ready": ["a1-01", "a1-02", "a1-03", "a1-04"] },
     { "id": "A2", "title": "A2 — базовый", "lessons": 20, "ready": [] },
     { "id": "B1", "title": "B1 — средний", "lessons": 20, "ready": [] },
     { "id": "B2", "title": "B2 — выше среднего", "lessons": 20, "ready": [], "later": "версия 2.0" }
