@@ -450,7 +450,7 @@
     "isn't"
    ],
    "answer": "doesn't",
-   "why": "С **he** — **doesn't**.",
+   "why": "С **he** — **doesn't**. Буква s ушла в doesn't, поэтому у глагола её нет. **He doesn't drill.**",
    "ru": "Он не бурит ночью."
   },
   {
@@ -462,7 +462,7 @@
     "checking"
    ],
    "answer": "check",
-   "why": "Есть **doesn't** — глагол без s: **check**.",
+   "why": "Буква s уже ушла в **doesn't**, поэтому глагол без s: **check**.",
    "ru": "Она не проверяет шлам."
   },
   {
@@ -474,7 +474,7 @@
     "Is"
    ],
    "answer": "Does",
-   "why": "**The toolpusher** — he → **Does**.",
+   "why": "**The toolpusher** — один человек, he → **Does**. Буква s ушла в does, поэтому у глагола её нет. **Does he plan…?**",
    "ru": "Буровой мастер планирует работу?"
   },
   {
@@ -499,7 +499,7 @@
     "Is"
    ],
    "answer": "Does",
-   "why": "**The mud logger** — один человек, he → **Does**."
+   "why": "**The mud logger** — один человек, he → **Does**. Буква s ушла в does, поэтому у глагола её нет."
   },
   {
    "type": "choice",
@@ -523,7 +523,7 @@
     "isn't"
    ],
    "answer": "doesn't",
-   "why": "**The roughneck** — he → **doesn't**. Глагол без s: **drill**."
+   "why": "**The roughneck** — один человек, he → **doesn't**. Буква s ушла в doesn't, поэтому у глагола её нет. **drill**."
   },
   {
    "type": "choice",
@@ -561,7 +561,7 @@
     "the"
    ],
    "answer": "He doesn't change the bit",
-   "why": "**He** → **doesn't** → **change** (без s) → **the bit**."
+   "why": "**He** → **doesn't** → **change** → **the bit**. Буква s ушла в doesn't, у change её нет."
   },
   {
    "type": "picture",
@@ -600,7 +600,7 @@
     "the"
    ],
    "answer": "Does the mud logger watch the gas",
-   "why": "**Does** → **the mud logger** → **watch** (без s) → **the gas**."
+   "why": "**Does** → **the mud logger** → **watch** → **the gas**. Буква s ушла в does, у watch её нет."
   },
   {
    "type": "input",
@@ -935,7 +935,7 @@
     "isn't"
    ],
    "answer": "doesn't",
-   "why": "С **she** — **doesn't**.",
+   "why": "С **she** — **doesn't**. Буква s ушла в doesn't, поэтому у глагола её нет.",
    "ru": "Она не проверяет раствор."
   },
   {
@@ -947,7 +947,7 @@
     "Is"
    ],
    "answer": "Does",
-   "why": "С **he** — **Does**.",
+   "why": "С **he** — **Does**. Буква s ушла в does, поэтому у глагола её нет. **Does he work…?**",
    "ru": "Он работает в дневную смену?"
   },
   {
