@@ -1,6 +1,6 @@
 {
  "id": "a1-03",
- "version": 4,
+ "version": 5,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -121,66 +121,73 @@
    ]
   },
   {
-   "title": "Отрицание: doesn't",
+   "title": "Вопрос: do или does",
    "blocks": [
     {
      "type": "p",
-     "text": "С **he, she, it** вместо don't ставим **doesn't**. А окончание **s** у глагола убираем: она уже есть в doesn't."
+     "text": "В русском вопрос — это просто интонация: «Ты буришь?». В английском в начало вопроса ставят слово **do**. Оно не переводится — это знак: «сейчас будет вопрос»."
     },
     {
-     "type": "formula",
-     "parts": [
-      "Кто?",
-      "doesn't",
-      "что делает",
-      "…"
+     "type": "persons",
+     "cols": [
+      "один",
+      "несколько"
      ],
-     "verbCol": 1,
      "rows": [
-      [
-       "He",
-       "doesn't",
-       "drill",
-       "at night."
-      ],
-      [
-       "She",
-       "doesn't",
-       "check",
-       "the mud."
-      ],
-      [
-       "The pump",
-       "doesn't",
-       "work.",
-       ""
-      ]
-     ],
-     "rowsRu": [
-      "Он не бурит ночью.",
-      "Она не проверяет раствор.",
-      "Насос не работает."
+      {
+       "label": "1‑е лицо",
+       "cells": [
+        {
+         "en": "Do I drill?",
+         "ru": "я бурю?"
+        },
+        {
+         "en": "Do we drill?",
+         "ru": "мы бурим?"
+        }
+       ]
+      },
+      {
+       "label": "2‑е лицо",
+       "cells": [
+        {
+         "en": "Do you drill?",
+         "ru": "ты буришь?"
+        },
+        {
+         "en": "Do you drill?",
+         "ru": "вы бурите?"
+        }
+       ]
+      },
+      {
+       "label": "3‑е лицо",
+       "cells": [
+        {
+         "en": "Doe**s** he drill?",
+         "ru": "он бурит?",
+         "hl": true
+        },
+        {
+         "en": "Do they drill?",
+         "ru": "они бурят?"
+        }
+       ]
+      }
      ]
     },
     {
      "type": "note",
-     "text": "Ошибка: **He doesn't drills**. Правильно: **He doesn't drill**. Одна буква s на всё предложение."
+     "text": "Помните оранжевую клетку с экрана 1? В 3‑м лице буква s переходит из глагола в does: **he drills** → **Does he drill?** У drill её больше нет."
     }
    ]
   },
   {
-   "title": "Вопрос: Does he…?",
+   "title": "Короткий ответ на вопрос с do / does",
    "blocks": [
     {
      "type": "p",
-     "text": "Вопрос с he, she, it начинаем с **Does**. Глагол — снова без s."
-    },
-    {
-     "type": "transform",
-     "from": "He **checks** the mud.",
-     "fromRu": "Он проверяет раствор.",
-     "to": "**Does** he check the mud?",
-     "toRu": "Он проверяет раствор?"
+     "text": "На вопрос с do или does коротко отвечают тем же словом: **Do** → **do**, **Does** → **does**."
     },
     {
      "type": "answers",
@@ -191,6 +198,11 @@
      ],
      "rows": [
       [
+       "Do you check the mud?",
+       "Yes, I do.",
+       "No, I don't."
+      ],
+      [
        "Does the driller control the drilling?",
        "Yes, he does.",
        "No, he doesn't."
@@ -199,110 +211,74 @@
        "Does Anna take samples?",
        "Yes, she does.",
        "No, she doesn't."
-      ],
-      [
-       "Does the pump work?",
-       "Yes, it does.",
-       "No, it doesn't."
       ]
      ]
     },
     {
      "type": "note",
-     "text": "Сравните: **Do** you…? → Yes, I **do**. **Does** he…? → Yes, he **does**."
+     "text": "Ответ «Yes, he drills» — ошибка. Глагол не повторяем, только **does**."
     }
    ]
   },
   {
-   "title": "Do или does?",
+   "title": "«Не»: don't или doesn't",
    "blocks": [
     {
      "type": "p",
-     "text": "Помощник выбираем по тому, **кто** делает. Это как am / is / are в уроке 1: смотрим на того, о ком говорим."
+     "text": "Чтобы сказать «не», перед глаголом ставим **don't**. В 3‑м лице — **doesn't**, и s у глагола опять уходит."
     },
     {
-     "type": "tree",
-     "root": "do / does",
-     "rootRu": "помощник для вопроса и «не»",
-     "rootNote": "Несколько людей (**Tom and Anna**, **the roughnecks**) — это they → **do**. Один человек или предмет (**Tom**, **the pump**) — he, she, it → **does**.",
-     "groups": [
+     "type": "persons",
+     "cols": [
+      "один",
+      "несколько"
+     ],
+     "rows": [
       {
-       "form": "do",
-       "who": [
-        [
-         "I",
-         "я"
-        ],
-        [
-         "you",
-         "ты, вы"
-        ],
-        [
-         "we",
-         "мы"
-        ],
-        [
-         "they",
-         "они"
-        ]
-       ],
-       "ex": "Do you drill?",
-       "exRu": "Ты буришь?",
-       "hint": "и несколько людей: Tom and Anna"
+       "label": "1‑е лицо",
+       "cells": [
+        {
+         "en": "I don't drill",
+         "ru": "я не бурю"
+        },
+        {
+         "en": "we don't drill",
+         "ru": "мы не бурим"
+        }
+       ]
       },
       {
-       "form": "does",
-       "who": [
-        [
-         "he",
-         "он"
-        ],
-        [
-         "she",
-         "она"
-        ],
-        [
-         "it",
-         "оно, о предмете"
-        ]
-       ],
-       "ex": "Does he drill?",
-       "exRu": "Он бурит?",
-       "hint": "и один человек: Tom, the driller"
+       "label": "2‑е лицо",
+       "cells": [
+        {
+         "en": "you don't drill",
+         "ru": "ты не буришь"
+        },
+        {
+         "en": "you don't drill",
+         "ru": "вы не бурите"
+        }
+       ]
+      },
+      {
+       "label": "3‑е лицо",
+       "cells": [
+        {
+         "en": "he doe**s**n't drill",
+         "ru": "он не бурит",
+         "hl": true
+        },
+        {
+         "en": "they don't drill",
+         "ru": "они не бурят"
+        }
+       ]
       }
      ]
     },
     {
-     "type": "formula",
-     "parts": [
-      "I, you, we, they",
-      "he, she, it"
-     ],
-     "verbCol": 9,
-     "rows": [
-      [
-       "Do you drill?",
-       "Does he drill?"
-      ],
-      [
-       "We don't drill.",
-       "He doesn't drill."
-      ],
-      [
-       "Yes, we do.",
-       "Yes, he does."
-      ]
-     ],
-     "rowsRu": [
-      "Вопрос",
-      "«Не»",
-      "Короткий ответ"
-     ],
-     "plus": false
-    },
-    {
      "type": "note",
-     "text": "Буква **s** бывает в предложении **один раз**. Есть does или doesn't — у глагола s уже нет. Правильно: **Does he drill?** **He doesn't drill.** Ошибка: Does he drills? He doesn't drills."
+     "text": "Ошибка: **He doesn't drills**. Правильно: **He doesn't drill**. Буква s — одна на всё предложение."
     }
    ]
   },
