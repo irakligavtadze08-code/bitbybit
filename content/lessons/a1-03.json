@@ -75,48 +75,64 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Почти всегда просто **+ s**. После ch, sh, s, x и у do, go — **+ es**."
+     "text": "Почти всегда к глаголу добавляем **s**. Если глагол оканчивается на ch, sh, s, x или o — добавляем **es**."
     },
     {
-     "type": "formula",
-     "parts": [
-      "глагол",
-      "he / she / it"
-     ],
-     "verbCol": 1,
+     "type": "persons",
+     "cols": [],
      "rows": [
-      [
-       "drill",
-       "drills"
-      ],
-      [
-       "check",
-       "checks"
-      ],
-      [
-       "plan",
-       "plans"
-      ],
-      [
-       "watch",
-       "watches"
-      ],
-      [
-       "do",
-       "does"
-      ]
-     ],
-     "rowsRu": [
-      "бурить → бурит",
-      "проверять → проверяет",
-      "планировать → планирует",
-      "следить → следит",
-      "делать → делает"
+      {
+       "label": "+ s",
+       "cells": [
+        {
+         "en": "drill → drill**s**",
+         "ru": "бурить → бурит",
+         "say": "he drills"
+        },
+        {
+         "en": "check → check**s**",
+         "ru": "проверять → проверяет",
+         "say": "he checks"
+        }
+       ]
+      },
+      {
+       "label": "+ s",
+       "cells": [
+        {
+         "en": "plan → plan**s**",
+         "ru": "планировать → планирует",
+         "say": "he plans"
+        },
+        {
+         "en": "work → work**s**",
+         "ru": "работать → работает",
+         "say": "he works"
+        }
+       ]
+      },
+      {
+       "label": "+ es",
+       "cells": [
+        {
+         "en": "watch → watch**es**",
+         "ru": "следить → следит",
+         "say": "he watches",
+         "hl": true
+        },
+        {
+         "en": "do → do**es**",
+         "ru": "делать → делает",
+         "say": "he does",
+         "hl": true
+        }
+       ]
+      }
      ]
     },
     {
      "type": "note",
-     "text": "Произношение: drills [z], checks [s], watches [ɪz]. Буква s есть всегда — её нельзя пропускать."
+     "text": "Читается: drills — «дрилз», checks — «чекс», watches — «вотчиз». Буква s пишется всегда, даже если её почти не слышно."
     }
    ]
   },
@@ -398,7 +414,7 @@
     "watches"
    ],
    "answer": "watches",
-   "why": "После **ch** — **+ es**: **watches**.",
+   "why": "Глагол **watch** оканчивается на ch — добавляем es: **watches**.",
    "ru": "Оператор ГТИ следит за газом."
   },
   {
@@ -422,7 +438,7 @@
     "is work"
    ],
    "answer": "work",
-   "why": "С **they** s нет: **work**.",
+   "why": "**They** — «они», их несколько. Окончание s бывает только когда один: he, she, it. Поэтому **work**.",
    "ru": "Они работают в ночную смену."
   },
   {
@@ -446,7 +462,7 @@
     "checking"
    ],
    "answer": "check",
-   "why": "После **doesn't** глагол без s: **check**.",
+   "why": "Есть **doesn't** — глагол без s: **check**.",
    "ru": "Она не проверяет шлам."
   },
   {
@@ -495,7 +511,7 @@
     "Are"
    ],
    "answer": "Do",
-   "why": "**Tom and Anna** — их двое, they → **Do**."
+   "why": "**Tom and Anna** — их двое, это they. Does — только для одного (he, she, it), поэтому **Do**."
   },
   {
    "type": "choice",
@@ -943,7 +959,7 @@
     "He is watch the gas."
    ],
    "answer": "He watches the gas.",
-   "why": "**He** → **watches** (+ es после ch)."
+   "why": "**He** → **watches**: watch оканчивается на ch, поэтому es."
   },
   {
    "type": "choice",

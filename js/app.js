@@ -702,8 +702,8 @@
         ${b.rows.map((r) => `<tr><td>${enLine(r[0])}</td><td class="yes">${enLine(r[1])}</td><td class="no">${enLine(r[2])}</td>${r[3] ? `<td class="no short">${enLine(r[3])}</td>` : ''}</tr>`).join('')}
       </table></div>`,
     // Таблица «лицо × число», как в русской школе: окончание видно в одной клетке
-    persons: (b) => `<div class="r-persons"><div class="ps-row ps-head"><span></span>${b.cols.map((c) => `<span>${esc(c)}</span>`).join('')}</div>${b.rows.map((r) => `
-        <div class="ps-row"><span class="ps-lbl">${esc(r.label)}</span>${r.cells.map((c) => `<button type="button" class="say-chip ps-cell${c.hl ? ' hl' : ''}" data-say="${esc(c.en.replace(/\*\*/g, ''))}"><b>${noteEn(c.en)}</b><small>${esc(c.ru)}</small></button>`).join('')}</div>`).join('')}</div>`,
+    persons: (b) => `<div class="r-persons">${b.cols && b.cols.length ? `<div class="ps-row ps-head"><span></span>${b.cols.map((c) => `<span>${esc(c)}</span>`).join('')}</div>` : ''}${b.rows.map((r) => `
+        <div class="ps-row"><span class="ps-lbl">${esc(r.label)}</span>${r.cells.map((c) => `<button type="button" class="say-chip ps-cell${c.hl ? ' hl' : ''}" data-say="${esc(c.say || c.en.replace(/\*\*/g, ''))}"><b>${noteEn(c.en)}</b><small>${esc(c.ru)}</small></button>`).join('')}</div>`).join('')}</div>`,
     // По шагам: порядок работ сверху вниз, каждый шаг — фраза со звуком и переводом
     flow: (b) => `<div class="r-flow">${b.title ? `<div class="sw-title">${rich(b.title)}</div>` : ''}<ol>${b.items.map((x) => `
         <li><button type="button" class="say-chip fl-step" data-say="${esc(x.en)}">🔊 ${esc(nd(x.en))}<small>${esc(nd(x.ru))}</small></button></li>`).join('')}</ol></div>`,
