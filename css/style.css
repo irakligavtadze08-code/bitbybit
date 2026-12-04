@@ -712,3 +712,42 @@ h1 b.qen, h2 b.qen { color: inherit; }
 
 .tw-full { font-weight: 700; font-size: 16px; color: var(--ink); margin: -2px 0 2px; }
 .tw-full .ipa { font-weight: 400; }
+
+/* ---------- стандарт урока: можно сказать, частая ошибка, твоя очередь ---------- */
+.can-do { background: var(--chip); border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; }
+.can-do b { display: block; margin-bottom: 4px; }
+.can-do ul { margin: 0; padding-left: 20px; }
+.can-do li { margin: 2px 0; }
+.r-mistake { background: var(--bad-bg); border-radius: 14px; padding: 10px 14px; }
+.mk-head { font-weight: 800; color: var(--bad); font-size: 15px; margin-bottom: 2px; }
+.mk-row { font-size: 19px; }
+.mk-row s { color: var(--bad); text-decoration-thickness: 2px; }
+.mk-row b { color: var(--ok); }
+.mk-why { font-size: 15px; color: var(--ink); margin-top: 2px; }
+textarea.answer { width: 100%; font-size: 19px; padding: 12px 14px; border-radius: var(--radius); border: 2px solid var(--line); background: var(--card); color: var(--ink); resize: vertical; font-family: inherit; }
+textarea.answer:focus { outline: none; border-color: var(--brand); }
+.show-model { margin-top: 10px; min-height: 48px; }
+.model { margin-top: 12px; display: grid; gap: 8px; }
+.model-line { text-align: left; }
+
+.model[hidden] { display: none; }
+
+/* телефон: экран правила должен помещаться без прокрутки — плотнее отступы и строки */
+@media (max-width: 560px) {
+  main { padding-top: 14px; }
+  h2 { font-size: 22px; margin-bottom: 10px; }
+  .r-block { margin-bottom: 10px; }
+  .r-p { font-size: 17px; line-height: 1.45; }
+  .r-note { font-size: 16px; padding: 10px 12px; }
+  .r-persons { padding: 8px; gap: 6px; }
+  .ps-head span { font-size: 12px; }
+  .ps-cell { padding: 6px 8px; }
+  .ps-cell b { font-size: 16px; }
+  .ps-cell small { font-size: 13px; }
+  .r-mistake { padding: 8px 12px; }
+  .mk-row { font-size: 17px; }
+  .r-answers tr { padding: 8px; gap: 4px; }
+  .r-flow { padding: 12px; }
+  .r-flow li { padding-bottom: 8px; }
+  .fl-step { padding: 6px 10px; }
+}

@@ -1,6 +1,6 @@
 {
  "id": "a1-01",
- "version": 7,
+ "version": 8,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -46,6 +46,12 @@
        "tr": "Долото новое (дословно: «долото есть новое»)"
       }
      ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "I geologist",
+     "right": "I am a geologist",
+     "why": "В английском предложении всегда есть глагол. Где по-русски пусто — ставим **am / is / are**."
     }
    ]
   },
@@ -276,6 +282,12 @@
     {
      "type": "note",
      "text": "Артикль **не нужен** перед именами (Tom, Anna) и перед I, you, he, she, it, we, they: **Tom is a driller**, а не The Tom."
+    },
+    {
+     "type": "mistake",
+     "wrong": "I am geologist",
+     "right": "I am a geologist",
+     "why": "Перед профессией нужен артикль **a** — в русском его нет, поэтому его часто забывают."
     }
    ]
   },
@@ -538,18 +550,6 @@
   },
   {
    "type": "choice",
-   "q": "She ___ an engineer.",
-   "options": [
-    "am",
-    "is",
-    "are"
-   ],
-   "answer": "is",
-   "why": "С **she** — **is**.",
-   "ru": "Она инженер."
-  },
-  {
-   "type": "choice",
    "q": "They ___ on the rig.",
    "options": [
     "am",
@@ -598,18 +598,6 @@
   },
   {
    "type": "choice",
-   "q": "She is ___ driller.",
-   "options": [
-    "a",
-    "an",
-    "the"
-   ],
-   "answer": "a",
-   "why": "Профессия, слово начинается с согласного звука → **a**.",
-   "ru": "Она бурильщик."
-  },
-  {
-   "type": "choice",
    "q": "Is ___ rig ready?",
    "ru": "Наша (та самая) буровая готова?",
    "options": [
@@ -619,6 +607,16 @@
    ],
    "answer": "the",
    "why": "Речь о конкретной, нашей буровой → **the**."
+  },
+  {
+   "type": "translate",
+   "ru": "Я геолог.",
+   "answer": "I am a geologist",
+   "accept": [
+    "I'm a geologist"
+   ],
+   "say": "I am a geologist.",
+   "why": "«Я геолог» — без глагола по-русски, но в английском нужен **am**: **I am a geologist**. Перед профессией — **a**."
   },
   {
    "type": "build",
@@ -638,18 +636,6 @@
    "ru": "Мы — команда.",
    "answer": "are",
    "why": "С **we** — **are**."
-  },
-  {
-   "type": "choice",
-   "q": "He ___ not a driller.",
-   "options": [
-    "am",
-    "is",
-    "are"
-   ],
-   "answer": "is",
-   "why": "Отрицание: **he** + **is** + **not**.",
-   "ru": "Он не бурильщик."
   },
   {
    "type": "build",
@@ -674,6 +660,16 @@
    ],
    "answer": "Is",
    "why": "В вопросе глагол идёт первым. **The rig** — это it → **Is**."
+  },
+  {
+   "type": "translate",
+   "ru": "Долото не новое.",
+   "answer": "The bit is not new",
+   "accept": [
+    "The bit isn't new"
+   ],
+   "say": "The bit is not new.",
+   "why": "**The bit** — it → **is**, «не» — **not** после is. Можно коротко: **The bit isn't new**."
   },
   {
    "type": "build",
@@ -710,6 +706,14 @@
    ],
    "answer": "bit",
    "why": "**bit** — долото."
+  },
+  {
+   "type": "dictation",
+   "listen": "Tom is a driller.",
+   "answer": "Tom is a driller",
+   "accept": [],
+   "say": "Tom is a driller.",
+   "why": "**Tom is a driller** — Том бурильщик. Tom — он → **is**."
   }
  ],
  "words": [
@@ -1347,5 +1351,18 @@
     }
    ]
   }
- ]
+ ],
+ "canDo": [
+  "сказать, кто вы и кем работаете",
+  "сказать, где человек и какой предмет",
+  "спросить «Ты геолог?» и коротко ответить"
+ ],
+ "yourTurn": {
+  "task": "Расскажите о себе: кто вы и где вы сейчас",
+  "model": [
+   "I am a geologist.",
+   "I am on the rig.",
+   "I am on the day shift."
+  ]
+ }
 }

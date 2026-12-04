@@ -1,6 +1,6 @@
 {
  "id": "a1-02",
- "version": 4,
+ "version": 5,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -89,6 +89,12 @@
     {
      "type": "note",
      "text": "Частая ошибка: **I am drill**. Правильно: **I drill** — «я бурю». Или **I am a driller** — «я бурильщик»."
+    },
+    {
+     "type": "mistake",
+     "wrong": "I am drill",
+     "right": "I drill",
+     "why": "**am** — «кто я», глагол-действие — «что делаю». Вместе их не ставим."
     }
    ]
   },
@@ -337,18 +343,6 @@
   },
   {
    "type": "choice",
-   "q": "I ___ a well.",
-   "options": [
-    "am",
-    "drill",
-    "is"
-   ],
-   "answer": "drill",
-   "why": "«Я бурю» — что делаю → **drill**. Можно и так, и так: **I drill a well** — какую-то скважину, о работе вообще; **I drill the well** — ту самую, о которой уже говорили. О профессии чаще говорят **I drill wells** — «я бурю скважины».",
-   "ru": "Я бурю скважину (какую-то, одну из многих)."
-  },
-  {
-   "type": "choice",
    "q": "They ___ change the bit today.",
    "ru": "Сегодня они не меняют долото.",
    "options": [
@@ -384,16 +378,12 @@
    "ru": "Вы сегодня спускаете обсадную колонну?"
   },
   {
-   "type": "choice",
-   "q": "Do you drill at night? — Yes, I ___.",
-   "options": [
-    "do",
-    "am",
-    "drill"
-   ],
-   "answer": "do",
-   "why": "На **Do you…?** отвечаем **Yes, I do**.",
-   "ru": "Ты буришь ночью? — Да."
+   "type": "translate",
+   "ru": "Мы забуриваем скважину ночью.",
+   "answer": "We spud the well at night",
+   "accept": [],
+   "say": "We spud the well at night.",
+   "why": "**We** → глагол без изменений: **spud**. «Ночью» — **at night**, в конце."
   },
   {
    "type": "picture",
@@ -415,18 +405,6 @@
    "why": "**rig up** — монтировать, **rig down** — демонтировать."
   },
   {
-   "type": "choice",
-   "q": "We trip out and ___ the bit.",
-   "ru": "Поднимаем инструмент и меняем долото.",
-   "options": [
-    "change",
-    "are change",
-    "changes"
-   ],
-   "answer": "change",
-   "why": "С **we** — **change**, без окончаний."
-  },
-  {
    "type": "build",
    "ru": "Мы сегодня не бурим.",
    "words": [
@@ -437,6 +415,14 @@
    ],
    "answer": "We don't drill today",
    "why": "**We** → **don't** → **drill** → **today**."
+  },
+  {
+   "type": "translate",
+   "ru": "Вы сегодня бурите?",
+   "answer": "Do you drill today",
+   "accept": [],
+   "say": "Do you drill today?",
+   "why": "Вопрос — **Do** в начало, глагол без изменений: **Do you drill today?**"
   },
   {
    "type": "picture",
@@ -472,6 +458,14 @@
    ],
    "answer": "Do you run casing",
    "why": "Вопрос: **Do** → **you** → **run casing**."
+  },
+  {
+   "type": "dictation",
+   "listen": "We trip out and change the bit.",
+   "answer": "We trip out and change the bit",
+   "accept": [],
+   "say": "We trip out and change the bit.",
+   "why": "**We trip out and change the bit** — поднимаем инструмент и меняем долото."
   }
  ],
  "words": [
@@ -1075,5 +1069,18 @@
    "ru": "офис",
    "ipa": "ˈɒfɪs"
   }
+ },
+ "canDo": [
+  "сказать, что вы делаете на работе: бурим, готовим площадку",
+  "сказать «не» и спросить «Вы бурите?»",
+  "назвать по-английски шаги строительства скважины"
+ ],
+ "yourTurn": {
+  "task": "Опишите свою смену: 2–3 действия, которые вы делаете",
+  "model": [
+   "I check the cuttings.",
+   "We drill on the day shift.",
+   "We don't rig down today."
+  ]
  }
 }

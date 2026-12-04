@@ -1,6 +1,6 @@
 {
  "id": "a1-04",
- "version": 2,
+ "version": 3,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -87,6 +87,12 @@
     {
      "type": "note",
      "text": "Один человек или предмет — тоже has: **the rig has a derrick**, **Tom has a hard hat**."
+    },
+    {
+     "type": "mistake",
+     "wrong": "He have",
+     "right": "He has",
+     "why": "Как he drills: в 3‑м лице have меняется на **has**."
     }
    ]
   },
@@ -238,11 +244,6 @@
        "Does the rig have a mud pump?",
        "Yes, it does.",
        "No, it doesn't."
-      ],
-      [
-       "Do they have the core?",
-       "Yes, they do.",
-       "No, they don't."
       ]
      ]
     },
@@ -255,10 +256,6 @@
   {
    "title": "Что есть на буровой",
    "blocks": [
-    {
-     "type": "p",
-     "text": "Буровая сверху вниз — каждая фраза с have или has. Нажмите, чтобы услышать."
-    },
     {
      "type": "flow",
      "title": "Сверху вниз",
@@ -369,18 +366,6 @@
   },
   {
    "type": "choice",
-   "q": "Tom ___ his PPE.",
-   "ru": "У Тома есть СИЗ.",
-   "options": [
-    "has",
-    "have",
-    "is"
-   ],
-   "answer": "has",
-   "why": "**Tom** — один человек, это he → **has**."
-  },
-  {
-   "type": "choice",
    "q": "He ___ have a hard hat.",
    "ru": "У него нет каски.",
    "options": [
@@ -405,18 +390,6 @@
   },
   {
    "type": "choice",
-   "q": "They ___ have the core.",
-   "ru": "Керна у них нет.",
-   "options": [
-    "don't",
-    "doesn't",
-    "haven't"
-   ],
-   "answer": "don't",
-   "why": "**They** — несколько → **don't**."
-  },
-  {
-   "type": "choice",
    "q": "___ you have your PPE?",
    "ru": "У тебя есть СИЗ?",
    "options": [
@@ -426,6 +399,17 @@
    ],
    "answer": "Do",
    "why": "Вопрос — как в уроке 3: **Do** в начало. С **you** — Do."
+  },
+  {
+   "type": "translate",
+   "ru": "У меня есть каска.",
+   "answer": "I have a hard hat",
+   "accept": [
+    "I have got a hard hat",
+    "I've got a hard hat"
+   ],
+   "say": "I have a hard hat.",
+   "why": "«У меня есть» → **I have**. Перед каской — **a**."
   },
   {
    "type": "choice",
@@ -438,18 +422,6 @@
    ],
    "answer": "Does",
    "why": "**The well** — один предмет, it → **Does**."
-  },
-  {
-   "type": "choice",
-   "q": "Do you have the core? — Yes, I ___.",
-   "ru": "Керн у тебя? — Да.",
-   "options": [
-    "do",
-    "have",
-    "does"
-   ],
-   "answer": "do",
-   "why": "Отвечаем тем же словом: **Do** you…? → **Yes, I do**."
   },
   {
    "type": "build",
@@ -491,6 +463,18 @@
    "why": "Вопрос: **Do** в начало. **They** — несколько, поэтому Do, а не Does."
   },
   {
+   "type": "translate",
+   "ru": "У него нет СИЗ.",
+   "answer": "He doesn't have PPE",
+   "accept": [
+    "He does not have PPE",
+    "He doesn't have his PPE",
+    "He does not have his PPE"
+   ],
+   "say": "He doesn't have PPE.",
+   "why": "3‑е лицо, «нет» → **doesn't have**. s ушла в doesn't, поэтому have, а не has."
+  },
+  {
    "type": "picture",
    "pic": "img:t-ppe",
    "q": "Что на картинке?",
@@ -522,6 +506,14 @@
    "ru": "У вышки есть буровая площадка.",
    "answer": "has",
    "why": "**The derrick** — один предмет, it → **has**."
+  },
+  {
+   "type": "dictation",
+   "listen": "The rig has a derrick.",
+   "answer": "The rig has a derrick",
+   "accept": [],
+   "say": "The rig has a derrick.",
+   "why": "**The rig has a derrick** — у буровой есть вышка. The rig — it → **has**."
   }
  ],
  "words": [
@@ -1153,5 +1145,18 @@
    "ru": "начинает вопрос в 3‑м лице (Does he have…?)",
    "ipa": "dʌz"
   }
+ },
+ "canDo": [
+  "сказать, что у вас есть: каска, СИЗ, инструмент",
+  "спросить «У тебя есть…?» и ответить",
+  "рассказать, что есть на буровой"
+ ],
+ "yourTurn": {
+  "task": "Перечислите ваши СИЗ и что есть на вашей буровой",
+  "model": [
+   "I have a hard hat and gloves.",
+   "The rig has two mud pumps.",
+   "We have a good crew."
+  ]
  }
 }

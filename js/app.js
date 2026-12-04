@@ -366,8 +366,21 @@
   const btn = (text, onClick, cls = 'btn') => { const b = el(`<button type="button" class="${cls}">${text}</button>`); b.onclick = onClick; return b; };
 
   /* ---------- шаги урока ---------- */
+  // Разминка: из прошлого урока 2 задания, из более ранних — 1. Только «выбери» и «впиши» — быстро.
+  function warmupTasks() {
+    const i = ORDER.indexOf(L.id);
+    if (i < 1) return [];
+    const pick = (l, n) => shuffle(l.exercises.filter((t) => ['choice', 'input'].includes(t.type) && t.q && !t.q.startsWith('Что'))).slice(0, n);
+    if (i === 1) return pick(LESSONS[ORDER[0]], 3);   // прошлый урок один — берём из него три разных
+    const prev = pick(LESSONS[ORDER[i - 1]], 2);
+    const older = pick(LESSONS[ORDER[Math.floor(Math.random() * (i - 1))]], 1);
+    return [...prev, ...older];
+  }
+
   function buildSteps() {
     steps = [{ kind: 'intro' }];
+    // разминка: 3 коротких задания из прошлых уроков (вспомнить, а не выучить заново)
+    warmupTasks().forEach((task, i, all) => steps.push({ kind: 'task', section: 'warmup', task, n: i + 1, total: all.length }));
     L.rule.forEach((screen, i) => steps.push({ kind: 'rule', screen, n: i + 1, total: L.rule.length }));
     steps.push({ kind: 'examples' });
     L.exercises.forEach((task, i) => steps.push({ kind: 'task', section: 'exercise', task, n: i + 1, total: L.exercises.length }));
@@ -375,6 +388,7 @@
     if (L.techWords && L.techWords.length) steps.push({ kind: 'tech' });
     steps.push({ kind: 'dialog' });
     L.dialogTasks.forEach((task, i) => steps.push({ kind: 'task', section: 'dialogTask', task, n: i + 1, total: L.dialogTasks.length }));
+    if (L.yourTurn) steps.push({ kind: 'yourTurn' });
     L.test.forEach((task, i) => steps.push({ kind: 'task', section: 'test', task, n: i + 1, total: L.test.length }));
     steps.push({ kind: 'result' });
   }
@@ -385,7 +399,7 @@
     $bar.style.width = `${Math.round((idx / (steps.length - 1)) * 100)}%`;
     $app.innerHTML = '';
     const s = steps[idx];
-    ({ home, intro, rule, examples, task, words, tech, dialog, result, pIntro, pResult, reviewDone, oilDict })[s.kind](s);
+    ({ home, intro, rule, examples, task, words, tech, dialog, result, pIntro, pResult, reviewDone, oilDict, yourTurn })[s.kind](s);
     if (DEV) $app.append(devBar());
     window.scrollTo(0, 0);
   }
@@ -613,6 +627,7 @@
       <p class="label">${esc(L.level)} · ${L.minutes} ${T.minutes}</p>
       <h1>${rich(L.title)}</h1>
       <p class="sub">${rich(L.subtitle)}</p>
+      ${L.canDo ? `<div class="can-do"><b>${T.canDoTitle}</b><ul>${L.canDo.map((x) => `<li>${rich(x)}</li>`).join('')}</ul></div>` : ''}
       <div class="card">
         <div>📖 Правило — ${plural(L.rule.length, 'экран', 'экрана', 'экранов')}</div>
         <div>💬 Примеры — ${plural(L.examples.length, 'предложение', 'предложения', 'предложений')}</div>
@@ -702,6 +717,9 @@
         <tr>${(b.cols || ['Вопрос', 'Да', 'Нет']).map((c) => `<th>${esc(c)}</th>`).join('')}</tr>
         ${b.rows.map((r) => `<tr><td>${enLine(r[0])}</td><td class="yes">${enLine(r[1])}</td><td class="no">${enLine(r[2])}</td>${r[3] ? `<td class="no short">${enLine(r[3])}</td>` : ''}</tr>`).join('')}
       </table></div>`,
+    // Частая ошибка русскоговорящих: неправильно → правильно, и почему
+    mistake: (b) => `<div class="r-mistake"><div class="mk-head">⚠️ ${T.mistakeTitle}</div>
+        <div class="mk-row"><s>${esc(b.wrong)}</s> → <b>${esc(b.right)}</b></div>${b.why ? `<div class="mk-why">${rich(b.why)}</div>` : ''}</div>`,
     // Таблица «лицо × число», как в русской школе: окончание видно в одной клетке
     persons: (b) => `<div class="r-persons">${b.cols && b.cols.length ? `<div class="ps-row ps-head"><span></span>${b.cols.map((c) => `<span>${esc(c)}</span>`).join('')}</div>` : ''}${b.rows.map((r) => `
         <div class="ps-row"><span class="ps-lbl">${esc(r.label)}</span>${r.cells.map((c) => `<button type="button" class="say-chip ps-cell${c.hl ? ' hl' : ''}" data-say="${esc(c.say || c.en.replace(/\*\*/g, ''))}"><b>${noteEn(c.en)}</b><small>${esc(c.ru)}</small></button>`).join('')}</div>`).join('')}</div>`,
@@ -897,14 +915,14 @@
   }
 
   /* ---------- задания: choice, picture, truefalse, input, build ---------- */
-  const REPEAT = new Set(['exercise', 'retry', 'review', 'reviewRetry']); // ошибки отсюда возвращаются в конце блока
+  const REPEAT = new Set(['exercise', 'retry', 'review', 'reviewRetry']); // разминка (warmup) не возвращается — только вспомнить // ошибки отсюда возвращаются в конце блока
   const RETRY = new Set(['retry', 'reviewRetry']);
   const COUNTED = new Set(['exercise', 'dialogTask', 'test', 'review']);   // точность — только первая попытка
   const COMBO_AT = [3, 5, 10, 15, 20];
 
   function task(s) {
     const t = s.task;
-    const head = { exercise: T.exercise, dialogTask: T.dialogTask, test: T.test, placement: 'Тест на уровень', retry: T.retryLabel, review: T.reviewTitle, reviewRetry: T.retryLabel }[s.section];
+    const head = { warmup: T.warmupLabel, exercise: T.exercise, dialogTask: T.dialogTask, test: T.test, placement: 'Тест на уровень', retry: T.retryLabel, review: T.reviewTitle, reviewRetry: T.retryLabel }[s.section];
     if (!run) run = newRun('lesson');
     const exam = s.section === 'placement'; // в тесте на уровень — без подсказок и без показа ответа
     const box = el(`<div><p class="label">${head} · ${s.n} / ${s.total}</p></div>`);
@@ -916,8 +934,10 @@
       const slow = btn('🐢 Медленно', () => { tts.stop(); tts.say(t.listen, { slow: true }); }, 'btn ghost listen-btn');
       const row = el('<div class="listen-row"></div>'); row.append(play, slow); box.append(row);
     }
-    box.append(el(`<p class="q">${t.type === 'build' ? esc(t.ru) : t.qRu ? esc(t.qRu) : exam ? esc(t.q) : tappable(t.q)}</p>`));
-    if (t.ru && t.type !== 'build') box.append(el(`<p class="q-ru">${esc(t.ru)}</p>`));
+    const qText = t.type === 'build' || t.type === 'translate' ? esc(t.ru) : t.type === 'dictation' ? T.dictationAsk : t.qRu ? esc(t.qRu) : exam ? esc(t.q) : tappable(t.q);
+    if (t.type === 'translate') box.append(el(`<p class="q-ru">${T.translateAsk}</p>`));
+    box.append(el(`<p class="q">${qText}</p>`));
+    if (t.ru && !['build', 'translate'].includes(t.type)) box.append(el(`<p class="q-ru">${esc(t.ru)}</p>`));
 
     let getAnswer = () => null;
     let lock = () => {};
@@ -948,8 +968,8 @@
       });
     }
 
-    if (t.type === 'input') {
-      const inp = el(`<input class="answer" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="${T.typeHere}">`);
+    if (['input', 'translate', 'dictation'].includes(t.type)) {
+      const inp = el(`<input class="answer" type="text" autocomplete="off" autocapitalize="${t.type === 'input' ? 'none' : 'sentences'}" spellcheck="false" placeholder="${t.type === 'input' ? T.typeHere : T.typeSentence}">`);
       inp.oninput = () => ready(inp.value.trim().length > 0);
       inp.onkeydown = (e) => { if (e.key === 'Enter' && !checkBtn.disabled) checkBtn.click(); };
       box.append(inp);
@@ -981,7 +1001,7 @@
       const a = getAnswer();
       const correct = t.type === 'truefalse' ? a === t.answer
         : (t.type === 'choice' || t.type === 'picture') ? a === t.answer
-        : norm(a) === norm(t.answer);
+        : [t.answer, ...(t.accept || [])].some((x) => norm(a) === norm(x));
       if (s.section === 'test' && correct) testCorrect++;
       if (exam) { s.onResult(correct); return; }
       lock(correct);
@@ -1029,7 +1049,9 @@
 
     $app.append(box);
     if (!exam) $app.append(reportButton(`${s.section}-${s.n}`));
-    const bar = actions([checkBtn]);
+    const skippable = !exam && s.section !== 'test';
+    const skipBtn = skippable ? btn(T.skip, () => { clearTimeout(sayTimer); next(); }, 'btn ghost') : null;
+    const bar = actions(skipBtn ? [skipBtn, checkBtn] : [checkBtn]);
     $app.append(bar);
   }
 
@@ -1070,6 +1092,23 @@
   function streakLine(extra = '') {
     const n = stats.streak();
     return el(`<p class="streak-line">${n ? `🔥 <b>${n}</b> ${daysWord(n)} ${T.streakSuffix}` : `🔥 ${T.streakNone}`}${extra ? ` · ${esc(extra)}` : ''}</p>`);
+  }
+
+  /* ---------- «Твоя очередь»: написать 2–3 фразы о себе и сравнить с образцом (по желанию) ---------- */
+  function yourTurn() {
+    const y = L.yourTurn;
+    const box = el(`<div><p class="label">${T.yourTurnLabel}</p><h2>${rich(y.task)}</h2>
+      <p class="hint">${T.yourTurnHint}</p>
+      <textarea class="answer your-text" rows="4" autocapitalize="sentences" spellcheck="false" placeholder="${T.typeSentence}"></textarea>
+      <div class="model" hidden><p class="label">${T.modelLabel}</p>${y.model.map((m) => `<button type="button" class="say-chip model-line" data-say="${esc(m)}">🔊 ${esc(nd(m))}</button>`).join('')}</div></div>`);
+    const ta = box.querySelector('textarea'), model = box.querySelector('.model');
+    const showBtn = btn(T.showModel, () => {
+      model.hidden = false; showBtn.disabled = true;
+      if (ta.value.trim().split(/\s+/).length >= 3) stats.addXp(XP.retry);
+    }, 'btn ghost show-model');
+    box.append(showBtn);
+    $app.append(box);
+    $app.append(actions([btn(T.skip, next, 'btn ghost'), btn(T.next, next)]));
   }
 
   /* ---------- Повторение слов ---------- */
