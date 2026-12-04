@@ -1,6 +1,6 @@
 {
  "id": "a1-03",
- "version": 7,
+ "version": 8,
  "level": "A1",
  "track": "oilgas",
  "explainLang": "ru",
@@ -979,12 +979,13 @@
    "pic": "img:t-rop",
    "q": "Что на картинке?",
    "options": [
-    "ROP",
+    "ROP (rate of penetration)",
     "depth",
     "drilling mud"
    ],
-   "answer": "ROP",
-   "why": "**ROP** — механическая скорость проходки, метры в час."
+   "answer": "ROP (rate of penetration)",
+   "why": "**ROP** — rate of penetration: механическая скорость проходки (МСП), в метрах в час.",
+   "say": "rate of penetration"
   }
  ],
  "passPercent": 80,
