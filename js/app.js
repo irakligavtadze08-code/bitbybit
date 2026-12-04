@@ -654,7 +654,7 @@
     meanings: (b) => `<div class="r-meanings"><div class="r-title">${rich(b.title)}</div>${b.items.map((it) => `
         <div class="r-mean"><div class="r-tag">${esc(it.ru)}</div><div><div class="r-en">${enLine(it.en)}</div><div class="r-small">${esc(nd(it.tr))}</div></div></div>`).join('')}</div>`,
     // Схема замены: местоимение → имя/предмет → форма глагола
-    swap: (b) => `<div class="r-swap"><div class="sw-title">${rich(b.title)}</div>${b.rows.map((r) => `
+    swap: (b) => `<div class="r-swap">${b.title ? `<div class="sw-title">${rich(b.title)}</div>` : ''}${b.rows.map((r) => `
         <div class="sw-row">
           <div class="sw-pron"><b>${esc(r.pron)}</b><small>${esc(r.ru)}</small></div>
           <div class="sw-arrow" aria-hidden="true">→</div>
