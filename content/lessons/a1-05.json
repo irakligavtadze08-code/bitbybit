@@ -1,0 +1,1149 @@
+{
+ "id": "a1-05",
+ "version": 1,
+ "level": "A1",
+ "track": "oilgas",
+ "explainLang": "ru",
+ "title": "Урок 5. There is / there are: что есть на площадке",
+ "subtitle": "Как сказать, что есть на буровой и в скважине: превентор, ёмкости, НКТ. there is и there are, «нет» и вопрос — на to be из урока 1.",
+ "minutes": 12,
+ "rule": [
+  {
+   "title": "«На буровой есть…» = There is",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "По-русски начинаем с места: «**на буровой есть** превентор». По-английски сначала говорят **there is** — «есть», а место ставят в конец."
+    },
+    {
+     "type": "compare",
+     "ru": "На буровой есть превентор.",
+     "ruNote": "Сначала где, потом что.",
+     "en": "There **is** a BOP on the rig.",
+     "enNote": "Сначала there is + что, потом где."
+    },
+    {
+     "type": "note",
+     "text": "**is** — тот же глагол to be, что в уроке 1. there по-русски не переводим: оно просто открывает фразу."
+    }
+   ]
+  },
+  {
+   "title": "is или are",
+   "blocks": [
+    {
+     "type": "tree",
+     "root": "there + to be",
+     "rootRu": "есть (где-то)",
+     "groups": [
+      {
+       "form": "is",
+       "who": [
+        [
+         "a BOP",
+         "один"
+        ],
+        [
+         "mud, pressure",
+         "не считают"
+        ]
+       ],
+       "ex": "There is a BOP on the rig.",
+       "exRu": "На буровой есть превентор"
+      },
+      {
+       "form": "are",
+       "who": [
+        [
+         "two mud tanks",
+         "несколько"
+        ]
+       ],
+       "ex": "There are two mud tanks.",
+       "exRu": "Есть две ёмкости для раствора"
+      }
+     ],
+     "rootNote": "НКТ (**tubing**) тоже не считают штуками → **is**."
+    }
+   ]
+  },
+  {
+   "title": "«Нет»: there isn't / there aren't",
+   "blocks": [
+    {
+     "type": "tree",
+     "root": "there + not",
+     "rootRu": "нет",
+     "groups": [
+      {
+       "form": "isn't",
+       "who": [
+        [
+         "a BOP",
+         "один"
+        ],
+        [
+         "any mud",
+         "не считают"
+        ]
+       ],
+       "ex": "There isn't any mud in the tank.",
+       "exRu": "В ёмкости нет раствора"
+      },
+      {
+       "form": "aren't",
+       "who": [
+        [
+         "any pipes",
+         "несколько"
+        ]
+       ],
+       "ex": "There aren't any pipes on the catwalk.",
+       "exRu": "На мостках нет труб"
+      }
+     ],
+     "rootNote": "**isn't** = is not, **aren't** = are not."
+    }
+   ]
+  },
+  {
+   "title": "Вопрос: Is there…?",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Как в уроке 1: глагол встаёт вперёд. there is → **Is there…?**, there are → **Are there…?**"
+    },
+    {
+     "type": "transform",
+     "from": "There is a doghouse on the rig.",
+     "fromRu": "На буровой есть будка бурильщика.",
+     "to": "Is there a doghouse on the rig?",
+     "toRu": "На буровой есть будка бурильщика?"
+    },
+    {
+     "type": "answers",
+     "cols": [
+      "Вопрос",
+      "Да",
+      "Нет"
+     ],
+     "rows": [
+      [
+       "Is there a BOP?",
+       "Yes, there is.",
+       "No, there isn't."
+      ],
+      [
+       "Are there any pipes?",
+       "Yes, there are.",
+       "No, there aren't."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Как не ошибиться",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "В уроке 4 было **has**: у буровой есть вышка. Про то, что где находится, чаще говорят **there is**."
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "en": "The rig has a BOP.",
+       "ru": "У буровой есть превентор."
+      },
+      {
+       "en": "There is a BOP on the rig.",
+       "ru": "На буровой есть превентор."
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "In the well is pressure",
+     "right": "There is pressure in the well",
+     "why": "Английская фраза не начинается с места. Сначала **there is**, место — в конце."
+    },
+    {
+     "type": "mistake",
+     "wrong": "There is two mud tanks",
+     "right": "There are two mud tanks",
+     "why": "**two mud tanks** — несколько, поэтому **are**, как we are и they are."
+    }
+   ]
+  },
+  {
+   "title": "Что есть на скважине",
+   "blocks": [
+    {
+     "type": "flow",
+     "title": "Сверху вниз",
+     "items": [
+      {
+       "en": "There is a doghouse on the rig.",
+       "ru": "На буровой есть будка бурильщика"
+      },
+      {
+       "en": "There are pipes on the pipe rack.",
+       "ru": "На стеллаже лежат трубы"
+      },
+      {
+       "en": "There is drillpipe on the catwalk.",
+       "ru": "На приёмных мостках бурильные трубы"
+      },
+      {
+       "en": "There are three mud tanks.",
+       "ru": "Есть три ёмкости для бурового раствора"
+      },
+      {
+       "en": "There is a BOP on the wellhead.",
+       "ru": "На устье стоит превентор"
+      },
+      {
+       "en": "There is a drillstring in the well.",
+       "ru": "В скважине бурильная колонна"
+      },
+      {
+       "en": "There is mud in the annulus.",
+       "ru": "В затрубном пространстве буровой раствор"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "В готовой скважине",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Когда скважину пробурили, в неё спускают **tubing** — НКТ. По ним жидкость поднимается наверх."
+    },
+    {
+     "type": "flow",
+     "items": [
+      {
+       "en": "There is tubing in the well.",
+       "ru": "В скважине есть НКТ"
+      },
+      {
+       "en": "There is fluid in the annulus.",
+       "ru": "В затрубном пространстве есть жидкость"
+      },
+      {
+       "en": "The fluid level is low.",
+       "ru": "Уровень жидкости низкий"
+      },
+      {
+       "en": "There is pressure in the well.",
+       "ru": "В скважине есть давление"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "en": "There is a BOP on the wellhead.",
+   "ru": "На устье стоит превентор."
+  },
+  {
+   "en": "There are three mud tanks.",
+   "ru": "Есть три ёмкости для бурового раствора."
+  },
+  {
+   "en": "There are pipes on the pipe rack.",
+   "ru": "На стеллаже лежат трубы."
+  },
+  {
+   "en": "Is there a doghouse on the rig?",
+   "ru": "На буровой есть будка бурильщика?"
+  },
+  {
+   "en": "There is a drillstring in the well.",
+   "ru": "В скважине бурильная колонна."
+  },
+  {
+   "en": "There aren't any pipes on the catwalk.",
+   "ru": "На приёмных мостках нет труб."
+  },
+  {
+   "en": "There is tubing in the well.",
+   "ru": "В скважине есть НКТ."
+  },
+  {
+   "en": "The fluid level is low, but the pressure is high.",
+   "ru": "Уровень жидкости низкий, а давление высокое."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "q": "There ___ a BOP on the wellhead.",
+   "ru": "На устье стоит превентор.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "is",
+   "why": "**a BOP** — один предмет → **is**. has здесь не подходит: фраза начинается с there."
+  },
+  {
+   "type": "choice",
+   "q": "There ___ three mud tanks.",
+   "ru": "Есть три ёмкости для бурового раствора.",
+   "options": [
+    "are",
+    "is",
+    "have"
+   ],
+   "answer": "are",
+   "why": "**three mud tanks** — несколько → **are**."
+  },
+  {
+   "type": "choice",
+   "q": "There ___ mud in the annulus.",
+   "ru": "В затрубном пространстве буровой раствор.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "is",
+   "why": "**mud** — раствор не считают штуками → **is**."
+  },
+  {
+   "type": "choice",
+   "q": "There ___ any pipes on the pipe rack.",
+   "ru": "На стеллаже нет труб.",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "answer": "aren't",
+   "why": "**pipes** — несколько, «нет» → **aren't** (are not). don't здесь не нужен: в фразе уже есть are."
+  },
+  {
+   "type": "choice",
+   "q": "___ there a doghouse on the rig?",
+   "ru": "На буровой есть будка бурильщика?",
+   "options": [
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "answer": "Is",
+   "why": "**a doghouse** — одна → **Is** вперёд, как в уроке 1."
+  },
+  {
+   "type": "translate",
+   "ru": "В скважине есть давление.",
+   "answer": "There is pressure in the well",
+   "accept": [
+    "There's pressure in the well",
+    "There is a pressure in the well"
+   ],
+   "say": "There is pressure in the well.",
+   "why": "Начинаем с **there is**, место — в конце: **in the well**. Давление не считают → is."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-bop",
+   "q": "Что на картинке?",
+   "options": [
+    "BOP (blowout preventer)",
+    "mud tank",
+    "doghouse"
+   ],
+   "answer": "BOP (blowout preventer)",
+   "say": "blowout preventer",
+   "why": "**BOP** — blowout preventer, противовыбросовый превентор. Стоит на устье под полом буровой."
+  },
+  {
+   "type": "build",
+   "ru": "Есть две ёмкости для бурового раствора.",
+   "words": [
+    "are",
+    "mud",
+    "There",
+    "tanks",
+    "two"
+   ],
+   "answer": "There are two mud tanks",
+   "why": "**two mud tanks** — несколько → **There are**."
+  },
+  {
+   "type": "build",
+   "ru": "На приёмных мостках есть трубы?",
+   "words": [
+    "the",
+    "any",
+    "Are",
+    "on",
+    "pipes",
+    "there",
+    "catwalk"
+   ],
+   "answer": "Are there any pipes on the catwalk",
+   "why": "Несколько труб → **Are** вперёд, перед pipes — **any**. Место в конце: **on the catwalk**."
+  },
+  {
+   "type": "input",
+   "q": "There ___ tubing in the well.",
+   "ru": "В скважине есть НКТ.",
+   "answer": "is",
+   "why": "**tubing** — колонна НКТ, её не считают штуками → **is**."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-annulus",
+   "q": "Что на картинке?",
+   "options": [
+    "annulus",
+    "tubing",
+    "catwalk"
+   ],
+   "answer": "annulus",
+   "why": "**annulus** — затрубное пространство: кольцо между трубой и обсадной колонной."
+  },
+  {
+   "type": "translate",
+   "ru": "На буровой есть будка бурильщика.",
+   "answer": "There is a doghouse on the rig",
+   "accept": [
+    "There's a doghouse on the rig"
+   ],
+   "say": "There is a doghouse on the rig.",
+   "why": "Одна будка → **There is a doghouse**. Место в конце: **on the rig**."
+  },
+  {
+   "type": "choice",
+   "q": "Is there a drillstring in the well? — Yes, there ___.",
+   "ru": "В скважине есть бурильная колонна? — Да.",
+   "options": [
+    "is",
+    "are",
+    "does"
+   ],
+   "answer": "is",
+   "why": "Спросили **Is there** → отвечаем **there is**."
+  },
+  {
+   "type": "picture",
+   "pic": "img:t-fluid-level",
+   "q": "Что на картинке?",
+   "options": [
+    "fluid level",
+    "pressure",
+    "pipe rack"
+   ],
+   "answer": "fluid level",
+   "why": "**fluid level** — уровень жидкости в скважине: расстояние от устья до жидкости."
+  },
+  {
+   "type": "input",
+   "q": "The pressure in the well ___ high.",
+   "ru": "Давление в скважине высокое.",
+   "answer": "is",
+   "why": "Здесь нет there: **the pressure** — это it → **is**, как в уроке 1."
+  },
+  {
+   "type": "dictation",
+   "listen": "There is fluid in the annulus.",
+   "answer": "There is fluid in the annulus",
+   "accept": [
+    "There's fluid in the annulus"
+   ],
+   "say": "There is fluid in the annulus.",
+   "why": "**There is fluid in the annulus** — в затрубном пространстве есть жидкость. Жидкость не считают → is."
+  }
+ ],
+ "words": [
+  {
+   "en": "BOP",
+   "ipa": "ˈbləʊaʊt prɪˈventə",
+   "ru": "противовыбросовый превентор",
+   "pic": "img:t-bop",
+   "src": "SLB · Multitran",
+   "full": "blowout preventer",
+   "alt": "blowout preventer",
+   "ex": "There is a BOP on the wellhead.",
+   "exRu": "На устье стоит превентор",
+   "oil": true
+  },
+  {
+   "en": "mud tank",
+   "ipa": "mʌd tæŋk",
+   "ru": "ёмкость для бурового раствора",
+   "pic": "img:t-mud-tank",
+   "src": "Multitran · SLB (mud pit)",
+   "alt": "в SLB: mud pit",
+   "ex": "There are three mud tanks.",
+   "exRu": "Есть три ёмкости для бурового раствора",
+   "oil": true
+  },
+  {
+   "en": "pipe rack",
+   "ipa": "paɪp ræk",
+   "ru": "стеллаж для труб",
+   "pic": "img:t-pipe-rack",
+   "src": "SLB · Multitran",
+   "ex": "There are pipes on the pipe rack.",
+   "exRu": "На стеллаже лежат трубы",
+   "oil": true
+  },
+  {
+   "en": "catwalk",
+   "ipa": "ˈkætwɔːk",
+   "ru": "приёмные мостки",
+   "pic": "img:t-catwalk",
+   "src": "SLB · Multitran",
+   "ex": "There is drillpipe on the catwalk.",
+   "exRu": "На приёмных мостках бурильные трубы",
+   "oil": true
+  },
+  {
+   "en": "doghouse",
+   "ipa": "ˈdɒɡhaʊs",
+   "ru": "будка бурильщика",
+   "pic": "img:t-doghouse",
+   "src": "SLB · Multitran",
+   "ex": "There is a doghouse on the rig.",
+   "exRu": "На буровой есть будка бурильщика",
+   "oil": true
+  },
+  {
+   "en": "drillstring",
+   "ipa": "ˈdrɪlstrɪŋ",
+   "ru": "бурильная колонна",
+   "pic": "img:t-drillstring",
+   "src": "SLB · Multitran",
+   "ex": "There is a drillstring in the well.",
+   "exRu": "В скважине бурильная колонна",
+   "oil": true
+  },
+  {
+   "en": "tubing",
+   "ipa": "ˈtjuːbɪŋ",
+   "ru": "НКТ — насосно-компрессорные трубы",
+   "pic": "img:t-tubing",
+   "src": "Multitran · SLB (production tubing)",
+   "alt": "полностью: production tubing",
+   "ex": "There is tubing in the well.",
+   "exRu": "В скважине есть НКТ",
+   "oil": true
+  },
+  {
+   "en": "annulus",
+   "ipa": "ˈænjʊləs",
+   "ru": "затрубное пространство",
+   "pic": "img:t-annulus",
+   "src": "SLB · Multitran",
+   "alt": "между стенкой скважины и колонной или между колоннами",
+   "ex": "There is mud in the annulus.",
+   "exRu": "В затрубном пространстве буровой раствор",
+   "oil": true
+  },
+  {
+   "en": "fluid level",
+   "ipa": "ˈfluːɪd ˈlevl",
+   "ru": "уровень жидкости в скважине",
+   "pic": "img:t-fluid-level",
+   "src": "SLB · Multitran",
+   "ex": "The fluid level is low.",
+   "exRu": "Уровень жидкости низкий",
+   "oil": true
+  },
+  {
+   "en": "pressure",
+   "ipa": "ˈpreʃə",
+   "ru": "давление в скважине",
+   "pic": "img:t-pressure",
+   "src": "SLB · Multitran",
+   "ex": "There is pressure in the well.",
+   "exRu": "В скважине есть давление",
+   "oil": true
+  }
+ ],
+ "vocab": [
+  {
+   "id": "oil",
+   "title": "Профессия и буровая",
+   "cards": true,
+   "items": []
+  },
+  {
+   "id": "general",
+   "title": "Общие слова",
+   "cards": true,
+   "items": [
+    {
+     "en": "generator",
+     "ru": "генератор"
+    },
+    {
+     "en": "pipes",
+     "ru": "трубы"
+    },
+    {
+     "en": "three",
+     "ru": "три"
+    },
+    {
+     "en": "fluid",
+     "ru": "жидкость"
+    },
+    {
+     "en": "on",
+     "ru": "на"
+    },
+    {
+     "en": "low",
+     "ru": "низкий"
+    },
+    {
+     "en": "high",
+     "ru": "высокий"
+    },
+    {
+     "en": "any",
+     "ru": "какие-нибудь; в «нет» — никаких"
+    }
+   ]
+  },
+  {
+   "id": "phrases",
+   "title": "Фразы",
+   "items": [
+    {
+     "en": "Is there a BOP?",
+     "ru": "Превентор есть?"
+    },
+    {
+     "en": "Yes, there is",
+     "ru": "Да, есть"
+    },
+    {
+     "en": "No, there aren't",
+     "ru": "Нет (о нескольких)"
+    },
+    {
+     "en": "He's in the doghouse",
+     "ru": "Он в будке бурильщика"
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Грамматика урока",
+   "items": [
+    {
+     "en": "there is",
+     "ru": "есть (один или то, что не считают)"
+    },
+    {
+     "en": "there are",
+     "ru": "есть (несколько)"
+    },
+    {
+     "en": "there isn't / there aren't",
+     "ru": "«нет»"
+    },
+    {
+     "en": "Is there…? / Are there…?",
+     "ru": "вопрос"
+    },
+    {
+     "en": "there's",
+     "ru": "= there is, так говорят быстро"
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Обход площадки перед бурением",
+  "speakers": {
+   "A": "Anna",
+   "T": "Tom"
+  },
+  "lines": [
+   {
+    "s": "A",
+    "en": "Tom, is there a BOP on the wellhead?",
+    "ru": "Том, на устье стоит превентор?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, there is. It's ready.",
+    "ru": "Да, стоит. Он готов."
+   },
+   {
+    "s": "A",
+    "en": "Are there any pipes on the pipe rack?",
+    "ru": "На стеллаже есть трубы?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, there are. And there is drillpipe on the catwalk.",
+    "ru": "Да, есть. А на приёмных мостках бурильные трубы."
+   },
+   {
+    "s": "A",
+    "en": "Are there two mud tanks?",
+    "ru": "Ёмкостей для раствора две?"
+   },
+   {
+    "s": "T",
+    "en": "No, there aren't. There are three mud tanks, and there is mud in the tanks.",
+    "ru": "Нет. Ёмкостей три, и в них есть раствор."
+   },
+   {
+    "s": "A",
+    "en": "Good. And well 2? Is there tubing in it?",
+    "ru": "Хорошо. А скважина 2? В ней есть НКТ?"
+   },
+   {
+    "s": "T",
+    "en": "Yes, there is. The fluid level is OK, and the pressure is low.",
+    "ru": "Да, есть. Уровень жидкости в норме, давление низкое."
+   },
+   {
+    "s": "A",
+    "en": "Where is the driller?",
+    "ru": "Где бурильщик?"
+   },
+   {
+    "s": "T",
+    "en": "He's in the doghouse.",
+    "ru": "Он в будке бурильщика."
+   }
+  ]
+ },
+ "dialogTasks": [
+  {
+   "type": "truefalse",
+   "q": "There is a BOP on the wellhead.",
+   "ru": "На устье стоит превентор.",
+   "answer": true,
+   "why": "**Yes, there is. It's ready.**"
+  },
+  {
+   "type": "truefalse",
+   "q": "There are two mud tanks.",
+   "ru": "Ёмкостей для раствора две.",
+   "answer": false,
+   "why": "**No, there aren't. There are three mud tanks.**"
+  },
+  {
+   "type": "truefalse",
+   "q": "The pressure in well 2 is high.",
+   "ru": "Давление в скважине 2 высокое.",
+   "answer": false,
+   "why": "**The pressure is low** — давление низкое."
+  },
+  {
+   "type": "input",
+   "q": "There ___ drillpipe on the catwalk.",
+   "ru": "На приёмных мостках бурильные трубы.",
+   "answer": "is",
+   "why": "**drillpipe** здесь — трубы вообще, их не считают штуками → **is**, как в диалоге."
+  }
+ ],
+ "test": [
+  {
+   "type": "choice",
+   "q": "There ___ two pipe racks.",
+   "ru": "Есть два стеллажа для труб.",
+   "options": [
+    "are",
+    "is",
+    "has"
+   ],
+   "answer": "are",
+   "why": "**two pipe racks** — несколько → **are**."
+  },
+  {
+   "type": "choice",
+   "q": "There ___ pressure in the annulus.",
+   "ru": "В затрубном пространстве есть давление.",
+   "options": [
+    "is",
+    "are",
+    "has"
+   ],
+   "answer": "is",
+   "why": "Давление не считают → **is**."
+  },
+  {
+   "type": "choice",
+   "q": "___ there any pipes on the catwalk?",
+   "ru": "На приёмных мостках есть трубы?",
+   "options": [
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "answer": "Are",
+   "why": "**pipes** — несколько → **Are** вперёд."
+  },
+  {
+   "type": "choice",
+   "q": "«На буровой есть будка бурильщика.»",
+   "options": [
+    "There is a doghouse on the rig.",
+    "On the rig is a doghouse.",
+    "There are a doghouse on the rig."
+   ],
+   "answer": "There is a doghouse on the rig.",
+   "why": "Сначала **there is**, место в конце. Одна будка → is."
+  },
+  {
+   "type": "choice",
+   "q": "Is there tubing in the well? — No, there ___.",
+   "ru": "В скважине есть НКТ? — Нет.",
+   "options": [
+    "isn't",
+    "aren't",
+    "doesn't"
+   ],
+   "answer": "isn't",
+   "why": "Спросили **Is there** → отвечаем **there isn't**."
+  },
+  {
+   "type": "choice",
+   "q": "There ___ any mud in the mud tank.",
+   "ru": "В ёмкости нет бурового раствора.",
+   "options": [
+    "isn't",
+    "aren't",
+    "don't"
+   ],
+   "answer": "isn't",
+   "why": "Раствор не считают → **isn't**. «Нет» с тем, что не считают, — **isn't any**."
+  }
+ ],
+ "passPercent": 80,
+ "glossary": {
+  "i": {
+   "ru": "я",
+   "ipa": "aɪ"
+  },
+  "you": {
+   "ru": "ты, вы",
+   "ipa": "juː"
+  },
+  "he": {
+   "ru": "он",
+   "ipa": "hiː"
+  },
+  "she": {
+   "ru": "она",
+   "ipa": "ʃiː"
+  },
+  "it": {
+   "ru": "оно, о предмете; in it — в ней",
+   "ipa": "ɪt"
+  },
+  "we": {
+   "ru": "мы",
+   "ipa": "wiː"
+  },
+  "they": {
+   "ru": "они",
+   "ipa": "ðeɪ"
+  },
+  "have": {
+   "ru": "иметь; I have — у меня есть",
+   "ipa": "hæv"
+  },
+  "has": {
+   "ru": "у него, у неё есть (3‑е лицо)",
+   "ipa": "hæz"
+  },
+  "it's": {
+   "ru": "= it is",
+   "ipa": "ɪts"
+  },
+  "not": {
+   "ru": "не",
+   "ipa": "nɒt"
+  },
+  "do": {
+   "ru": "начинает вопрос (Do you have…?)",
+   "ipa": "duː"
+  },
+  "don't": {
+   "ru": "= do not",
+   "ipa": "dəʊnt"
+  },
+  "doesn't": {
+   "ru": "= does not, «не» в 3‑м лице",
+   "ipa": "ˈdʌznt"
+  },
+  "am": {
+   "ru": "to be для I",
+   "ipa": "æm"
+  },
+  "is": {
+   "ru": "to be для he, she, it",
+   "ipa": "ɪz"
+  },
+  "are": {
+   "ru": "to be для you, we, they",
+   "ipa": "ɑː"
+  },
+  "a": {
+   "ru": "артикль: один, какой-то",
+   "ipa": "ə"
+  },
+  "the": {
+   "ru": "артикль: тот самый",
+   "ipa": "ðə"
+  },
+  "rig": {
+   "ru": "буровая (установка)",
+   "ipa": "rɪɡ"
+  },
+  "derrick": {
+   "ru": "буровая вышка",
+   "ipa": "ˈderɪk"
+  },
+  "drill": {
+   "ru": "бурить; drill floor — буровая площадка",
+   "ipa": "drɪl"
+  },
+  "floor": {
+   "ru": "пол; drill floor — буровая площадка",
+   "ipa": "flɔː"
+  },
+  "mud": {
+   "ru": "буровой раствор; mud pump — буровой насос",
+   "ipa": "mʌd"
+  },
+  "pump": {
+   "ru": "насос",
+   "ipa": "pʌmp"
+  },
+  "pumps": {
+   "ru": "насосы",
+   "ipa": "pʌmps"
+  },
+  "drillpipe": {
+   "ru": "бурильная труба",
+   "ipa": "ˈdrɪlpaɪp"
+  },
+  "drillstring": {
+   "ru": "бурильная колонна",
+   "ipa": "ˈdrɪlstrɪŋ"
+  },
+  "well": {
+   "ru": "скважина",
+   "ipa": "wel"
+  },
+  "wellhead": {
+   "ru": "устье скважины",
+   "ipa": "ˈwelhed"
+  },
+  "crew": {
+   "ru": "буровая бригада",
+   "ipa": "kruː"
+  },
+  "bit": {
+   "ru": "долото",
+   "ipa": "bɪt"
+  },
+  "two": {
+   "ru": "два",
+   "ipa": "tuː"
+  },
+  "your": {
+   "ru": "твой, ваш",
+   "ipa": "jɔː"
+  },
+  "in": {
+   "ru": "в",
+   "ipa": "ɪn"
+  },
+  "and": {
+   "ru": "и, а",
+   "ipa": "ænd"
+  },
+  "but": {
+   "ru": "но",
+   "ipa": "bʌt"
+  },
+  "new": {
+   "ru": "новый",
+   "ipa": "njuː"
+  },
+  "good": {
+   "ru": "хороший",
+   "ipa": "ɡʊd"
+  },
+  "office": {
+   "ru": "офис",
+   "ipa": "ˈɒfɪs"
+  },
+  "shift": {
+   "ru": "смена",
+   "ipa": "ʃɪft"
+  },
+  "yes": {
+   "ru": "да",
+   "ipa": "jes"
+  },
+  "no": {
+   "ru": "нет",
+   "ipa": "nəʊ"
+  },
+  "tom": {
+   "ru": "Том (имя)",
+   "ipa": "tɒm"
+  },
+  "anna": {
+   "ru": "Анна (имя)",
+   "ipa": "ˈænə"
+  },
+  "does": {
+   "ru": "начинает вопрос в 3‑м лице (Does he have…?)",
+   "ipa": "dʌz"
+  },
+  "there": {
+   "ru": "there is / there are — есть (где-то)",
+   "ipa": "ðeə"
+  },
+  "there's": {
+   "ru": "= there is",
+   "ipa": "ðeəz"
+  },
+  "isn't": {
+   "ru": "= is not",
+   "ipa": "ˈɪznt"
+  },
+  "aren't": {
+   "ru": "= are not",
+   "ipa": "ɑːnt"
+  },
+  "any": {
+   "ru": "какие-нибудь; в «нет» — никаких",
+   "ipa": "ˈeni"
+  },
+  "on": {
+   "ru": "на",
+   "ipa": "ɒn"
+  },
+  "three": {
+   "ru": "три",
+   "ipa": "θriː"
+  },
+  "bop": {
+   "ru": "противовыбросовый превентор",
+   "ipa": "ˈbləʊaʊt prɪˈventə",
+   "full": "blowout preventer",
+   "abbr": true
+  },
+  "tank": {
+   "ru": "ёмкость; mud tank — ёмкость для бурового раствора",
+   "ipa": "tæŋk"
+  },
+  "tanks": {
+   "ru": "ёмкости",
+   "ipa": "tæŋks"
+  },
+  "pipe": {
+   "ru": "труба; pipe rack — стеллаж для труб",
+   "ipa": "paɪp"
+  },
+  "pipes": {
+   "ru": "трубы",
+   "ipa": "paɪps"
+  },
+  "rack": {
+   "ru": "стеллаж; pipe rack — стеллаж для труб",
+   "ipa": "ræk"
+  },
+  "racks": {
+   "ru": "стеллажи",
+   "ipa": "ræks"
+  },
+  "catwalk": {
+   "ru": "приёмные мостки",
+   "ipa": "ˈkætwɔːk"
+  },
+  "doghouse": {
+   "ru": "будка бурильщика",
+   "ipa": "ˈdɒɡhaʊs"
+  },
+  "tubing": {
+   "ru": "НКТ — насосно-компрессорные трубы",
+   "ipa": "ˈtjuːbɪŋ"
+  },
+  "annulus": {
+   "ru": "затрубное пространство",
+   "ipa": "ˈænjʊləs"
+  },
+  "fluid": {
+   "ru": "жидкость; fluid level — уровень жидкости",
+   "ipa": "ˈfluːɪd"
+  },
+  "level": {
+   "ru": "уровень",
+   "ipa": "ˈlevl"
+  },
+  "pressure": {
+   "ru": "давление",
+   "ipa": "ˈpreʃə"
+  },
+  "low": {
+   "ru": "низкий",
+   "ipa": "ləʊ"
+  },
+  "high": {
+   "ru": "высокий",
+   "ipa": "haɪ"
+  },
+  "generator": {
+   "ru": "генератор",
+   "ipa": "ˈdʒenəreɪtə"
+  },
+  "ok": {
+   "ru": "в порядке",
+   "ipa": "ˌəʊˈkeɪ"
+  },
+  "where": {
+   "ru": "где",
+   "ipa": "weə"
+  },
+  "driller": {
+   "ru": "бурильщик",
+   "ipa": "ˈdrɪlə"
+  },
+  "ready": {
+   "ru": "готов",
+   "ipa": "ˈredi"
+  },
+  "he's": {
+   "ru": "= he is",
+   "ipa": "hiːz"
+  }
+ },
+ "canDo": [
+  "сказать, что есть на буровой и в скважине",
+  "спросить «Есть ли…?» и ответить",
+  "назвать оборудование сверху вниз: от будки бурильщика до НКТ"
+ ],
+ "yourTurn": {
+  "task": "Опишите, что есть на вашей буровой или скважине",
+  "model": [
+   "There is a BOP on the wellhead.",
+   "There are two mud pumps.",
+   "There is a doghouse on the rig."
+  ]
+ }
+}
